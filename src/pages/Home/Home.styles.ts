@@ -4,7 +4,6 @@ import homeBackground from "../../assets/HomeBackground.png";
 export const StyledHome = {
   Section: styled.section`
     color: #fafafa;
-    position: relative;
     height: 100vh;
   `,
   HomeContainer: styled.div`
@@ -16,7 +15,7 @@ export const StyledHome = {
     background-image: url(${homeBackground});
     background-size: cover;
     background-position: center;
-    z-index: -1;
+    
   `,
 
   HomeBlock: styled.div`
@@ -51,6 +50,7 @@ export const StyledHome = {
     font-size: 1.5rem;
     font-weight: 500;
     margin-bottom: 7px;
+    
   `,
 
   HomeLine: styled.img`
