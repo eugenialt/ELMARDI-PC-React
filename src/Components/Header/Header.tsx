@@ -1,11 +1,11 @@
 import { StyledHeader as S } from "./Header.style";
-import logo from '../../assets/logo.png';
+import logo from "../../assets/headerLogo.svg";
 import { useNavigate } from "react-router-dom";
-  interface HeaderProps {
-  textColor?: string; // Используем пропс для цвета текста
+interface HeaderProps {
+  textColor?: string;
 }
 
-export const Header: React.FC<HeaderProps> = ({ textColor = 'black' }) => {
+export const Header: React.FC<HeaderProps> = ({ textColor = "black" }) => {
   const navigate = useNavigate();
 
   const handleHomeClick = () => {
@@ -14,10 +14,11 @@ export const Header: React.FC<HeaderProps> = ({ textColor = 'black' }) => {
   const handleServiceClick = () => {
     navigate("/services");
   };
-  
+
   return (
     <S.HeaderContainer textColor={textColor}>
-      <S.HeaderLogo src={logo} onClick={handleHomeClick}/>
+      <S.HeaderLogo src={logo} onClick={handleHomeClick} />
+      <S.HeaderLogoText onClick={handleHomeClick}>ELMARDI</S.HeaderLogoText>
       <S.HeaderLine />
       <S.HeaderServices onClick={handleServiceClick}>Услуги</S.HeaderServices>
       <S.HeaderAbout>О комании</S.HeaderAbout>
