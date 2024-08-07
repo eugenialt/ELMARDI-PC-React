@@ -26,8 +26,16 @@ export const StyledHeader = {
     
   `,
 
+  HeaderLogoText: styled.div`
+   font-size: 50px;
+    cursor: pointer;
+    font-weight: 600;
+  `,
+
   HeaderLogo: styled.img`
     cursor: pointer;
+    width: 50px;
+    height: 50px;
   `,
 
   HeaderLine: styled.div`
