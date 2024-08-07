@@ -1,6 +1,7 @@
 import styled from "styled-components";
 import homeBackground from "../../assets/HomeBackground.png";
 import section3 from "../../assets/section3/block.svg";
+import fon from "../../assets/section4/fon.svg";
 
 export const StyledHome = {
   Section: styled.section`
@@ -72,6 +73,14 @@ export const StyledHome = {
   Title: styled.div`
     font-size: 2.7rem;
     color: white;
+    text-align: center;
+  `,
+
+  TitleChoise: styled.div`
+    font-size: 2.7rem;
+    color: white;
+    text-align: center;
+    margin-bottom: 50px;
   `,
 
   // Big -- 3 -- Section
@@ -99,15 +108,14 @@ export const StyledHome = {
   `,
 
   FLexLineBox: styled.div`
-  position: relative; /* Используется для позиционирования стрелочки относительно текста */
+    position: relative; /* Используется для позиционирования стрелочки относительно текста */
     margin-bottom: 20px; /* Отступ снизу */
   `,
 
   TextP: styled.div`
-  color: white;
-  font-size: 25px;
-
-     `,
+    color: white;
+    font-size: 25px;
+  `,
 
   PunktDescription: styled.div`
     color: white;
@@ -129,13 +137,28 @@ export const StyledHome = {
     max-width: 50%;
     height: auto;
   `,
-  Line3: styled.img`
-  `,
+  Line3: styled.img``,
 
   FlexItemImageTwo: styled.img`
     flex: 1;
     max-width: 50%;
     height: auto;
     padding-right: 50px;
+  `,
+
+  // -- Section -- 4 --
+
+  ContainerChoice: styled.div`
+    width: 100%;
+    height: 600px;
+    background-image: url(${fon});
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
   `,
 };

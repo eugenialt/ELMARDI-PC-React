@@ -37,8 +37,8 @@ export const Home = () => {
         <S.FlexContainer>
           <S.FlexItem>
             <S.FLexLineBox>
-            <S.Line3 src={line3}></S.Line3>
-            <S.Title>ПРОФЕССИОНАЛИЗМ</S.Title>
+              <S.Line3 src={line3}></S.Line3>
+              <S.Title>ПРОФЕССИОНАЛИЗМ</S.Title>
             </S.FLexLineBox>
             <S.PunktDescription>
               Высококвалифицированные сотрудники
@@ -52,38 +52,46 @@ export const Home = () => {
         </S.FlexContainer>
 
         <S.FlexContainer>
-        <S.FlexItemImageTwo src={img2}></S.FlexItemImageTwo>
+          <S.FlexItemImageTwo src={img2}></S.FlexItemImageTwo>
           <S.FlexItem>
             <S.Line3 src={line3}></S.Line3>
             <S.Title>ЭФФЕКТИВНОСТЬ</S.Title>
             <S.PunktDescription>
-            Снижение нагрузки на бухгалтера и отдел кадров            </S.PunktDescription>
-            <S.PunktDescription>Сокращение личной ответсвенности</S.PunktDescription>
+              Снижение нагрузки на бухгалтера и отдел кадров{" "}
+            </S.PunktDescription>
             <S.PunktDescription>
-            Нет необходимости набирать целый штаб сотрудников
+              Сокращение личной ответсвенности
+            </S.PunktDescription>
+            <S.PunktDescription>
+              Нет необходимости набирать целый штаб сотрудников
             </S.PunktDescription>
           </S.FlexItem>
-          
         </S.FlexContainer>
 
         <S.FlexContainer>
           <S.FlexItem>
             <S.FLexLineBox>
-            <S.Line3 src={line3}></S.Line3>
-            <S.Title>ЭКОНОМИЯ </S.Title>
+              <S.Line3 src={line3}></S.Line3>
+              <S.Title>ЭКОНОМИЯ </S.Title>
             </S.FLexLineBox>
             <S.PunktDescription>
-            Снижение затрат по выплате заработной платы
-
+              Снижение затрат по выплате заработной платы
             </S.PunktDescription>
-            <S.PunktDescription>Отсутсвие выплат сторонним 
-            </S.PunktDescription>
+            <S.PunktDescription>Отсутсвие выплат сторонним</S.PunktDescription>
             <S.TextP>организациям и лицензионных сборов</S.TextP>
-            
           </S.FlexItem>
           <S.FlexItemImage src={img3}></S.FlexItemImage>
         </S.FlexContainer>
       </S.SectionBig>
+
+      <S.Section>
+        <S.ContainerChoice>
+          <S.TitleChoise>
+            РАСКРОЙ ГРАНИЦЫ С НАМИ: ТАМОЖЕННЫЕ УСЛУГИ С ИННОВАЦИОННЫМ ПОДХОДОМ
+          </S.TitleChoise>
+          <S.HomeButton>КОНСУЛЬТАЦИЯ</S.HomeButton>
+        </S.ContainerChoice>
+      </S.Section>
     </>
   );
 };
