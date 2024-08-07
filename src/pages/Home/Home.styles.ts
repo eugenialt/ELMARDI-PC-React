@@ -6,23 +6,27 @@ import fon from "../../assets/section4/fon.svg";
 export const StyledHome = {
   Section: styled.section`
     color: #fafafa;
-    height: 100vh;
+  height: 100vh;
+
+  justify-content: center;
+  align-items: center;
   `,
   HomeContainer: styled.div`
-    position: absolute;
-    top: 0;
-    left: 0;
     width: 100%;
-    height: 100%;
-    background-image: url(${homeBackground});
-    background-size: cover;
-    background-position: center;
+  height: 100%;
+  background-image: url(${homeBackground});
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   `,
 
   HomeBlock: styled.div`
     display: flex;
     flex-direction: column;
     justify-content: center;
+    text-align: center;
     align-items: center;
     line-height: 1;
     padding: 50px 0 0 0;
@@ -147,6 +151,8 @@ export const StyledHome = {
   `,
 
   // -- Section -- 4 --
+
+  SectionChoise: styled.section``,
 
   ContainerChoice: styled.div`
     width: 100%;
