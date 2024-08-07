@@ -1,5 +1,6 @@
 import styled from "styled-components";
 import homeBackground from "../../assets/HomeBackground.png";
+import section3 from "../../assets/section3/block.svg";
 
 export const StyledHome = {
   Section: styled.section`
@@ -15,7 +16,6 @@ export const StyledHome = {
     background-image: url(${homeBackground});
     background-size: cover;
     background-position: center;
-    
   `,
 
   HomeBlock: styled.div`
@@ -50,9 +50,92 @@ export const StyledHome = {
     font-size: 1.5rem;
     font-weight: 500;
     margin-bottom: 7px;
-    
   `,
 
-  HomeLine: styled.img`
+  HomeLine: styled.img``,
+
+  // Section -- 3 -- Litle
+
+  SectionLitle: styled.section`
+    width: 100%;
+
+    margin: 0 auto;
+    background-image: url(${section3});
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0px;
+    color: white;
+  `,
+
+  Title: styled.div`
+    font-size: 2.7rem;
+    color: white;
+  `,
+
+  // Big -- 3 -- Section
+  SectionBig: styled.section`
+    width: 100%;
+    background-color: #202e42;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0px;
+    height: 100%;
+    margin: 0 auto;
+  `,
+  FlexContainer: styled.div`
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    align-items: center;
+  `,
+  FlexItem: styled.div`
+    flex: 1;
+  `,
+
+  FLexLineBox: styled.div`
+  position: relative; /* Используется для позиционирования стрелочки относительно текста */
+    margin-bottom: 20px; /* Отступ снизу */
+  `,
+
+  TextP: styled.div`
+  color: white;
+  font-size: 25px;
+
+     `,
+
+  PunktDescription: styled.div`
+    color: white;
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    font-size: 25px;
+
+    &::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 20px;
+    }
+  `,
+  FlexItemImage: styled.img`
+    flex: 1;
+    max-width: 50%;
+    height: auto;
+  `,
+  Line3: styled.img`
+  `,
+
+  FlexItemImageTwo: styled.img`
+    flex: 1;
+    max-width: 50%;
+    height: auto;
+    padding-right: 50px;
   `,
 };
