@@ -1,14 +1,19 @@
 import styled from "styled-components";
 
 export const StyledFooter = {
-  Footer: styled.footer`
-    position: relative;
+  Container: styled.div`
+    margin-top: auto; /* Это обеспечит, что footer всегда будет внизу */
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 60px 90px;
     color: #202e42;
   `,
+
+  Footer: styled.footer`
+  display: flex;
+    flex-direction: column;
+     `,
 
   FooterContainer: styled.div`
     display: flex;
@@ -78,7 +83,6 @@ export const StyledFooter = {
 
   IconHome: styled.img`
     position: absolute;
-    top: 15%;
     right: 3%;
     transform: translateX(-50%);
     width: 50px;

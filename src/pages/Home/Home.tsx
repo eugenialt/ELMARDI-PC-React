@@ -5,10 +5,12 @@ import line3 from "../../assets/section3/line3.svg";
 import img1 from "../../assets/section3/img1.svg";
 import img2 from "../../assets/section3/img2.svg";
 import img3 from "../../assets/section3/img3.svg";
+import { Header } from "../../Components/Header/Header";
 
 export const Home = () => {
   return (
     <>
+    <Header textColor="white" />
       <S.Section>
         <S.HomeContainer>
           <S.HomeBlock>

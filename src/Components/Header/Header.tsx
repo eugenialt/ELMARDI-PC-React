@@ -1,16 +1,28 @@
 import { StyledHeader as S } from "./Header.style";
 import logo from '../../assets/logo.png';
-export const Header = () => {
+import { useNavigate } from "react-router-dom";
+  interface HeaderProps {
+  textColor?: string; // Используем пропс для цвета текста
+}
+
+export const Header: React.FC<HeaderProps> = ({ textColor = 'black' }) => {
+  const navigate = useNavigate();
+
+  const handleHomeClick = () => {
+    navigate("/");
+  };
+  const handleServiceClick = () => {
+    navigate("/services");
+  };
+  
   return (
-    <S.HeaderSection>
-    <S.HeaderContainer>
-      <S.HeaderLogo src={logo} />
+    <S.HeaderContainer textColor={textColor}>
+      <S.HeaderLogo src={logo} onClick={handleHomeClick}/>
       <S.HeaderLine />
-      <S.HeaderServices>Услуги</S.HeaderServices>
+      <S.HeaderServices onClick={handleServiceClick}>Услуги</S.HeaderServices>
       <S.HeaderAbout>О комании</S.HeaderAbout>
       <S.HeaderNumber>+375 44 535-00-52</S.HeaderNumber>
       <S.HeaderButton>ЗАКАЗАТЬ ЗВОНОК</S.HeaderButton>
     </S.HeaderContainer>
-    </S.HeaderSection>
   );
 };
