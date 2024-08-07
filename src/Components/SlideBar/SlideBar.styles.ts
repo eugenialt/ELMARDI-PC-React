@@ -1,7 +1,7 @@
 import styled from "styled-components";
 
 export const StyledSlideBar = {
-    SlideBarContainer: styled.div`
+  SlideBarContainer: styled.div`
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -20,11 +20,11 @@ export const StyledSlideBar = {
     font-weight: 400;
     text-align: center;
     color: black;
-    margin: 0 20px; 
+    margin: 0 20px;
   `,
 
   SlideLine: styled.div`
-    flex-grow: 1;   
+    flex-grow: 1;
     height: 1px;
     background-color: black;
   `,
@@ -38,8 +38,8 @@ export const StyledSlideBar = {
   SlidebarImage: styled.img``,
 
   Button: styled.button`
-  background-color: #202E42;
-    color: #B9A883;
+    background-color: #202e42;
+    color: #b9a883;
     border: none;
     cursor: pointer;
     padding: 10px 20px;
@@ -47,5 +47,4 @@ export const StyledSlideBar = {
     font-weight: 500;
     margin-bottom: 7px;
   `,
-
-};  
+};

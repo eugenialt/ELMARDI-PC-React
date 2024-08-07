@@ -1,17 +1,16 @@
 import { StyledHome as S } from "./Home.styles";
-import { Header } from "../../Components/Header/Header";
 import line from "../../assets/line.svg";
 import { SlideBar } from "../../Components/SlideBar/SlideBar";
 import line3 from "../../assets/section3/line3.svg";
 import img1 from "../../assets/section3/img1.svg";
 import img2 from "../../assets/section3/img2.svg";
 import img3 from "../../assets/section3/img3.svg";
+
 export const Home = () => {
   return (
     <>
       <S.Section>
         <S.HomeContainer>
-          <Header />
           <S.HomeBlock>
             <S.HomeTitle>ELMARDI</S.HomeTitle>
             <S.HomeSubtitle>профессиональные таможенные услуги</S.HomeSubtitle>
@@ -84,14 +83,14 @@ export const Home = () => {
         </S.FlexContainer>
       </S.SectionBig>
 
-      <S.Section>
+      <S.SectionChoise>
         <S.ContainerChoice>
           <S.TitleChoise>
             РАСКРОЙ ГРАНИЦЫ С НАМИ: ТАМОЖЕННЫЕ УСЛУГИ С ИННОВАЦИОННЫМ ПОДХОДОМ
           </S.TitleChoise>
           <S.HomeButton>КОНСУЛЬТАЦИЯ</S.HomeButton>
         </S.ContainerChoice>
-      </S.Section>
+      </S.SectionChoise>
     </>
   );
 };
