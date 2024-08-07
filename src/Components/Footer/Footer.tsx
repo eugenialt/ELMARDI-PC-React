@@ -7,6 +7,7 @@ import home from "../../assets/footer/home.svg";
 export const Footer = () => {
   return (
     <S.Footer>
+      <S.Container>
       <S.FooterContainer>
         <S.FooterLogo src={logo} />
         <S.FooterBlock>
@@ -45,6 +46,7 @@ export const Footer = () => {
       </S.FooterContainer>
 
       <S.IconHome src={home}></S.IconHome>
+      </S.Container>
     </S.Footer>
   );
 };

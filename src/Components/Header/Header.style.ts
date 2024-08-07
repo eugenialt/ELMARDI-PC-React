@@ -1,16 +1,20 @@
 import styled from "styled-components";
 
+interface HeaderContainerProps {
+  textColor?: string;
+}
+
 export const StyledHeader = {
   HeaderSection: styled.section`
     position: relative;
-    color: #fff;
     display: flex;
     flex-direction: column;
     justify-content: center;
   
   `,
 
-  HeaderContainer: styled.header`
+ HeaderContainer :styled.div<HeaderContainerProps>`
+  color: ${({ textColor }) => textColor || 'black'};
     position: absolute; 
     top: 0;
     left: 0;
@@ -18,8 +22,8 @@ export const StyledHeader = {
     justify-content: space-between;
     align-items: center;
     padding: 50px 90px; 
-    color: #fff;
     gap: 25px;
+    
   `,
 
   HeaderLogo: styled.img`
