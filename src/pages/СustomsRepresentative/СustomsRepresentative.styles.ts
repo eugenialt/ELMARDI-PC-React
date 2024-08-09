@@ -80,7 +80,7 @@ export const StyledСustomsRepresentative = {
     flex-direction: column;
     justify-content: center;
     margin-bottom: 20px;
-    width: 75%;
+    width: 94%;
   `,
 
   CustomerButton: styled.button`
