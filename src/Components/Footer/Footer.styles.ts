@@ -52,6 +52,7 @@ export const StyledFooter = {
   FooterDescription: styled.div`
     line-height: 1.5;
     font-size: 20px;
+    cursor: pointer;
   `,
 
   FooterButton: styled.button`

@@ -23,6 +23,39 @@ export const Footer = () => {
       behavior: 'smooth'
     });
   };
+
+  const handleToCustomer = () => {
+    navigate("/customer");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  const handleToDocumentation = () => {
+    navigate("/documentation");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  
+  const handleHWarehouseClick = () => {
+    navigate("/warehouseservices");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  const handleHTransportClick = () => {
+    navigate("/transportservices");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
   
 
   return (
@@ -32,10 +65,10 @@ export const Footer = () => {
         <S.FooterLogo onClick={handleHomeClick} src={logo} />
         <S.FooterBlock>
           <S.FooterTitle>Услуги</S.FooterTitle>
-          <S.FooterDescription>Таможенный представитель</S.FooterDescription>
-          <S.FooterDescription>Документации</S.FooterDescription>
-          <S.FooterDescription>Складские услуги</S.FooterDescription>
-          <S.FooterDescription>Транспортные услуги</S.FooterDescription>
+          <S.FooterDescription onClick={handleToCustomer}>Таможенный представитель</S.FooterDescription>
+          <S.FooterDescription onClick={handleToDocumentation}>Документации</S.FooterDescription>
+          <S.FooterDescription onClick={handleHWarehouseClick}>Складские услуги</S.FooterDescription>
+          <S.FooterDescription onClick={handleHTransportClick}>Транспортные услуги</S.FooterDescription>
         </S.FooterBlock>
 
         <S.FooterBlock>
