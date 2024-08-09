@@ -6,7 +6,7 @@ export const StyledFooter = {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 60px 90px;
+    padding: 60px 30px;
     color: #202e42;
   `,
 

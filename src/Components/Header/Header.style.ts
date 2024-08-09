@@ -24,7 +24,7 @@ export const StyledHeader = {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 50px 90px; 
+    padding: 50px 75px; 
     gap: 25px;
   `,
 
