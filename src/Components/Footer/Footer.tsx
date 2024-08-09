@@ -4,12 +4,32 @@ import email from "../../assets/footer/email.svg";
 import inst from "../../assets/footer/inst.svg";
 import place from "../../assets/footer/place.svg";
 import home from "../../assets/footer/home.svg";
+import { useNavigate } from "react-router";
 export const Footer = () => {
+
+  const navigate = useNavigate();
+
+  const handleHomeClick = () => {
+    navigate('/'); // Переключение на домашнюю страницу
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  const handleUpClick = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+  
+
   return (
     <S.Footer>
       <S.Container>
       <S.FooterContainer>
-        <S.FooterLogo src={logo} />
+        <S.FooterLogo onClick={handleHomeClick} src={logo} />
         <S.FooterBlock>
           <S.FooterTitle>Услуги</S.FooterTitle>
           <S.FooterDescription>Таможенный представитель</S.FooterDescription>
@@ -45,7 +65,7 @@ export const Footer = () => {
         </S.FooterBlock>
       </S.FooterContainer>
 
-      <S.IconHome src={home}></S.IconHome>
+      <S.IconHome onClick={handleUpClick} src={home}></S.IconHome>
       </S.Container>
     </S.Footer>
   );
