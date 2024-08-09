@@ -7,6 +7,7 @@ import { About } from "./pages/About/About";
 import { СustomsRepresentative } from "./pages/СustomsRepresentative/СustomsRepresentative";
 import { Documentation } from "./pages/Documentation/Documentation";
 import { WarehouseServices } from "./pages/WarehouseServices/WarehouseServices";
+import { TransportServices } from "./pages/TransportServices/TransportServices";
 function App() {
   return (
     <>
@@ -19,6 +20,7 @@ function App() {
           <Route path="/customer" element={<СustomsRepresentative />} />
           <Route path="/documentation" element={<Documentation />} />
           <Route path="/warehouseservices" element={<WarehouseServices />} />
+          <Route path="/transportservices" element={<TransportServices />} />
         </Routes>
       </main>
       <Footer />
