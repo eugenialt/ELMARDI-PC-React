@@ -24,8 +24,8 @@ export const StyledHeader = {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 50px 75px; 
-    gap: 25px;
+    padding: 50px 110px; 
+    gap: 20px;
   `,
 
   HeaderLogoText: styled.div`

@@ -2,12 +2,12 @@ import styled from "styled-components";
 
 export const StyledServices = {
   ServicesSectionLittle: styled.section`
-    padding: 160px 90px 0px 90px;
+    padding: 160px 110px 0px 110px;
   `,
 
   ServicesSection: styled.section`
-  margin-bottom: 40px;
-    padding: 0px 90px;
+    margin-bottom: 40px;
+    padding: 0px 110px;
   `,
 
   SecvicesBanner: styled.img`
@@ -21,7 +21,7 @@ export const StyledServices = {
   `,
 
   ServicesContainer: styled.div`
-    padding: 20px 90px;
+    padding: 20px 0px;
   `,
 
   SlideBarWrapper: styled.div`
@@ -57,24 +57,24 @@ export const StyledServices = {
     height: auto;
   `,
 
-  ServiceTitle: styled.div`
-  `,
+  ServiceTitle: styled.div``,
 
   ServiceWrapperBackground: styled.div``,
 
   ServiceDescription: styled.div``,
 
   ServiceButton: styled.button`
-  position: absolute;
-    bottom: 3%;
-    left: 3%;
-    right: 50%;
-    color: #202E42;
-    font-size: 24px;
-    background-color: #B9A883;
-    padding: 10px 10px;
+    position: absolute;
+    bottom: 4%;
+    left: 5%;
+    right: 59%;
+    color: #202e42;
+    font-size: 23px;
+    background-color: #b9a883;
+    padding: 12px 20px;
     z-index: 2;
     cursor: pointer;
+    font-weight: 700;
   `,
 
   Row: styled.div`

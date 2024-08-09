@@ -4,6 +4,7 @@ import { Footer } from "./Components/Footer/Footer";
 import { Header } from "./Components/Header/Header";
 import { Services } from "./pages/Services/Services";
 import { About } from "./pages/About/About";
+import { СustomsRepresentative } from "./pages/СustomsRepresentative/СustomsRepresentative";
 function App() {
   return (
     <>
@@ -13,6 +14,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
           <Route path="/about" element={<About/>} />
+          <Route path="/customer" element={<СustomsRepresentative />} />
         </Routes>
       </main>
       <Footer />

@@ -3,11 +3,11 @@ import fon1 from "../../assets/about/fon1.svg";
 
 export const StyledAbout = {
   AboutSectionLittle: styled.section`
-    padding: 160px 70px 35px 70px;
+    padding: 160px 110px 35px 110px;
   `,
 
   AboutSection: styled.section`
-    padding: 30px 70px 30px 70px;
+    padding: 30px 110px 30px 110px;
   `,
 
   AboutContainerLittleSection: styled.div`
@@ -61,7 +61,7 @@ export const StyledAbout = {
     margin: 0 auto;
     justify-content: center;
     align-items: center;
-    width: 100%;
+    padding: 0px 110px;
     padding-bottom: 30px;
     height: 281px;
   `,
