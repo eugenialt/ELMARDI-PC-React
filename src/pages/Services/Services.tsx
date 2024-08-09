@@ -17,6 +17,11 @@ export const Services = () => {
   const handleToDocumentation = () => {
     navigate("/documentation");
   };
+
+  
+  const handleHWarehouseClick = () => {
+    navigate("/warehouseservices");
+  };
   
   return (
     <div style={{ backgroundColor: "white", minHeight: "100vh" }}>
@@ -67,7 +72,7 @@ export const Services = () => {
               <S.ServiceWrapperBackground>
                 <S.ServiceImage src={servise}></S.ServiceImage>
                 <S.ServiceDescription></S.ServiceDescription>
-                <S.ServiceButton>ПОДРОБНЕЕ</S.ServiceButton>
+                <S.ServiceButton onClick={handleHWarehouseClick}>ПОДРОБНЕЕ</S.ServiceButton>
               </S.ServiceWrapperBackground>
             </S.ServiceWrapperImage>
 

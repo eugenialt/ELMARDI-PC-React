@@ -64,8 +64,8 @@ export const StyledСustomsRepresentative = {
   `,
 
   CustomImage: styled.img`
-    height: 250px;
-    width: auto;
+    width: 600px;
+    height: auto;
   `,
 
   CustomTitle: styled.div`
@@ -86,7 +86,7 @@ export const StyledСustomsRepresentative = {
   CustomerButton: styled.button`
     position: absolute;
     color: #202e42;
-    font-size: 20px;
+    font-size: 17px;
     background-color: #b9a883;
     padding: 5px 20px;
     cursor: pointer;
@@ -145,7 +145,7 @@ export const StyledСustomsRepresentative = {
   CustomerButtonWhite: styled.button`
     position: absolute;
     color: #b9a883;
-    font-size: 20px;
+    font-size: 17px;
     background-color: #202e42;
     padding: 5px 20px;
     cursor: pointer;
