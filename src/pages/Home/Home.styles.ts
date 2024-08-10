@@ -5,11 +5,8 @@ import fon from "../../assets/section4/fon.svg";
 
 export const StyledHome = {
   Section: styled.section`
-    color: #fafafa;
+    color: #fafafa; 
   height: 100vh;
-
-  justify-content: center;
-  align-items: center;
   `,
   HomeContainer: styled.div`
     width: 100%;
@@ -30,6 +27,10 @@ export const StyledHome = {
     align-items: center;
     line-height: 1;
     padding: 50px 0 0 0;
+
+    @media (max-width: 1990px) {
+      padding: 50px 0 0 0 ;
+    }
   `,
   HomeTitle: styled.div`
     font-size: 6rem;
@@ -149,6 +150,10 @@ export const StyledHome = {
     height: auto;
     padding-right: 50px;
   `,
+
+  LineTextContainer: styled.div`
+  display: flex;
+  gap: 20px;`,
 
   // -- Section -- 4 --
 

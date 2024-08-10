@@ -38,8 +38,10 @@ export const Home = () => {
         <S.FlexContainer>
           <S.FlexItem>
             <S.FLexLineBox>
+              <S.LineTextContainer>
               <S.Line3 src={line3}></S.Line3>
               <S.Title>ПРОФЕССИОНАЛИЗМ</S.Title>
+              </S.LineTextContainer>
             </S.FLexLineBox>
             <S.PunktDescription>
               Высококвалифицированные сотрудники
@@ -55,8 +57,10 @@ export const Home = () => {
         <S.FlexContainer>
           <S.FlexItemImageTwo src={img2}></S.FlexItemImageTwo>
           <S.FlexItem>
+          <S.LineTextContainer>
             <S.Line3 src={line3}></S.Line3>
             <S.Title>ЭФФЕКТИВНОСТЬ</S.Title>
+            </S.LineTextContainer>
             <S.PunktDescription>
               Снижение нагрузки на бухгалтера и отдел кадров{" "}
             </S.PunktDescription>
@@ -72,8 +76,10 @@ export const Home = () => {
         <S.FlexContainer>
           <S.FlexItem>
             <S.FLexLineBox>
+              <S.LineTextContainer>
               <S.Line3 src={line3}></S.Line3>
               <S.Title>ЭКОНОМИЯ </S.Title>
+              </S.LineTextContainer>
             </S.FLexLineBox>
             <S.PunktDescription>
               Снижение затрат по выплате заработной платы

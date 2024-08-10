@@ -17,39 +17,96 @@ export const StyledHeader = {
   `,
 
   HeaderContainer: styled.div<HeaderContainerProps>`
-    color: ${({ textColor }) => textColor || 'black'};
-    position: absolute; 
-    top: 0;
-    left: 0;
+    color: ${({ textColor }) => textColor || "black"};
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 50px 110px; 
-    gap: 20px;
+    padding: 50px 75px;
+    gap: 25px;
+
+    @media (max-width: 1990px) {
+      padding: 40px 60px;
+    }
+
+    @media (max-width: 1440px) {
+      padding: 30px 45px;
+    }
+
+    @media (max-width: 1024px) {
+      display: flex;
+      justify-content: flex-start;s
+    }
+
+    @media (max-width: 768px) {
+    }
+
+    @media (max-width: 480px) {
+    }
   `,
 
   HeaderLogoText: styled.div`
     font-size: 50px;
     cursor: pointer;
     font-weight: 600;
+
+    @media (max-width: 768px) {
+      font-size: 40px;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 30px;
+    }
   `,
 
   HeaderLogo: styled.img`
     cursor: pointer;
     width: 50px;
     height: 50px;
+
+    @media (max-width: 1024px) {
+      width: 40px;
+      height: 40px;
+    }
+
+    @media (max-width: 768px) {
+      width: 40px;
+      height: 40px;
+    }
+
+    @media (max-width: 480px) {
+      width: 30px;
+      height: 30px;
+    }
   `,
 
   HeaderLine: styled.div`
     width: 23rem;
     height: 1px;
     background-color: #fff;
+
+    @media (max-width: 1024px) {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      width: 18rem;
+    }
+
+    @media (max-width: 480px) {
+      width: 12rem;
+    }
   `,
 
   HeaderServices: styled.div<NavItemProps>`
     font-size: 18px;
     cursor: pointer;
     position: relative;
+
     ${({ isActive }) =>
       isActive &&
       `
@@ -64,12 +121,24 @@ export const StyledHeader = {
           left: 0;
         }
     `}
+    @media (max-width: 1024px) {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 16px;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 14px;
+    }
   `,
 
   HeaderAbout: styled.div<NavItemProps>`
     font-size: 18px;
     cursor: pointer;
     position: relative;
+
     ${({ isActive }) =>
       isActive &&
       `
@@ -78,17 +147,41 @@ export const StyledHeader = {
           display: block;
           width: 100%;
           height: 2px;
-          background-color: #000; /* Цвет линии под активным элементом */
+          background-color: #000;
           position: absolute;
           bottom: -1px;
           left: 0;
         }
     `}
+
+    @media (max-width: 1024px) {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 16px;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 14px;
+    }
   `,
 
   HeaderNumber: styled.div`
     font-size: 18px;
     cursor: pointer;
+
+    @media (max-width: 1024px) {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 16px;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 14px;
+    }
   `,
 
   HeaderButton: styled.button`
@@ -98,5 +191,63 @@ export const StyledHeader = {
     cursor: pointer;
     padding: 10px 20px;
     font-weight: 500;
+
+    @media (max-width: 1024px) {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      padding: 8px 16px;
+    }
+
+    @media (max-width: 480px) {
+      padding: 6px 12px;
+      font-size: 14px;
+    }
+  `,
+
+  IconMenu: styled.img``,
+
+  HeaderMenu: styled.div<HeaderContainerProps>`
+    display: none; /* По умолчанию скрыть меню */
+
+    @media (max-width: 1024px) {
+      color: ${({ textColor }) => textColor || "black"};
+      display: block;
+      position: absolute;
+      top: 10%;
+      right: 12%;
+      transform: translate(-50%, -50%);
+    }
+  `,
+
+  HeaderMenuButton: styled.button`
+    background: none;
+    color: #202e42;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    font-weight: 500;
+  `,
+
+  HeaderDropdown: styled.div<{ isVisible: boolean }>`
+    display: ${({ isVisible }) => (isVisible ? "block" : "none")};
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    min-width: 150px;
+  `,
+
+  HeaderDropdownItem: styled.div`
+    padding: 10px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #f0f0f0;
+    }
   `,
 };
