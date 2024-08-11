@@ -57,10 +57,9 @@ export const StyledSlideBar = {
       }
 
       @media (max-width: 400px) {
-                  width: 90vw;
-            height: 49vh;
+        width: 90vw;
+        height: 49vh;
       }
-
     }
   `,
 

@@ -3,6 +3,10 @@ import styled from "styled-components";
 export const StyledServices = {
   ServicesSectionLittle: styled.section`
     padding: 160px 110px 0px 110px;
+
+    @media (max-width: 990px) {
+      padding: 160px 15px 0px 15px;
+    }
   `,
 
   ServicesSection: styled.section`
@@ -10,6 +14,15 @@ export const StyledServices = {
     justify-content: center;
     margin-bottom: 152px;
     padding: 0px 110px;
+
+    @media (max-width: 990px) {
+      padding: 0px 0px;
+      flex-direction: column;
+    }
+
+    @media (max-width: 640px) {
+      margin-bottom: 110px;
+    }
   `,
 
   SecvicesBanner: styled.img`
@@ -21,7 +34,9 @@ export const StyledServices = {
     width: 100%;
     margin-bottom: 20px;
 
-
+    @media (max-width: 1024px) {
+      
+    }
   `,
 
   ServicesContainer: styled.div`
@@ -63,14 +78,22 @@ export const StyledServices = {
       height: 500px;
       width: 500px;
     }
-      
+
+    @media (max-width: 990px) {
+      width: 460px;
+      height: 450px;
+    }
+
+    @media (max-width: 360px) {
+      width: 333px;
+      height: 310px;
+    }
   `,
 
   ServiceImage: styled.img`
     width: 100%;
     background: rgba(0, 0, 0, 0.2);
     height: auto;
-    
   `,
 
   ServiceTitle: styled.div``,
@@ -99,12 +122,31 @@ export const StyledServices = {
       right: 58%;
       padding: 20px 49px;
     }
-          @media (max-width: 1699px) {
+    @media (max-width: 1699px) {
       position: absolute;
       bottom: -15%;
       left: 5%;
       right: 59%;
       padding: 10px;
+    }
+
+    @media (max-width: 990px) {
+    bottom: -20%;
+    }
+
+    @media (max-width: 560px) {
+      font-size: 25px;
+      bottom: -17%;
+      left: 5%;
+      right: 59%;
+      padding: 3px;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 18px;
+      bottom: -17%;
+      right: 58%;
+      padding: 8px;
     }
   `,
 
@@ -118,6 +160,13 @@ export const StyledServices = {
     @media (max-width: 1999px) {
       margin-bottom: 76px;
     }
+
+    @media (max-width:990px) {
+      margin-bottom: 0px;
+      flex-direction: column;
+      align-items: center;
+      gap: 100px;
+    }
   `,
 
   RowDown: styled.div`
@@ -125,5 +174,11 @@ export const StyledServices = {
     margin-top: -8%;
     gap: 16px;
     margin-bottom: 16px;
+
+    @media (max-width: 990px) {
+      flex-direction: column;
+      align-items: center;
+      gap: 100px;
+    }
   `,
 };
