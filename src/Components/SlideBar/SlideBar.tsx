@@ -1,13 +1,28 @@
+import { useEffect, useState } from "react";
 import { StyledSlideBar as S } from "./SlideBar.styles";
 import side1 from "../../assets/slide-1.svg";
 import side2 from "../../assets/slide-2.svg";
 import side3 from "../../assets/slide-3.svg";
-import { useState } from "react";
+import img1 from "../../assets/home/img1.svg";
+import img2 from "../../assets/home/img2.svg";
+import img3 from "../../assets/home/img3.svg";
 
 export const SlideBar = () => {
-
-    const images = [side1, side2, side3];
+  const [, setIsSmallScreen] = useState(window.innerWidth <= 1024);
+  const [images, setImages] = useState([side1, side2, side3]);
   const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    const handleResize = () => {
+      const smallScreen = window.innerWidth <= 1024;
+      setIsSmallScreen(smallScreen);
+      setImages(smallScreen ? [img1, img2, img3] : [side1, side2, side3]);
+    };
+
+    window.addEventListener('resize', handleResize);
+
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
 
   const handleImageClick = (direction: any) => {
     if (direction === 'left') {
@@ -20,6 +35,7 @@ export const SlideBar = () => {
       );
     }
   };
+
   return (
     <S.SlideBarContainer>
       <S.SlideBarWrapper>
@@ -29,7 +45,7 @@ export const SlideBar = () => {
       </S.SlideBarWrapper>
 
       <S.SlidebarImageContainer>
-      <S.SlidebarImage
+        <S.SlidebarImage
           src={images[currentIndex]}
           onClick={(e) => {
             const target = e.target as HTMLImageElement;

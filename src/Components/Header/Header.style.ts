@@ -14,6 +14,7 @@ export const StyledHeader = {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    
   `,
 
   HeaderContainer: styled.div<HeaderContainerProps>`
@@ -43,6 +44,7 @@ export const StyledHeader = {
     }
 
     @media (max-width: 768px) {
+      padding: 30px 20px; 
     }
 
     @media (max-width: 480px) {
@@ -218,9 +220,19 @@ export const StyledHeader = {
       top: 10%;
       right: 12%;
       transform: translate(-50%, -50%);
+   
     }
   `,
 
+  MenuTitle: styled.div`
+  font-weight: 800;
+  font-size: 25px;`,
+
+  FooterDescription: styled.div`
+  font-weight: 600;
+  font-size: 20px;
+  `,
+  
   HeaderMenuButton: styled.button`
     background: none;
     color: #202e42;
@@ -240,12 +252,15 @@ export const StyledHeader = {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     z-index: 1000;
     min-width: 150px;
+    padding: 106px 10px;
   `,
 
   HeaderDropdownItem: styled.div`
     padding: 10px;
     cursor: pointer;
 
+  font-weight: 800;
+  font-size: 25px;
     &:hover {
       background-color: #f0f0f0;
     }
