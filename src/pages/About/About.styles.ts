@@ -4,10 +4,18 @@ import fon1 from "../../assets/about/fon1.svg";
 export const StyledAbout = {
   AboutSectionLittle: styled.section`
     padding: 160px 110px 35px 110px;
+
+    @media (max-width: 990px) {
+        padding: 160px 30px 22px 30px;
+    }
   `,
 
   AboutSection: styled.section`
     padding: 30px 110px 30px 110px;
+
+    @media (max-width: 990px) {
+        padding: 30px 30px 22px 30px;
+    }
   `,
 
   AboutContainerLittleSection: styled.div`
@@ -19,6 +27,15 @@ export const StyledAbout = {
   AboutLogo: styled.img`
     width: 600px;
     height: auto;
+
+    @media (max-width: 1200px) {
+        width: 325px;
+    height: auto;
+    }
+
+    @media (max-width: 560px) {
+      width: 0px;
+    }
   `,
 
   AboutDescription: styled.div`
@@ -28,6 +45,12 @@ export const StyledAbout = {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
+    
+    @media (max-width: 1200px) {
+    font-size: 1rem;
+    width: 100%;
+    }
   `,
 
   SlideBarWrapper: styled.div`
@@ -64,12 +87,30 @@ export const StyledAbout = {
     padding: 0px 110px;
     padding-bottom: 30px;
     height: 281px;
+
+    @media (max-width: 990px) {
+    display: block; /* Смена на блочную модель при меньшем размере экрана */
+        padding: 20px;
+        height: 100%;
+  }
+
+    @media (max-width: 680px) {
+    }
   `,
 
   AboutFonItem: styled.div`
     position: relative;
     display: flex;
     justify-content: center;
+
+     @media (max-width: 990px) {
+    margin-bottom: 10px; /* Добавьте отступ снизу для элементов */
+    justify-content: center; /* Центрирование элементов по горизонтали */
+  }
+
+  @media (max-width: 680px) {
+  margin-bottom: 15px;
+  }
   `,
 
   AboutFonIcon: styled.img`
@@ -78,6 +119,14 @@ export const StyledAbout = {
     left: 10%;
     width: 60px;
     height: 60px;
+
+    @media (max-width: 990px) {
+    position: relative; /* Смена позиции на относительное при меньшем размере экрана */
+    left: -1%; /* Уменьшение отступа от левого края */
+    top: 0;
+    width: 30px; /* Уменьшение размера иконки */
+    height: 30px; /* Уменьшение размера иконки */
+  }
   `,
 
   AboutFonDescription: styled.div`
@@ -86,6 +135,13 @@ export const StyledAbout = {
     color: white;
     width: 60%;
     font-size: 25px;
+
+     @media (max-width: 990px) {
+     width:90%;
+    position: relative; /* Смена позиции на относительное при меньшем размере экрана */
+    left: 4%; /* Уменьшение отступа от левого края */
+    font-size: 18px; /* Уменьшение размера шрифта */
+  }
   `,
 
   //   -- Section --
@@ -104,6 +160,10 @@ export const StyledAbout = {
   AboutBlockContainer: styled.div`
     display: flex;
     color: #b9a883;
+
+     @media (max-width: 990px) {
+    display: block;
+  }
   `,
 
   AboutBlockTitle: styled.h1`
