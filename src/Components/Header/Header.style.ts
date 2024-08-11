@@ -25,7 +25,7 @@ export const StyledHeader = {
     transform: translate(-50%, -50%);
     width: 90%;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     padding: 50px 75px;
     gap: 25px;

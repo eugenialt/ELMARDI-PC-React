@@ -156,6 +156,9 @@ export const StyledHome = {
     justify-content: center;
     display: flex;
 
+    @media (max-width: 1990px ) {
+    width: 70%;}
+
     @media (max-width: 460px) {
       font-size: 15px;
       width: 70%;
@@ -165,13 +168,12 @@ export const StyledHome = {
 
   // Big -- 3 -- Section
   SectionBig: styled.section`
-    width: 100%;
     background-color: #202e42;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 60px 0px;
+  padding: 60px 120px;
     height: 100%;
     margin: 0 auto;
 

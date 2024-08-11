@@ -25,12 +25,16 @@ export const StyledSlideBar = {
   `,
 
   SlideBarTitle: styled.div`
- padding: 30px 0 30px;
-     font-size: 40px;
+       font-size: 40px;
     font-weight: 900;
     text-align: center;
     color: black;
     margin: 0 20px;
+
+    @media (max-width: 990px) {
+       padding: 30px 0 30px;
+
+    }
 
     @media (max-width: 480px) {
       font-size: 25px;

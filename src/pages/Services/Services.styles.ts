@@ -12,8 +12,12 @@ export const StyledServices = {
   ServicesSection: styled.section`
     display: flex;
     justify-content: center;
-    margin-bottom: 152px;
+    margin-bottom: 149px;
     padding: 0px 110px;
+
+    @media (max-width: 1500px) {
+      margin-bottom: 84px;
+    }
 
     @media (max-width: 990px) {
       padding: 0px 0px;
@@ -113,7 +117,7 @@ export const StyledServices = {
     left: 5%;
     right: 59%;
     color: #202e42;
-    font-size: 23px;
+    font-size: 19px;
     background-color: #b9a883;
     padding: 10px;
     z-index: 2;
