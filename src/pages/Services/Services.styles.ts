@@ -35,7 +35,6 @@ export const StyledServices = {
     margin-bottom: 20px;
 
     @media (max-width: 1024px) {
-      
     }
   `,
 
@@ -82,6 +81,12 @@ export const StyledServices = {
     @media (max-width: 990px) {
       width: 460px;
       height: 450px;
+    }
+
+    @media (max-width: 640px) {
+            width: 368px;
+        height: 360px;
+
     }
 
     @media (max-width: 360px) {
@@ -131,7 +136,7 @@ export const StyledServices = {
     }
 
     @media (max-width: 990px) {
-    bottom: -20%;
+      bottom: -20%;
     }
 
     @media (max-width: 560px) {
@@ -161,7 +166,7 @@ export const StyledServices = {
       margin-bottom: 76px;
     }
 
-    @media (max-width:990px) {
+    @media (max-width: 990px) {
       margin-bottom: 0px;
       flex-direction: column;
       align-items: center;
