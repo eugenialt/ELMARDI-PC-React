@@ -25,7 +25,7 @@ export const StyledSlideBar = {
   `,
 
   SlideBarTitle: styled.div`
- padding: 70px 0 70px;
+ padding: 30px 0 30px;
      font-size: 40px;
     font-weight: 900;
     text-align: center;
@@ -33,6 +33,7 @@ export const StyledSlideBar = {
     margin: 0 20px;
 
     @media (max-width: 480px) {
+      font-size: 25px;
       margin: 0 3px;
     }
   `,
@@ -100,7 +101,7 @@ export const StyledSlideBar = {
 
       @media (max-width: 400px) {
                    width: 90vw;
-            height: 59vh;
+            height: 45vh;
       
       }
     }
@@ -115,5 +116,9 @@ export const StyledSlideBar = {
     font-size: 1.5rem;
     font-weight: 500;
     margin-bottom: 7px;
+
+     @media (max-width: 990px) {
+      font-size: 0.7rem;}
+      padding: 8px 20px;
   `,
 };

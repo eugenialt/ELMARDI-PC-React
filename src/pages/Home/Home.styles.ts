@@ -17,11 +17,12 @@ export const StyledHome = {
       height: 120vh;
     }
     @media (max-width: 640px) {
-      height: 90vh;
+      height: 70vh;
     }
 
     @media (max-width: 400px) {
-      height: 90vh;
+      height: 65vh;
+      
     }
   `,
 
@@ -143,7 +144,7 @@ export const StyledHome = {
     }
 
     @media (max-width: 480px) {
-      font-size: 1.5rem;
+      font-size: 21px;
     }
   `,
 
@@ -218,7 +219,7 @@ export const StyledHome = {
 
   FLexLineBox: styled.div`
     position: relative;
-    margin-bottom: 20px;
+    margin-top: 18px;
   `,
 
   TextP: styled.div`
@@ -230,7 +231,7 @@ export const StyledHome = {
     color: white;
     position: relative;
     padding-left: 20px;
-    margin-bottom: 10px;
+    mmargin-top: 18px;
     font-size: 25px;
 
     &::before {
@@ -262,14 +263,14 @@ export const StyledHome = {
       width: 40%;
     }
 
-    @media (max-width: 990px) {
+    @media (max-width:  990px) {
       width: 100%;
     }
   `,
 
   Line3: styled.img`
     @media (max-width: 990px) {
-      width: 15%;
+      width: 10%;
       height: auto;
     }
   `,
@@ -291,8 +292,10 @@ export const StyledHome = {
   `,
 
   LineTextContainer: styled.div`
+  padding: 0px 0px;
     display: flex;
     gap: 20px;
+
   `,
 
   // -- Section -- 4 --
