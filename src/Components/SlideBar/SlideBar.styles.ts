@@ -52,8 +52,8 @@ export const StyledSlideBar = {
       z-index: -1;
 
       @media (max-width: 680px) {
-        width: 92vw;
-        height: 78vh;
+                    width: 86vw;
+            height: 58vh
       }
 
       @media (max-width: 400px) {

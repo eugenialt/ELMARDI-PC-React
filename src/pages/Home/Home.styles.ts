@@ -17,7 +17,7 @@ export const StyledHome = {
       height: 120vh;
     }
     @media (max-width: 640px) {
-      height: 95vh;
+      height: 75vh;
     }
 
     @media (max-width: 400px) {
