@@ -23,6 +23,12 @@ export const StyledFooter = {
       padding: 50px 50px;
     }
 
+    @media (max-width: 600px) {
+           flex-direction: unset;
+
+    align-items: inherit;
+    }
+
     @media (min-width: 1990px) {
       padding: 60px 120px;
     }

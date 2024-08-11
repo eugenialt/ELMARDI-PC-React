@@ -17,11 +17,11 @@ export const StyledHome = {
       height: 120vh;
     }
     @media (max-width: 640px) {
-      height: 75vh;
+      height: 90vh;
     }
 
     @media (max-width: 400px) {
-      height: 66vh;
+      height: 90vh;
     }
   `,
 
@@ -104,6 +104,10 @@ export const StyledHome = {
     font-size: 1.5rem;
     font-weight: 500;
     margin-bottom: 7px;
+
+    @media (max-width: 990px) {
+      font-size: 0.7rem;}
+      padding: 8px 20px;
   `,
 
   HomeLine: styled.img``,
@@ -122,12 +126,11 @@ export const StyledHome = {
     padding: 60px 0px;
     color: white;
 
-    @media (max-width: 480px) {
+    @media (max-width: 560px) {
       background-image: none;
       background-color: #202e42;
-      padding: 20px 0px;
+      margin-bottom: 0px;
     }
-
   `,
 
   Title: styled.div`
@@ -142,7 +145,6 @@ export const StyledHome = {
     @media (max-width: 480px) {
       font-size: 1.5rem;
     }
-
   `,
 
   TitleChoise: styled.div`
@@ -150,9 +152,13 @@ export const StyledHome = {
     color: white;
     text-align: center;
     margin-bottom: 50px;
+    justify-content: center;
+    display: flex;
 
     @media (max-width: 460px) {
-      font-size: 1.7rem;
+      font-size: 15px;
+      width: 70%;
+      margin-bottom: 15px;
     }
   `,
 
@@ -187,6 +193,9 @@ export const StyledHome = {
       align-items: center;
       display: flex;
       flex-direction: column;
+    }
+         @media (max-width: 680px) {
+      margin-bottom: 0px;
     }
   `,
 
@@ -240,7 +249,7 @@ export const StyledHome = {
     }
 
     @media (max-width: 480px) {
-    font-size: 16px;  
+      font-size: 16px;
     }
   `,
 
@@ -288,7 +297,8 @@ export const StyledHome = {
 
   // -- Section -- 4 --
 
-  SectionChoise: styled.section``,
+  SectionChoise: styled.section`
+  `,
 
   ContainerChoice: styled.div`
     width: 100%;
@@ -302,5 +312,10 @@ export const StyledHome = {
     justify-content: center;
     align-items: center;
     color: white;
+
+    @media (max-width: 990px) {
+      height: 168px;
+      padding-top: 14px;
+    }
   `,
 };

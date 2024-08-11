@@ -9,6 +9,12 @@ export const StyledSlideBar = {
 
     @media (max-width: 1024px) {
       padding: 25px 20px;
+      margin-bottom: 0px;
+    }
+
+    @media (max-width: 680px) {
+      padding: 0px 20px;
+      margin-bottom: 0px;
     }
   `,
 
@@ -16,24 +22,59 @@ export const StyledSlideBar = {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100%;
   `,
 
   SlideBarTitle: styled.div`
-    font-size: 40px;
-    font-weight: 400;
+ padding: 70px 0 70px;
+     font-size: 40px;
+    font-weight: 900;
     text-align: center;
     color: black;
     margin: 0 20px;
+
+    @media (max-width: 480px) {
+      margin: 0 3px;
+    }
   `,
 
   SlideLine: styled.div`
     flex-grow: 1;
     height: 1px;
     background-color: black;
+
+    @media (max-width: 1990px) {
+      width: 37rem;
+}
+
+    @media (max-width: 1500px) {
+      width: 30rem;}
+
+    @media (max-width: 1200px) {
+      width: 21rem;}
+
+
+    @media (max-width: 1024px) {
+      width: 200px;
+    }
+
+    @media (max-width: 680px) {
+      width: 72px;
+              margin: 0 10px;
+
+    }
+
+    @media (max-width: 460px) {
+        width: 65px;
+        margin: 0 10px;
+    }
+        @media (max-width: 400px) {
+        width: 32px;
+
+    }
   `,
 
-  SlidebarImageContainer: styled.div``,
+  SlidebarImageContainer: styled.div`
+  padding: 0px 0 20px 0;`,
 
   SlidebarImageTitle: styled.div``,
 
@@ -52,13 +93,15 @@ export const StyledSlideBar = {
       z-index: -1;
 
       @media (max-width: 680px) {
-                    width: 86vw;
-            height: 58vh
+                 width: 90vw;
+            height: 59vh;
+        
       }
 
       @media (max-width: 400px) {
-        width: 90vw;
-        height: 49vh;
+                   width: 90vw;
+            height: 59vh;
+      
       }
     }
   `,

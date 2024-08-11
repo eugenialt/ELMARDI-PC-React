@@ -99,7 +99,7 @@ export const Home = () => {
             <S.Title>ЭФФЕКТИВНОСТЬ</S.Title>
           </S.LineTextContainer>
           <S.PunktDescription>
-            Снижение нагрузки на бухгалтера и отдел кадров{" "}
+            Снижение нагрузки на бухгалтера и отдел кадров
           </S.PunktDescription>
           <S.PunktDescription>
             Сокращение личной ответсвенности

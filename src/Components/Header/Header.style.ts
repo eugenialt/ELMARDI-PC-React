@@ -218,7 +218,7 @@ export const StyledHeader = {
       display: block;
       position: absolute;
       top: 10%;
-      right: 12%;
+      right: -3%;
       transform: translate(-50%, -50%);
    
     }

@@ -3,12 +3,19 @@ import styled from "styled-components";
 export const StyledСustomsRepresentative = {
   CustomSection: styled.section`
     padding: 160px 110px 35px 110px;
+
+    @media (max-width: 990px) {
+      padding: 160px 10px 22px 10px;}
   `,
 
   CustomContainer: styled.div`
     display: flex;
     gap: 20px;
     margin-bottom: 30px;
+
+    @media (max-width: 990px) {
+     display: block;
+    }
   `,
 
   CustomTextContainer: styled.div``,
@@ -17,6 +24,11 @@ export const StyledСustomsRepresentative = {
     width: 600px;
     height: auto;
     flex: 1;
+
+    @media (max-width: 1200px) {
+      width: 0px  ;
+      height: auto;
+    }
   `,
 
   AboutDescription: styled.div`

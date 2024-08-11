@@ -58,7 +58,7 @@ export const SlideBar = () => {
             }
           }}
         />
-        <S.SlidebarImageTitle>Title</S.SlidebarImageTitle>
+        
       </S.SlidebarImageContainer>
       <S.Button>ПОДРОБНЕЕ</S.Button>
     </S.SlideBarContainer>
