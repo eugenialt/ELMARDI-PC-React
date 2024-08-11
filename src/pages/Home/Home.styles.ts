@@ -199,7 +199,12 @@ export const StyledHome = {
     color: white;
     
     z-index: 1;
-}}
+},
+
+  @media (max-width: 480px) {
+    left: 2%;}
+    
+}
 `,
 
   FLexLineBox: styled.div`
@@ -235,7 +240,7 @@ export const StyledHome = {
     }
 
     @media (max-width: 480px) {
-    font-size: 12px;  
+    font-size: 16px;  
     }
   `,
 
