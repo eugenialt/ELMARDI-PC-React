@@ -5,18 +5,56 @@ import fon from "../../assets/section4/fon.svg";
 
 export const StyledHome = {
   Section: styled.section`
-    color: #fafafa; 
-  height: 100vh;
+    color: #fafafa;
+    height: 140vh;
   `,
+
+  SectionSlide: styled.section`
+    color: #fafafa;
+    height: 100vh;
+
+    @media (max-width: 1000px) {
+      height: 120vh;
+    }
+    @media (max-width: 640px) {
+      height: 95vh;
+    }
+
+    @media (max-width: 400px) {
+      height: 66vh;
+    }
+  `,
+
   HomeContainer: styled.div`
     width: 100%;
-  height: 100%;
-  background-image: url(${homeBackground});
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    height: 100%;
+    background-image: url(${homeBackground});
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @keyframes droneFlyDown {
+      0% {
+        background-size: 120%;
+        background-position: center top;
+      }
+      50% {
+        background-size: 150%;
+        background-position: center 85%; /* Более длинная прокрутка вниз */
+      }
+      100% {
+        background-size: 120%;
+        background-position: center top;
+      }
+    }
+
+    animation: droneFlyDown 6s ease-in-out infinite;
+
+    @media (max-width: 1000px) {
+      background-size: contain;
+    }
   `,
 
   HomeBlock: styled.div`
@@ -26,25 +64,35 @@ export const StyledHome = {
     text-align: center;
     align-items: center;
     line-height: 1;
-    padding: 50px 0 0 0;
-
-    @media (max-width: 1990px) {
-      padding: 50px 0 0 0 ;
-    }
+    padding: 50px 20px 0 20px;
   `,
   HomeTitle: styled.div`
     font-size: 6rem;
     font-weight: 600;
+    line-height: 1.5;
+
+    @media (max-width: 560px) {
+      font-size: 4rem;
+    }
   `,
   HomeSubtitle: styled.div`
     font-size: 2rem;
     padding: 0px 0 15px 0;
+    line-height: 1.5;
+    @media (max-width: 560px) {
+      font-size: 1.7rem;
+    }
   `,
   HomeDescription: styled.div`
     font-size: 2rem;
     max-width: 52rem;
     text-align: center;
-    margin-bottom: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+
+    @media (max-width: 560px) {
+      font-size: 1.7rem;
+    }
   `,
 
   HomeButton: styled.button`
@@ -73,12 +121,28 @@ export const StyledHome = {
     align-items: center;
     padding: 60px 0px;
     color: white;
+
+    @media (max-width: 480px) {
+      background-image: none;
+      background-color: #202e42;
+      padding: 20px 0px;
+    }
+
   `,
 
   Title: styled.div`
     font-size: 2.7rem;
     color: white;
     text-align: center;
+
+    @media (max-width: 990px) {
+      font-size: 2rem;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.5rem;
+    }
+
   `,
 
   TitleChoise: styled.div`
@@ -86,6 +150,10 @@ export const StyledHome = {
     color: white;
     text-align: center;
     margin-bottom: 50px;
+
+    @media (max-width: 460px) {
+      font-size: 1.7rem;
+    }
   `,
 
   // Big -- 3 -- Section
@@ -99,7 +167,13 @@ export const StyledHome = {
     padding: 60px 0px;
     height: 100%;
     margin: 0 auto;
+
+    @media (max-width: 990px) {
+      display: block;
+      padding: 3px 0px;
+    }
   `,
+
   FlexContainer: styled.div`
     display: flex;
     flex-direction: row;
@@ -107,14 +181,30 @@ export const StyledHome = {
     align-items: flex-start;
     margin-bottom: 20px;
     align-items: center;
-  `,
-  FlexItem: styled.div`
-    flex: 1;
+
+    @media (max-width: 990px) {
+      justify-content: center;
+      align-items: center;
+      display: flex;
+      flex-direction: column;
+    }
   `,
 
+  FlexItem: styled.div`
+  flex: 1;
+
+  @media (max-width: 990px) {
+    position: absolute;
+    left: 7%;
+    color: white;
+    
+    z-index: 1;
+}}
+`,
+
   FLexLineBox: styled.div`
-    position: relative; /* Используется для позиционирования стрелочки относительно текста */
-    margin-bottom: 20px; /* Отступ снизу */
+    position: relative;
+    margin-bottom: 20px;
   `,
 
   TextP: styled.div`
@@ -136,24 +226,60 @@ export const StyledHome = {
       top: 0;
       font-size: 20px;
     }
+
+    @media (max-width: 1100px) {
+      font-size: 18px;
+    }
+    @media (max-width: 990px) {
+      font-size: 30px;
+    }
+
+    @media (max-width: 480px) {
+    font-size: 12px;  
+    }
   `,
+
   FlexItemImage: styled.img`
     flex: 1;
-    max-width: 50%;
+    width: 50%;
     height: auto;
+
+    @media (max-width: 1200px) {
+      width: 40%;
+    }
+
+    @media (max-width: 990px) {
+      width: 100%;
+    }
   `,
-  Line3: styled.img``,
+
+  Line3: styled.img`
+    @media (max-width: 990px) {
+      width: 15%;
+      height: auto;
+    }
+  `,
 
   FlexItemImageTwo: styled.img`
     flex: 1;
-    max-width: 50%;
+    width: 50%;
     height: auto;
     padding-right: 50px;
+
+    @media (max-width: 1100px) {
+      width: 40%;
+    }
+
+    @media (max-width: 990px) {
+      width: 100%;
+      padding-right: 0;
+    }
   `,
 
   LineTextContainer: styled.div`
-  display: flex;
-  gap: 20px;`,
+    display: flex;
+    gap: 20px;
+  `,
 
   // -- Section -- 4 --
 

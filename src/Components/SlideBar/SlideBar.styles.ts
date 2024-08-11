@@ -6,6 +6,10 @@ export const StyledSlideBar = {
     flex-direction: column;
     align-items: center;
     padding: 60px 90px;
+
+    @media (max-width: 1024px) {
+      padding: 25px 20px;
+    }
   `,
 
   SlideBarWrapper: styled.div`
@@ -35,7 +39,30 @@ export const StyledSlideBar = {
 
   SideBar: styled.div``,
 
-  SlidebarImage: styled.img``,
+  SlidebarImage: styled.img`
+    width: 100%;
+    height: 80vh;
+
+    object-fit: cover; /* Подгоняет изображение под размеры контейнера, сохраняя пропорции */
+
+    @media (max-width: 1024px) {
+      width: 100%;
+      height: 100vh;
+      object-fit: cover; /* Подгоняет изображение под размеры контейнера, сохраняя пропорции */
+      z-index: -1;
+
+      @media (max-width: 680px) {
+        width: 92vw;
+        height: 78vh;
+      }
+
+      @media (max-width: 400px) {
+                  width: 90vw;
+            height: 49vh;
+      }
+
+    }
+  `,
 
   Button: styled.button`
     background-color: #202e42;

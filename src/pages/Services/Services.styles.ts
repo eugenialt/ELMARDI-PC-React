@@ -6,7 +6,9 @@ export const StyledServices = {
   `,
 
   ServicesSection: styled.section`
-    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 152px;
     padding: 0px 110px;
   `,
 
@@ -18,6 +20,8 @@ export const StyledServices = {
     height: 100%;
     width: 100%;
     margin-bottom: 20px;
+
+
   `,
 
   ServicesContainer: styled.div`
@@ -47,14 +51,26 @@ export const StyledServices = {
 
   ServiceWrapperImage: styled.div`
     position: relative;
-    height: 100%;
-    width: 100%;
+    height: 700px;
+    width: 700px;
+
+    @media (max-width: 1440px) {
+      height: 500px;
+      width: 500px;
+    }
+
+    @media (max-width: 1699px) {
+      height: 500px;
+      width: 500px;
+    }
+      
   `,
 
   ServiceImage: styled.img`
     width: 100%;
     background: rgba(0, 0, 0, 0.2);
     height: auto;
+    
   `,
 
   ServiceTitle: styled.div``,
@@ -71,16 +87,37 @@ export const StyledServices = {
     color: #202e42;
     font-size: 23px;
     background-color: #b9a883;
-    padding: 12px 20px;
+    padding: 10px;
     z-index: 2;
     cursor: pointer;
     font-weight: 700;
+
+    @media (max-width: 1999px) {
+      position: absolute;
+      bottom: -15%;
+      left: 5%;
+      right: 58%;
+      padding: 20px 49px;
+    }
+          @media (max-width: 1699px) {
+      position: absolute;
+      bottom: -15%;
+      left: 5%;
+      right: 59%;
+      padding: 10px;
+    }
   `,
 
   Row: styled.div`
     display: flex;
     gap: 16px;
-    margin-bottom: 16px;
+    @media (max-width: 1440px) {
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 1999px) {
+      margin-bottom: 76px;
+    }
   `,
 
   RowDown: styled.div`

@@ -2,21 +2,29 @@ import styled from "styled-components";
 
 export const StyledFooter = {
   Container: styled.div`
-    margin-top: auto; /* Это обеспечит, что footer всегда будет внизу */
+    margin-top: auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 30px;
     color: #202e42;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      padding: 40px 20px; /* Увеличение отступов для экрана 740px */
+    }
+
     @media (min-width: 768px) {
       flex-direction: row;
       padding: 60px 30px;
       align-items: center;
     }
-    
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      padding: 50px 50px;
+    }
+
     @media (min-width: 1990px) {
-      padding: 60px 120px; /* Увеличение отступов на больших экранах */
+      padding: 60px 120px;
     }
   `,
 
@@ -31,14 +39,28 @@ export const StyledFooter = {
     flex-direction: column;
     align-items: center;
     width: 100%;
-    
+
+    @media (max-width: 460px) {
+    align-items: flex-start;
+    }
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
     @media (min-width: 768px) {
       flex-direction: row;
       justify-content: space-between;
     }
-    
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      align-items: center;
+      justify-content: space-around;
+    }
+
     @media (min-width: 1990px) {
-      align-items: flex-start; /* Центрирование по вертикали для больших экранов */
+      align-items: flex-start;
     }
   `,
 
@@ -47,15 +69,25 @@ export const StyledFooter = {
     width: 100px;
     height: auto;
     margin-bottom: 20px;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      width: 180px; /* Размер логотипа для экрана 740px */
+      height: auto;
+    }
+
     @media (min-width: 768px) {
-      width: 360px;
-      height: 200px;
+      width: 200px;
+      height: auto;
       margin-bottom: 0;
     }
-    
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      width: 250px;
+      height: auto;
+    }
+
     @media (min-width: 1990px) {
-      width: 450px; /* Увеличение размера логотипа на больших экранах */
+      width: 450px;
       height: auto;
     }
   `,
@@ -64,13 +96,21 @@ export const StyledFooter = {
     display: flex;
     flex-direction: column;
     margin: 0 20px 20px 20px;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      margin: 0 15px 15px 15px; /* Отступы для экрана 740px */
+    }
+
     @media (min-width: 768px) {
       margin: 0;
     }
-    
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      margin: 0 30px 20px 30px;
+    }
+
     @media (min-width: 1990px) {
-      margin: 0 40px 20px 40px; /* Увеличение отступов для больших экранов */
+      margin: 0 40px 20px 40px;
     }
   `,
 
@@ -78,9 +118,17 @@ export const StyledFooter = {
     display: flex;
     align-items: center;
     margin: 5px 0;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      margin: 6px 0;
+    }
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      margin: 8px 0;
+    }
+
     @media (min-width: 1990px) {
-      margin: 10px 0; /* Увеличение отступов для больших экранов */
+      margin: 10px 0;
     }
   `,
 
@@ -88,9 +136,17 @@ export const StyledFooter = {
     font-weight: 600;
     font-size: 22px;
     margin-bottom: 10px;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      font-size: 20px; /* Размер шрифта для экрана 740px */
+    }
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      font-size: 24px;
+    }
+
     @media (min-width: 1990px) {
-      font-size: 26px; /* Увеличение размера шрифта для больших экранов */
+      font-size: 26px;
     }
   `,
 
@@ -98,9 +154,17 @@ export const StyledFooter = {
     line-height: 1.5;
     font-size: 20px;
     cursor: pointer;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      font-size: 18px; /* Размер шрифта для экрана 740px */
+    }
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      font-size: 22px;
+    }
+
     @media (min-width: 1990px) {
-      font-size: 24px; /* Увеличение размера шрифта для больших экранов */
+      font-size: 24px;
     }
   `,
 
@@ -114,19 +178,39 @@ export const StyledFooter = {
     font-weight: 500;
     margin-bottom: 7px;
     margin-top: 7px;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      padding: 8px 15px; /* Размеры кнопки для экрана 740px */
+      font-size: 0.75rem;
+    }
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      padding: 12px 25px;
+      font-size: 0.9rem;
+    }
+
     @media (min-width: 1990px) {
-      padding: 15px 30px; /* Увеличение отступов кнопки для больших экранов */
-      font-size: 1rem; /* Увеличение размера шрифта для кнопки на больших экранах */
+      padding: 15px 30px;
+      font-size: 1rem;
     }
   `,
 
   IconMail: styled.img`
     width: 17px;
     height: 17px;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      width: 15px;
+      height: 15px;
+    }
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      width: 20px;
+      height: 20px;
+    }
+
     @media (min-width: 1990px) {
-      width: 25px; /* Увеличение размеров иконок для больших экранов */
+      width: 25px;
       height: 25px;
     }
   `,
@@ -134,9 +218,19 @@ export const StyledFooter = {
   IconInstagram: styled.img`
     width: 17px;
     height: 17px;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      width: 15px;
+      height: 15px;
+    }
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      width: 20px;
+      height: 20px;
+    }
+
     @media (min-width: 1990px) {
-      width: 25px; /* Увеличение размеров иконок для больших экранов */
+      width: 25px;
       height: 25px;
     }
   `,
@@ -144,21 +238,40 @@ export const StyledFooter = {
   IconPlace: styled.img`
     width: 17px;
     height: 17px;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      width: 15px;
+      height: 15px;
+    }
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      width: 20px;
+      height: 20px;
+    }
+
     @media (min-width: 1990px) {
-      width: 25px; /* Увеличение размеров иконок для больших экранов */
+      width: 25px;
       height: 25px;
     }
   `,
 
   IconHome: styled.img`
-
     width: 50px;
     height: 50px;
     cursor: pointer;
-    
+
+    @media (min-width: 740px) and (max-width: 999px) {
+      width: 45px; /* Размер иконки для экрана 740px */
+      height: 45px;
+    }
+
+    @media (min-width: 1000px) and (max-width: 1990px) {
+      width: 60px;
+      height: 60px;
+    }
+
     @media (min-width: 1990px) {
-      width: 75px; /* Увеличение размера иконки для больших экранов */
+      width: 75px;
       height: 75px;
     }
   `,

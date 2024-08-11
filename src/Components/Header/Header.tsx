@@ -34,6 +34,42 @@ export const Header: React.FC<HeaderProps> = ({ textColor = "black" }) => {
     navigate("/about");
   };
 
+  const handleToCustomer = () => {
+    navigate("/customer");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  const handleToDocumentation = () => {
+    navigate("/documentation");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  
+  const handleHWarehouseClick = () => {
+    navigate("/warehouseservices");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  const handleHTransportClick = () => {
+    navigate("/transportservices");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+  
+
+  
+
   return (
     <>
       <S.HeaderContainer textColor={textColor}>
@@ -61,8 +97,12 @@ export const Header: React.FC<HeaderProps> = ({ textColor = "black" }) => {
           <S.IconMenu src={menu} ></S.IconMenu>
         </S.HeaderMenuButton>
         <S.HeaderDropdown isVisible={menuVisible}>
-          <S.HeaderDropdownItem onClick={handleHomeClick}>Home</S.HeaderDropdownItem>
+          <S.MenuTitle>Меню</S.MenuTitle>
           <S.HeaderDropdownItem onClick={handleServiceClick}>Услуги</S.HeaderDropdownItem>
+          <S.FooterDescription onClick={handleToCustomer}>Таможенный представитель</S.FooterDescription>
+          <S.FooterDescription onClick={handleToDocumentation}>Документации</S.FooterDescription>
+          <S.FooterDescription onClick={handleHWarehouseClick}>Складские услуги</S.FooterDescription>
+          <S.FooterDescription onClick={handleHTransportClick}>Транспортные услуги</S.FooterDescription>
           <S.HeaderDropdownItem onClick={handleAboutClick}>О компании</S.HeaderDropdownItem>
         </S.HeaderDropdown>
       </S.HeaderMenu>
