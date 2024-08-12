@@ -13,9 +13,10 @@ export const StyledSlideBar = {
     }
 
     @media (max-width: 680px) {
-      padding: 0px 20px;
+      padding: 36px 25px;
       margin-bottom: 0px;
     }
+
   `,
 
   SlideBarWrapper: styled.div`
@@ -99,12 +100,14 @@ export const StyledSlideBar = {
       @media (max-width: 680px) {
                  width: 90vw;
             height: 59vh;
+              margin-bottom: 18px;
         
       }
 
       @media (max-width: 400px) {
                    width: 90vw;
             height: 45vh;
+            margin-bottom: 18px;
       
       }
     }
@@ -120,8 +123,10 @@ export const StyledSlideBar = {
     font-size: 1.5rem;
     font-weight: 500;
 
-     @media (max-width: 990px) {
-      font-size: 0.7rem;}
-      padding: 8px 20px;
+     @media (max-width:560px) {
+     width: 90px;
+     height: 27px;
+     font-size: 12px;
+}
   `,
 };

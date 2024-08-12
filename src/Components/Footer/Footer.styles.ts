@@ -10,8 +10,7 @@ export const StyledFooter = {
     padding: 45px 163px;
 
     @media (max-width: 600px) {
-      flex-direction: unset;
-      align-items: inherit;
+      padding: 36px 25px;
     }
   `,
 
@@ -54,11 +53,20 @@ export const StyledFooter = {
     cursor: pointer;
     width: auto;
     height: 127px;
+
+    @media (max-width: 600px) {
+      height: 33px;
+      width: 33px;
+    }
   `,
 
   FooterBlock: styled.div`
     display: flex;
     flex-direction: column;
+
+    @media (max-width: 500px) {
+      padding: 18px 65px;
+    }
   `,
 
   IconTextWrapper: styled.div`
@@ -71,10 +79,14 @@ export const StyledFooter = {
     font-weight: 700;
     font-size: 24px;
     margin-bottom: 10px;
+
+    @media (max-width: 600px) {
+      margin-bottom: 3px;
+    }
   `,
 
   ContainerFooterDescription: styled.div`
-  width: 60%;
+    width: 60%;
   `,
 
   FooterDescription: styled.div`
@@ -82,11 +94,14 @@ export const StyledFooter = {
     font-size: 18px;
     font-weight: 500;
     cursor: pointer;
+
+    @media (max-width: 600px) {
+      margin-bottom: 3px;
+    }
   `,
 
   FooterDescriptionLocal: styled.div`
-      line-height: 0.9;
-
+    line-height: 0.9;
   `,
 
   FooterButton: styled.button`
@@ -99,6 +114,13 @@ export const StyledFooter = {
     font-weight: 500;
     margin-bottom: 7px;
     margin-top: 7px;
+
+    @media (max-width: 600px) {
+      width: 95px;
+      height: 19px;
+      font-size: 9px;
+      padding: 0;
+    }
   `,
 
   IconMail: styled.img`

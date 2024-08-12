@@ -71,7 +71,7 @@ export const StyledHome = {
     line-height: 1.5;
 
     @media (max-width: 560px) {
-      font-size: 4rem;
+      font-size: 33px;
     }
   `,
   HomeSubtitle: styled.div`
@@ -79,7 +79,7 @@ export const StyledHome = {
     padding: 0px 0 15px 0;
     line-height: 1.5;
     @media (max-width: 560px) {
-      font-size: 1.7rem;
+      font-size: 18px;
     }
   `,
   HomeDescription: styled.div`
@@ -87,7 +87,12 @@ export const StyledHome = {
     max-width: 43rem;
     text-align: center;
 
-    @media (max-width: 10px) {
+    @media (max-width: 580px) {
+    font-size: 15px;
+    max-width: 20rem;
+    }
+
+    @media (max-width: 1441px) {
     margin-bottom: 45px;
 }
 
@@ -112,6 +117,12 @@ export const StyledHome = {
 
     @media (max-width: 1650px) {
       margin-bottom: 22px;
+    }
+
+    @media (max-width: 560px) {
+    width: 114px;
+    height: 27px;
+    font-size: 12px;
     }
   `,
 
@@ -141,6 +152,7 @@ export const StyledHome = {
       background-image: none;
       background-color: #202e42;
       margin-bottom: 0px;
+      padding: 36px 0px;
     }
   `,
 
@@ -150,12 +162,9 @@ export const StyledHome = {
     text-align: center;
     margin-bottom: 18px;
 
-    @media (max-width: 990px) {
-      font-size: 2rem;
-    }
-
     @media (max-width: 480px) {
       font-size: 21px;
+      margin-bottom: 0px;
     }
   `,
 
@@ -222,10 +231,10 @@ export const StyledHome = {
     color: white;
     
     z-index: 1;
-},
 
-  @media (max-width: 480px) {
-    left: 2%;}
+  @media (max-width: 580px) {
+    left: 16%;
+    }
     
 }
 `,
@@ -329,6 +338,12 @@ export const StyledHome = {
     @media (max-width: 1200px) {
     padding: 258px 10px 166px 10px;
     }
+
+    @media (max-width: 580px) {
+    width: auto;
+    height: 168px;
+    padding: 0px 80px 0px 80px;
+    }
   `,
 
   ChoiseButton: styled.button`
@@ -340,6 +355,12 @@ export const StyledHome = {
     width: 319px;
     font-size: 1.5rem;
     font-weight: 500;
+
+    @media (max-width: 580px) {
+    width: 114px;
+    height:27px;
+    font-size: 12px;
+    }
   `,
 
   ChoiseTitleF: styled.div`
@@ -351,6 +372,9 @@ export const StyledHome = {
 
     @media (max-width: 1200px) {
     font-size: 30px;
+    }
+    @media (max-width: 580px) {
+    font-size: 15px;
     }
   `,
 
@@ -364,6 +388,10 @@ export const StyledHome = {
 
       @media (max-width: 1300px) {
     font-size: 30px;
+    }
+        @media (max-width: 580px) {
+    font-size: 15px;
+    margin-bottom: 10px;
     }
   `,
 };
