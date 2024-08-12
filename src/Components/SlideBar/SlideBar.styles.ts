@@ -51,8 +51,8 @@ export const StyledSlideBar = {
       width: 37rem;
 }
 
-    @media (max-width: 1500px) {
-      width: 30rem;}
+    @media (max-width: 1651px) {
+      width: 363px;}
 
     @media (max-width: 1440px) {
       width: 380px;}

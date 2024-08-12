@@ -63,9 +63,9 @@ export const Home = () => {
         </S.HomeContainer>
       </S.Section>
 
-      <S.SectionSlide>
+      <S.SectionContainer>
         <SlideBar />
-      </S.SectionSlide>
+      </S.SectionContainer>
 
       <S.SectionLitle>
         <S.Title>ПОЧЕМУ ВЫБИРАЮТ НАС?</S.Title>

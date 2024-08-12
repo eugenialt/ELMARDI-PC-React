@@ -6,11 +6,13 @@ import side3 from "../../assets/slide-3.svg";
 import img1 from "../../assets/home/img1.svg";
 import img2 from "../../assets/home/img2.svg";
 import img3 from "../../assets/home/img3.svg";
+import { useNavigate } from "react-router-dom";
 
 export const SlideBar = () => {
   const [, setIsSmallScreen] = useState(window.innerWidth <= 1024);
   const [images, setImages] = useState([side1, side2, side3]);
   const [currentIndex, setCurrentIndex] = useState(0);
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleResize = () => {
@@ -34,6 +36,14 @@ export const SlideBar = () => {
         prevIndex === images.length - 1 ? 0 : prevIndex + 1
       );
     }
+  };
+
+  const handleServiceClick = () => {
+    navigate("/services");
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
   };
 
   return (
@@ -60,7 +70,7 @@ export const SlideBar = () => {
         />
         
       </S.SlidebarImageContainer>
-      <S.Button>ПОДРОБНЕЕ</S.Button>
+      <S.Button onClick={handleServiceClick}>ПОДРОБНЕЕ</S.Button>
     </S.SlideBarContainer>
   );
 };
