@@ -5,7 +5,7 @@ export const StyledSlideBar = {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 60px 90px;
+    padding: 51px 163px;
 
     @media (max-width: 1024px) {
       padding: 25px 20px;
@@ -25,7 +25,7 @@ export const StyledSlideBar = {
   `,
 
   SlideBarTitle: styled.div`
-       font-size: 40px;
+       font-size: 36px;
     font-weight: 900;
     text-align: center;
     color: black;
@@ -54,8 +54,8 @@ export const StyledSlideBar = {
     @media (max-width: 1500px) {
       width: 30rem;}
 
-    @media (max-width: 1200px) {
-      width: 21rem;}
+    @media (max-width: 1440px) {
+      width: 380px;}
 
 
     @media (max-width: 1024px) {
@@ -86,7 +86,7 @@ export const StyledSlideBar = {
 
   SlidebarImage: styled.img`
     width: 100%;
-    height: 80vh;
+    height: 534px;
 
     object-fit: cover; /* Подгоняет изображение под размеры контейнера, сохраняя пропорции */
 
@@ -115,10 +115,10 @@ export const StyledSlideBar = {
     color: #b9a883;
     border: none;
     cursor: pointer;
-    padding: 10px 20px;
+    height: 57px;
+    width: 265px;
     font-size: 1.5rem;
     font-weight: 500;
-    margin-bottom: 7px;
 
      @media (max-width: 990px) {
       font-size: 0.7rem;}

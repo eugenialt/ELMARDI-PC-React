@@ -85,9 +85,12 @@ export const Footer = () => {
 
           <S.IconTextWrapper>
             <S.IconPlace src={place}></S.IconPlace>
-            <S.FooterDescription>
-              Ивье, Гродненская область ул. 1 Мая 122г комн. 3
-            </S.FooterDescription>
+            <S.ContainerFooterDescription>
+            <S.FooterDescriptionLocal>
+              Ивье, Гродненская область
+               ул. 1 Мая 122г комн. 3
+            </S.FooterDescriptionLocal>
+            </S.ContainerFooterDescription>
           </S.IconTextWrapper>
         </S.FooterBlock>
 
@@ -96,9 +99,8 @@ export const Footer = () => {
           <S.FooterDescription>+375 44 535-00-52</S.FooterDescription>
           <S.FooterButton>ЗАКАЗАТЬ ЗВОНОК</S.FooterButton>
         </S.FooterBlock>
+        <S.IconHome onClick={handleUpClick} src={home}></S.IconHome>
       </S.FooterContainer>
-
-      <S.IconHome onClick={handleUpClick} src={home}></S.IconHome>
       </S.Container>
     </S.Footer>
   );

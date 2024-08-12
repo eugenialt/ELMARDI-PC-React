@@ -73,8 +73,10 @@ export const Header: React.FC<HeaderProps> = ({ textColor = "black" }) => {
   return (
     <>
       <S.HeaderContainer textColor={textColor}>
+        <S.ContainerLogo>
         <S.HeaderLogo src={logo} onClick={handleHomeClick} />
         <S.HeaderLogoText onClick={handleHomeClick}>ELMARDI</S.HeaderLogoText>
+        </S.ContainerLogo>
         <S.HeaderLine />
         <S.HeaderServices
           onClick={handleServiceClick}

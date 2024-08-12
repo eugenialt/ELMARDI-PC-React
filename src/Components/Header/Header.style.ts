@@ -14,9 +14,14 @@ export const StyledHeader = {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    
   `,
 
+  ContainerLogo: styled.div`
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;`,
+  
   HeaderContainer: styled.div<HeaderContainerProps>`
     color: ${({ textColor }) => textColor || "black"};
     position: absolute;
@@ -36,6 +41,8 @@ export const StyledHeader = {
 
     @media (max-width: 1440px) {
       padding: 30px 45px;
+      width: 70%;
+      justify-content: space-between;
     }
 
     @media (max-width: 1024px) {
@@ -91,6 +98,10 @@ export const StyledHeader = {
     height: 1px;
     background-color: #fff;
 
+    @media (max-width: 1440px) {
+      display: none;
+      
+    }
     @media (max-width: 1024px) {
       display: none;
     }
@@ -105,7 +116,7 @@ export const StyledHeader = {
   `,
 
   HeaderServices: styled.div<NavItemProps>`
-    font-size: 18px;
+    font-size: 24px;
     cursor: pointer;
     position: relative;
 
@@ -220,19 +231,19 @@ export const StyledHeader = {
       top: 10%;
       right: -3%;
       transform: translate(-50%, -50%);
-   
     }
   `,
 
   MenuTitle: styled.div`
-  font-weight: 800;
-  font-size: 25px;`,
+    font-weight: 800;
+    font-size: 25px;
+  `,
 
   FooterDescription: styled.div`
-  font-weight: 600;
-  font-size: 20px;
+    font-weight: 600;
+    font-size: 20px;
   `,
-  
+
   HeaderMenuButton: styled.button`
     background: none;
     color: #202e42;
@@ -259,8 +270,8 @@ export const StyledHeader = {
     padding: 10px;
     cursor: pointer;
 
-  font-weight: 800;
-  font-size: 25px;
+    font-weight: 800;
+    font-size: 25px;
     &:hover {
       background-color: #f0f0f0;
     }

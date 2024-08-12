@@ -130,10 +130,13 @@ export const Home = () => {
 
       <S.SectionChoise>
         <S.ContainerChoice>
-          <S.TitleChoise>
-            РАСКРОЙ ГРАНИЦЫ С НАМИ: ТАМОЖЕННЫЕ УСЛУГИ С ИННОВАЦИОННЫМ ПОДХОДОМ
-          </S.TitleChoise>
-          <S.HomeButton>КОНСУЛЬТАЦИЯ</S.HomeButton>
+          <S.ChoiseTitleF>
+            РАСКРОЙ ГРАНИЦЫ С НАМИ:
+            </S.ChoiseTitleF>
+            <S.ChoiseTitle>
+             ТАМОЖЕННЫЕ УСЛУГИ С ИННОВАЦИОННЫМ ПОДХОДОМ
+          </S.ChoiseTitle>
+          <S.ChoiseButton>КОНСУЛЬТАЦИЯ</S.ChoiseButton>
         </S.ContainerChoice>
       </S.SectionChoise>
     </>
