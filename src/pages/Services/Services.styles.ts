@@ -123,6 +123,7 @@ export const StyledServices = {
     z-index: 2;
     cursor: pointer;
     font-weight: 700;
+    border: none;
 
     @media (max-width: 1999px) {
       position: absolute;
@@ -140,7 +141,7 @@ export const StyledServices = {
     }
 
     @media (max-width: 990px) {
-      bottom: -20%;
+     
     }
 
     @media (max-width: 560px) {
@@ -152,10 +153,11 @@ export const StyledServices = {
     }
 
     @media (max-width: 480px) {
-      font-size: 18px;
-      bottom: -17%;
-      right: 58%;
-      padding: 8px;
+      font-size: 12px;
+      bottom: -15%;
+      left: 8%;
+      width: 114px;
+      height: 18px;
     }
   `,
 
