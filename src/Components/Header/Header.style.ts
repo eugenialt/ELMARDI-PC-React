@@ -52,6 +52,7 @@ export const StyledHeader = {
 
     @media (max-width: 768px) {
       padding: 30px 20px; 
+      width:  80%;
     }
 
     @media (max-width: 480px) {

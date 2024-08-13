@@ -6,49 +6,186 @@ import img1 from "../../assets/section3/img1.svg";
 import img2 from "../../assets/section3/img2.svg";
 import img3 from "../../assets/section3/img3.svg";
 import { Header } from "../../Components/Header/Header";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import profBack1 from "../../assets/home/profBack1.svg";
 import profBack2 from "../../assets/home/profBack2.svg";
 import profBack3 from "../../assets/home/profBack3.svg";
+import menu from "../../assets/menu.svg";
+import { useNavigate } from "react-router-dom";
+import menuBurger from "../../assets/home/menuBurger.svg";
+import icon1 from "../../assets/home/icon1.svg";
+import icon2 from "../../assets/home/icon2.svg";
+import icon3 from "../../assets/home/icon3.svg";
+import icon4 from "../../assets/home/icon4.svg";
 
 export const Home = () => {
-    const [images, setImages] = useState({
-      img1: img1,
-      img2: img2,
-      img3: img3,
+  const navigate = useNavigate();
+  const [images, setImages] = useState({
+    img1: img1,
+    img2: img2,
+    img3: img3,
+  });
+
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth <= 990) {
+        setImages({
+          img1: profBack1,
+          img2: profBack2,
+          img3: profBack3,
+        });
+      } else {
+        setImages({
+          img1: img1,
+          img2: img2,
+          img3: img3,
+        });
+      }
+    };
+
+    // Initial check
+    handleResize();
+
+    // Attach event listener
+    window.addEventListener("resize", handleResize);
+
+    // Cleanup event listener
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  const toggleMenu = () => {
+    setMenuVisible(!menuVisible);
+  };
+  const handleToCustomer = () => {
+    navigate("/customer");
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
     });
-  
-    useEffect(() => {
-      const handleResize = () => {
-        if (window.innerWidth <= 990) {
-          setImages({
-            img1: profBack1,
-            img2: profBack2,
-            img3: profBack3,
-          });
-        } else {
-          setImages({
-            img1: img1,
-            img2: img2,
-            img3: img3,
-          });
-        }
-      };
-  
-      // Initial check
-      handleResize();
-  
-      // Attach event listener
-      window.addEventListener('resize', handleResize);
-  
-      // Cleanup event listener
-      return () => window.removeEventListener('resize', handleResize);
-    }, []);
+  };
+
+  const handleToDocumentation = () => {
+    navigate("/documentation");
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  };
+
+  const handleServiceClick = () => {
+    navigate("/services");
+  };
+
+  const handleAboutClick = () => {
+    navigate("/about");
+  };
+
+  const handleHWarehouseClick = () => {
+    navigate("/warehouseservices");
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  };
+
+  const handleHTransportClick = () => {
+    navigate("/transportservices");
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  };
+
+  const [menuVisible, setMenuVisible] = useState(false);
+
+  const menuRef = useRef<HTMLDivElement>(null);
+  const overlayRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (
+        menuRef.current &&
+        !menuRef.current.contains(event.target as Node) &&
+        overlayRef.current &&
+        !overlayRef.current.contains(event.target as Node)
+      ) {
+        setMenuVisible(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handleClickOutside);
+
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
+  }, []);
 
   return (
     <>
-    <Header textColor="white" />
+      <Header textColor="white" />
       <S.Section>
+        <S.HeaderMenu>
+          <S.HeaderMenuButton
+            onClick={() => setMenuVisible(true)}
+            isActive={menuVisible}
+          >
+            <S.IconMenu src={menu}></S.IconMenu>
+          </S.HeaderMenuButton>
+          <S.Overlay isVisible={menuVisible} ref={overlayRef}>
+            <S.HeaderDropdown isVisible={menuVisible} ref={menuRef}>
+              <S.ContainerMenu>
+              <S.HeaderMenuButtonTwo
+            onClick={() => setMenuVisible(false)}
+            isActive={menuVisible}
+          >
+                <S.MenuBurger src={menuBurger}></S.MenuBurger>
+              </S.HeaderMenuButtonTwo>
+                <S.MenuTitle>МЕНЮ</S.MenuTitle>
+              </S.ContainerMenu>
+              <S.HeaderDropdownItem onClick={handleServiceClick}>
+                Услуги
+              </S.HeaderDropdownItem>
+
+              <S.ContainerMenuIcon>
+                <S.FooterDescription onClick={handleToCustomer}>
+                  {/* <S.HeaderIcon src={icon1}></S.HeaderIcon> */}
+                  Таможенный представитель
+                </S.FooterDescription>
+              </S.ContainerMenuIcon>
+
+              <S.ContainerMenuIcon>
+                <S.FooterDescription onClick={handleToDocumentation}>
+                  {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
+                  Документации
+                </S.FooterDescription>
+              </S.ContainerMenuIcon>
+
+              <S.ContainerMenuIcon>
+                <S.FooterDescription onClick={handleHWarehouseClick}>
+                  {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
+                  Складские услуги
+                </S.FooterDescription>
+              </S.ContainerMenuIcon>
+
+              <S.ContainerMenuIconPast>
+                <S.FooterDescription onClick={handleHTransportClick}>
+                  {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
+                  Транспортные услуги
+                </S.FooterDescription>
+              </S.ContainerMenuIconPast>
+
+              <S.HeaderDropdownItem onClick={handleAboutClick}>
+                О компании
+              </S.HeaderDropdownItem>
+
+              <S.Line ></S.Line>
+              <S.FooterDescriptionNum>+375 44 535-00-52</S.FooterDescriptionNum>
+          <S.FooterButton>ЗАКАЗАТЬ ЗВОНОК</S.FooterButton>
+
+            </S.HeaderDropdown>
+          </S.Overlay>
+        </S.HeaderMenu>
+
         <S.HomeContainer>
           <S.HomeBlock>
             <S.HomeTitle>ELMARDI</S.HomeTitle>
@@ -72,69 +209,69 @@ export const Home = () => {
       </S.SectionLitle>
 
       <S.SectionBig>
-      <S.FlexContainer>
-        <S.FlexItem>
-          <S.FLexLineBox>
+        <S.FlexContainer>
+          <S.FlexItem>
+            <S.FLexLineBox>
+              <S.LineTextContainer>
+                <S.Line3 src={line3}></S.Line3>
+                <S.Title>ПРОФЕССИОНАЛИЗМ</S.Title>
+              </S.LineTextContainer>
+            </S.FLexLineBox>
+            <S.PunktDescription>
+              Высококвалифицированные сотрудники
+            </S.PunktDescription>
+            <S.PunktDescription>Опыт работы более 10 лет </S.PunktDescription>
+            <S.PunktDescription>
+              Оперативное выполнение всех задач
+            </S.PunktDescription>
+          </S.FlexItem>
+          <S.FlexItemImage src={images.img1}></S.FlexItemImage>
+        </S.FlexContainer>
+
+        <S.FlexContainer>
+          <S.FlexItemImageTwo src={images.img2}></S.FlexItemImageTwo>
+          <S.FlexItem>
             <S.LineTextContainer>
               <S.Line3 src={line3}></S.Line3>
-              <S.Title>ПРОФЕССИОНАЛИЗМ</S.Title>
+              <S.Title>ЭФФЕКТИВНОСТЬ</S.Title>
             </S.LineTextContainer>
-          </S.FLexLineBox>
-          <S.PunktDescription>
-            Высококвалифицированные сотрудники
-          </S.PunktDescription>
-          <S.PunktDescription>Опыт работы более 10 лет </S.PunktDescription>
-          <S.PunktDescription>
-            Оперативное выполнение всех задач
-          </S.PunktDescription>
-        </S.FlexItem>
-        <S.FlexItemImage src={images.img1}></S.FlexItemImage>
-      </S.FlexContainer>
+            <S.PunktDescription>
+              Снижение нагрузки на бухгалтера и отдел кадров
+            </S.PunktDescription>
+            <S.PunktDescription>
+              Сокращение личной ответсвенности
+            </S.PunktDescription>
+            <S.PunktDescription>
+              Нет необходимости набирать целый штаб сотрудников
+            </S.PunktDescription>
+          </S.FlexItem>
+        </S.FlexContainer>
 
-      <S.FlexContainer>
-        <S.FlexItemImageTwo src={images.img2}></S.FlexItemImageTwo>
-        <S.FlexItem>
-          <S.LineTextContainer>
-            <S.Line3 src={line3}></S.Line3>
-            <S.Title>ЭФФЕКТИВНОСТЬ</S.Title>
-          </S.LineTextContainer>
-          <S.PunktDescription>
-            Снижение нагрузки на бухгалтера и отдел кадров
-          </S.PunktDescription>
-          <S.PunktDescription>
-            Сокращение личной ответсвенности
-          </S.PunktDescription>
-          <S.PunktDescription>
-            Нет необходимости набирать целый штаб сотрудников
-          </S.PunktDescription>
-        </S.FlexItem>
-      </S.FlexContainer>
-
-      <S.FlexContainer>
-        <S.FlexItem>
-          <S.FLexLineBox>
-            <S.LineTextContainer>
-              <S.Line3 src={line3}></S.Line3>
-              <S.Title>ЭКОНОМИЯ </S.Title>
-            </S.LineTextContainer>
-          </S.FLexLineBox>
-          <S.PunktDescription>
-            Снижение затрат по выплате заработной платы
-          </S.PunktDescription>
-          <S.PunktDescription>Отсутсвие выплат сторонним</S.PunktDescription>
-          <S.PunktDescription>организациям и лицензионных сборов</S.PunktDescription>
-        </S.FlexItem>
-        <S.FlexItemImage src={images.img3}></S.FlexItemImage>
-      </S.FlexContainer>
-    </S.SectionBig>
+        <S.FlexContainer>
+          <S.FlexItem>
+            <S.FLexLineBox>
+              <S.LineTextContainer>
+                <S.Line3 src={line3}></S.Line3>
+                <S.Title>ЭКОНОМИЯ </S.Title>
+              </S.LineTextContainer>
+            </S.FLexLineBox>
+            <S.PunktDescription>
+              Снижение затрат по выплате заработной платы
+            </S.PunktDescription>
+            <S.PunktDescription>Отсутсвие выплат сторонним</S.PunktDescription>
+            <S.PunktDescription>
+              организациям и лицензионных сборов
+            </S.PunktDescription>
+          </S.FlexItem>
+          <S.FlexItemImage src={images.img3}></S.FlexItemImage>
+        </S.FlexContainer>
+      </S.SectionBig>
 
       <S.SectionChoise>
         <S.ContainerChoice>
-          <S.ChoiseTitleF>
-            РАСКРОЙ ГРАНИЦЫ С НАМИ:
-            </S.ChoiseTitleF>
-            <S.ChoiseTitle>
-             ТАМОЖЕННЫЕ УСЛУГИ С ИННОВАЦИОННЫМ ПОДХОДОМ
+          <S.ChoiseTitleF>РАСКРОЙ ГРАНИЦЫ С НАМИ:</S.ChoiseTitleF>
+          <S.ChoiseTitle>
+            ТАМОЖЕННЫЕ УСЛУГИ С ИННОВАЦИОННЫМ ПОДХОДОМ
           </S.ChoiseTitle>
           <S.ChoiseButton>КОНСУЛЬТАЦИЯ</S.ChoiseButton>
         </S.ContainerChoice>

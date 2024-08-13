@@ -2,20 +2,24 @@ import styled from "styled-components";
 import homeBackground from "../../assets/HomeBackground.png";
 import section3 from "../../assets/section3/block.svg";
 import fon from "../../assets/section4/fon.svg";
+import icon1 from "../../assets/home/icon1.svg";
+
+interface HeaderContainerProps {
+  textColor?: string;
+}
 
 export const StyledHome = {
   Section: styled.section`
     color: #fafafa;
 
     @media (max-width: 1441px) {
-       height: 130vh;
+      height: 130vh;
     }
   `,
 
   SectionContainer: styled.div`
-   color: #fafafa;
+    color: #fafafa;
   `,
-
 
   HomeContainer: styled.div`
     width: 100%;
@@ -47,7 +51,6 @@ export const StyledHome = {
     @media (max-width: 1000px) {
       background-size: contain;
     }
-
   `,
 
   HomeBlock: styled.div`
@@ -88,13 +91,13 @@ export const StyledHome = {
     text-align: center;
 
     @media (max-width: 580px) {
-    font-size: 15px;
-    max-width: 20rem;
+      font-size: 15px;
+      max-width: 20rem;
     }
 
     @media (max-width: 1441px) {
-    margin-bottom: 45px;
-}
+      margin-bottom: 45px;
+    }
 
     @media (max-width: 1651px) {
       margin-bottom: 22px;
@@ -112,28 +115,27 @@ export const StyledHome = {
     font-weight: 500;
 
     @media (max-width: 1441px) {
-    margin-bottom: 93px;
-}
+      margin-bottom: 93px;
+    }
 
     @media (max-width: 1650px) {
       margin-bottom: 22px;
     }
 
     @media (max-width: 560px) {
-    width: 114px;
-    height: 27px;
-    font-size: 12px;
+      width: 114px;
+      height: 27px;
+      font-size: 12px;
     }
   `,
 
   HomeLine: styled.img`
-
     @media (max-width: 1561px) {
-    margin-bottom: 45px;
-}
-  @media (max-width: 1441px) {
-    margin-bottom: 93px;
-}
+      margin-bottom: 45px;
+    }
+    @media (max-width: 1441px) {
+      margin-bottom: 93px;
+    }
   `,
 
   // Section -- 3 -- Litle
@@ -223,21 +225,20 @@ export const StyledHome = {
   `,
 
   FlexItem: styled.div`
-  flex: 1;
+    flex: 1;
 
-  @media (max-width: 990px) {
-    position: absolute;
-    left: 7%;
-    color: white;
-    
-    z-index: 1;
+    @media (max-width: 990px) {
+      position: absolute;
+      left: 7%;
+      color: white;
 
-  @media (max-width: 580px) {
-    left: 16%;
+      z-index: 1;
+
+      @media (max-width: 580px) {
+        left: 16%;
+      }
     }
-    
-}
-`,
+  `,
 
   FLexLineBox: styled.div`
     position: relative;
@@ -336,13 +337,13 @@ export const StyledHome = {
     color: white;
 
     @media (max-width: 1200px) {
-    padding: 258px 10px 166px 10px;
+      padding: 258px 10px 166px 10px;
     }
 
     @media (max-width: 580px) {
-    width: auto;
-    height: 168px;
-    padding: 0px 80px 0px 80px;
+      width: auto;
+      height: 168px;
+      padding: 0px 80px 0px 80px;
     }
   `,
 
@@ -357,9 +358,9 @@ export const StyledHome = {
     font-weight: 500;
 
     @media (max-width: 580px) {
-    width: 114px;
-    height:27px;
-    font-size: 12px;
+      width: 114px;
+      height: 27px;
+      font-size: 12px;
     }
   `,
 
@@ -371,10 +372,10 @@ export const StyledHome = {
     display: flex;
 
     @media (max-width: 1200px) {
-    font-size: 30px;
+      font-size: 30px;
     }
     @media (max-width: 580px) {
-    font-size: 15px;
+      font-size: 15px;
     }
   `,
 
@@ -386,12 +387,148 @@ export const StyledHome = {
     justify-content: center;
     display: flex;
 
-      @media (max-width: 1300px) {
-    font-size: 30px;
+    @media (max-width: 1300px) {
+      font-size: 30px;
     }
-        @media (max-width: 580px) {
-    font-size: 15px;
-    margin-bottom: 10px;
+    @media (max-width: 580px) {
+      font-size: 15px;
+      margin-bottom: 10px;
     }
   `,
+
+  // Menu
+
+  IconMenu: styled.img`
+    width: 18px;
+    height: 12px;
+  `,
+
+  HeaderMenu: styled.div<HeaderContainerProps>`
+    display: none;
+
+    @media (max-width: 1024px) {
+      color: ${({ textColor }) => textColor || "black"};
+      display: block;
+      position: absolute;
+      top: 10%;
+      right: -6%;
+      transform: translate(-50%, -50%);
+    }
+  `,
+
+  ContainerMenu: styled.div`
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 68px 72px 26px 12px;
+  `,
+
+  MenuTitle: styled.div`
+    font-weight: 800;
+    font-size: 25px;
+  `,
+
+  FooterDescription: styled.div`
+    font-weight: 500;
+    font-size: 12px;
+  `,
+
+  HeaderMenuButton: styled.button<{ isActive: boolean }>`
+    background: none;
+    color: #202e42;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    font-weight: 500;
+    z-index: 1001;
+  `,
+
+  HeaderMenuButtonTwo: styled.button<{ isActive: boolean }>`
+  background: none;
+  color: #202e42;
+  border: none;
+  cursor: pointer;
+    font-weight: 500;
+  z-index: 1001;
+`,
+
+  Overlay: styled.div<{ isVisible: boolean }>`
+    display: ${({ isVisible }) => (isVisible ? "block" : "none")};
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+  `,
+
+  HeaderDropdown: styled.div<{ isVisible: boolean }>`
+    position: fixed;
+    top: -170%;
+    right: ${({ isVisible }) =>
+      isVisible ? "0" : "-300px"}; /* Начальное положение за экраном */
+    width: 182px; /* Ширина меню */
+    height: 3137px;
+    background-color: #fff;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+    transition: right 0.3s ease; /* Анимация появления */
+  `,
+
+  HeaderDropdownItem: styled.div`
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 0px 12px 3px 12px;
+  `,
+
+  MenuBurger: styled.img``,
+
+  HeaderIcon: styled.img`
+  `,
+
+  ContainerMenuIcon: styled.div`
+      padding: 0px 0px 3px 15px;
+
+  `,
+
+  ContainerMenuIconPast: styled.div`
+      padding: 0px 0px 18px 15px;
+  `,
+
+  Line: styled.div`
+  width: 170px;
+  height: 1px;
+  color: #202e42; 
+  `,
+
+  FooterButton: styled.button`
+    background-color: #202e42;
+    color: #b9a883;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 7px;
+    margin-top: 7px;
+
+    @media (max-width: 600px) {
+      width: 95px;
+      height: 19px;
+      font-size: 9px;
+      padding: 0;
+        margin: 0px 75px 0px 12px;
+
+    }
+  `,
+
+  FooterDescriptionNum: styled.div`
+  padding: 36px 70px 9px 12px;
+   font-weight: 500;
+    font-size: 12px;
+  `,
+
 };
