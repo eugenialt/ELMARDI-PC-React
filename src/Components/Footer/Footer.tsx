@@ -62,7 +62,10 @@ export const Footer = () => {
     <S.Footer>
       <S.Container>
       <S.FooterContainer>
+        <S.ContainerLogo>
         <S.FooterLogo onClick={handleHomeClick} src={logo} />
+        <S.TextToLogo>ELMARDI</S.TextToLogo>
+        </S.ContainerLogo>
         <S.FooterBlock>
           <S.FooterTitle>Услуги</S.FooterTitle>
           <S.FooterDescription onClick={handleToCustomer}>Таможенный представитель</S.FooterDescription>
