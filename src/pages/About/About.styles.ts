@@ -6,7 +6,7 @@ export const StyledAbout = {
     padding: 160px 110px 35px 110px;
 
     @media (max-width: 990px) {
-        padding: 160px 30px 22px 30px;
+      padding: 129px 25px 0px 25px;
     }
   `,
 
@@ -14,7 +14,7 @@ export const StyledAbout = {
     padding: 30px 110px 30px 110px;
 
     @media (max-width: 990px) {
-        padding: 30px 30px 22px 30px;
+      padding: 30px 30px 22px 30px;
     }
   `,
 
@@ -22,19 +22,33 @@ export const StyledAbout = {
     display: flex;
     gap: 20px;
     margin-bottom: 30px;
+
+    @media (max-width: 990px) {
+      display: block;
+      margin-bottom: 36px;
+    }
+  `,
+
+  AboutLogoAbout: styled.img`
+    width: 600px;
+    height: auto;
+
+    @media (max-width: 680px) {
+      display: none;
+    }
   `,
 
   AboutLogo: styled.img`
     width: 600px;
     height: auto;
 
-    @media (max-width: 1200px) {
-        width: 325px;
-    height: auto;
-    }
-
-    @media (max-width: 560px) {
-      width: 0px;
+    @media (max-width: 680px) {
+      display: block;
+      width: 410px;
+      height: 53px;
+      object-fit: cover;
+      background-size: cover;
+      margin-bottom: 36px;
     }
   `,
 
@@ -46,10 +60,9 @@ export const StyledAbout = {
     justify-content: center;
     align-items: center;
 
-    
     @media (max-width: 1200px) {
-    font-size: 1rem;
-    width: 100%;
+      font-size: 18px;
+      width: 100%;
     }
   `,
 
@@ -66,6 +79,12 @@ export const StyledAbout = {
     text-align: center;
     color: black;
     margin: 0 20px;
+
+    @media (max-width: 990px) {
+      font-size: 21px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
   `,
 
   SlideLine: styled.div`
@@ -89,10 +108,10 @@ export const StyledAbout = {
     height: 281px;
 
     @media (max-width: 990px) {
-    display: block; /* Смена на блочную модель при меньшем размере экрана */
-        padding: 20px;
-        height: 100%;
-  }
+      display: block; /* Смена на блочную модель при меньшем размере экрана */
+      padding: 20px;
+      height: 100%;
+    }
 
     @media (max-width: 680px) {
     }
@@ -103,14 +122,14 @@ export const StyledAbout = {
     display: flex;
     justify-content: center;
 
-     @media (max-width: 990px) {
-    margin-bottom: 10px; /* Добавьте отступ снизу для элементов */
-    justify-content: center; /* Центрирование элементов по горизонтали */
-  }
+    @media (max-width: 990px) {
+      margin-bottom: 10px; /* Добавьте отступ снизу для элементов */
+      justify-content: center; /* Центрирование элементов по горизонтали */
+    }
 
-  @media (max-width: 680px) {
-  margin-bottom: 15px;
-  }
+    @media (max-width: 680px) {
+      margin-bottom: 15px;
+    }
   `,
 
   AboutFonIcon: styled.img`
@@ -121,12 +140,12 @@ export const StyledAbout = {
     height: 60px;
 
     @media (max-width: 990px) {
-    position: relative; /* Смена позиции на относительное при меньшем размере экрана */
-    left: -1%; /* Уменьшение отступа от левого края */
-    top: 0;
-    width: 30px; /* Уменьшение размера иконки */
-    height: 30px; /* Уменьшение размера иконки */
-  }
+      position: relative; /* Смена позиции на относительное при меньшем размере экрана */
+      left: -1%; /* Уменьшение отступа от левого края */
+      top: 0;
+      width: 30px; /* Уменьшение размера иконки */
+      height: 30px; /* Уменьшение размера иконки */
+    }
   `,
 
   AboutFonDescription: styled.div`
@@ -136,12 +155,13 @@ export const StyledAbout = {
     width: 60%;
     font-size: 25px;
 
-     @media (max-width: 990px) {
-     width:90%;
-    position: relative; /* Смена позиции на относительное при меньшем размере экрана */
-    left: 4%; /* Уменьшение отступа от левого края */
-    font-size: 18px; /* Уменьшение размера шрифта */
-  }
+    @media (max-width: 990px) {
+      width: 70%;
+      font-weight: 300;
+      position: relative; /* Смена позиции на относительное при меньшем размере экрана */
+      left: 4%; /* Уменьшение отступа от левого края */
+      font-size: 15px; /* Уменьшение размера шрифта */
+    }
   `,
 
   //   -- Section --
@@ -155,15 +175,20 @@ export const StyledAbout = {
     flex-direction: column;
     align-items: center;
     color: white;
+
+    @media (max-width: 990px) {
+      align-items: normal;
+      padding: 0px 21px 0px 24px;
+    }
   `,
 
   AboutBlockContainer: styled.div`
     display: flex;
     color: #b9a883;
 
-     @media (max-width: 990px) {
-    display: block;
-  }
+    @media (max-width: 990px) {
+      display: block;
+    }
   `,
 
   AboutBlockTitle: styled.h1`
@@ -172,15 +197,35 @@ export const StyledAbout = {
     color: #b9a883;
     font-size: 1.5rem;
     font-weight: 700;
+
+    @media (max-width: 990px) {
+      font-size: 21px;
+    }
   `,
 
   AboutBlockWrapper: styled.div`
-    padding: 0 20px;
+    padding: 0 20px 18px 20px;
+  `,
+
+  AboutBlockSubTitleBig: styled.div`
+    font-size: 1.5rem;
+    font-weight: 700;
+
+    @media (max-width: 990px) {
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
   `,
 
   AboutBlockSubTitle: styled.div`
     font-size: 1.5rem;
     font-weight: 700;
+
+    @media (max-width: 990px) {
+      font-size: 18px;
+      font-weight: 500;
+    }
   `,
 
   AboutBlockIcon: styled.img`
@@ -192,10 +237,14 @@ export const StyledAbout = {
     font-size: 1.2rem;
     font-weight: 400;
     display: block;
-     margin-bottom: 0;
+    margin-bottom: 0;
+
+    @media (max-width: 990px) {
+      font-size: 15px;
+    }
   `,
   WrapperIcon: styled.div`
-        gap: 10px;
+    gap: 10px;
     display: flex;
     align-items: center;
   `,
@@ -203,13 +252,34 @@ export const StyledAbout = {
   AboutBlockIconQR: styled.img`
     width: 100px;
     height: 100px;
-    padding: 20px 33px;`,
+    padding: 20px 33px;
+
+    @media (max-width: 990px) {
+      width: 54px;
+      height: 54px;
+      padding: 8px 0px 18px 49px;
+    }
+  `,
 
   TelefonNumber: styled.div`
-  display: block;
+    display: block;
     margin-top: 0;
-  `,    
+
+    @media (max-width: 990px) {
+      margin-bottom: 17px;
+    }
+  `,
 
   WrapperText: styled.div`
-   display: block;`,
+    display: block;
+  `,
+
+  WrapperTextFlex: styled.div`
+    display: block;
+
+    @media (max-width: 990px) {
+      display: flex;
+      gap: 3px;
+    }
+  `,
 };

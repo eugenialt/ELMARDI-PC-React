@@ -28,7 +28,8 @@ export const StyledСustomsRepresentative = {
   `,
 
   AboutLogo: styled.img`
-    display: none;
+    width: 547px;
+    height: auto;
 
     @media (max-width: 680px) {
       display: block;

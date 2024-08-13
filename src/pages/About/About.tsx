@@ -10,6 +10,7 @@ import infInst from "../../assets/about/inf-inst.svg";
 import infLogistic from "../../assets/about/inf-logistic.svg";
 import infMail from "../../assets/about/inf-mail.svg";
 import QR from "../../assets/about/QRINST.svg";
+import local from "../../assets/about/local.svg";
 
 export const About = () => {
   return (
@@ -28,7 +29,7 @@ export const About = () => {
 
         <S.SlideBarWrapper>
           <S.SlideLine></S.SlideLine>
-          <S.SlideBarTitle>Сегодня у нас</S.SlideBarTitle>
+          <S.SlideBarTitle>СЕГОДНЯ У НАС</S.SlideBarTitle>
           <S.SlideLine></S.SlideLine>
         </S.SlideBarWrapper>
       </S.AboutSectionLittle>
@@ -65,7 +66,7 @@ export const About = () => {
 
       <S.AboutSection>
         <S.AboutContainerLittleSection>
-          <S.AboutLogo src={life}></S.AboutLogo>
+          <S.AboutLogoAbout src={life}></S.AboutLogoAbout>
           <S.AboutDescription>
             У нас трудятся высококвалифицированные специалисты, которые готовы
             прийти на помощь нашим клиентам в любой момент, независимо от
@@ -81,61 +82,64 @@ export const About = () => {
           <S.AboutBlockTitle>КОНТАКТНАЯ ИНФОРМАЦИЯ</S.AboutBlockTitle>
           <S.AboutBlockContainer>
             <S.AboutBlockWrapper>
-              <S.AboutBlockSubTitle>Мобильные номера:</S.AboutBlockSubTitle>
+              <S.AboutBlockSubTitleBig>
+                Мобильные номера:
+              </S.AboutBlockSubTitleBig>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={infLogistic}></S.AboutBlockIcon>
                 <S.WrapperText>
-                <S.AboutBlockDescription>
-                  Отдел логистики:
-                </S.AboutBlockDescription>
-                <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
+                  <S.AboutBlockSubTitle>Отдел логистики:</S.AboutBlockSubTitle>
+                  <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={infDock}></S.AboutBlockIcon>
                 <S.WrapperText>
-                <S.AboutBlockDescription>
-                  Отдел оформления утилизационного сбора: 
-                </S.AboutBlockDescription>
-                <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
+                  <S.AboutBlockSubTitle>
+                    Отдел оформления утилизационного сбора:
+                  </S.AboutBlockSubTitle>
+                  <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={infDock}></S.AboutBlockIcon>
                 <S.WrapperText>
-                <S.AboutBlockDescription>
-                  Отдел таможенного оформления: 
-                </S.AboutBlockDescription>
-                <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
+                  <S.AboutBlockSubTitle>
+                    Отдел таможенного оформления:
+                  </S.AboutBlockSubTitle>
+                  <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
             </S.AboutBlockWrapper>
 
             <S.AboutBlockWrapper>
-              <S.AboutBlockSubTitle>Социальные сети:</S.AboutBlockSubTitle>
+              <S.AboutBlockSubTitleBig>
+                Социальные сети:
+              </S.AboutBlockSubTitleBig>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={infMail}></S.AboutBlockIcon>
                 <S.WrapperText>
-                <S.AboutBlockDescription>
-                  Электронная почта:
-                  <S.TelefonNumber>
-                   taim-plus@tut.by
-                   </S.TelefonNumber>
-                </S.AboutBlockDescription>
+                  <S.AboutBlockSubTitle>
+                    Электронная почта:
+                  </S.AboutBlockSubTitle>
+                  <S.TelefonNumber>taim-plus@tut.by</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={infInst}></S.AboutBlockIcon>
                 <S.WrapperText>
-                <S.AboutBlockDescription>
-                  Инстаграм:
-                  <S.TelefonNumber>
-                   @elmardi.by
-                   </S.TelefonNumber>
-                </S.AboutBlockDescription>
+                  <S.AboutBlockSubTitle>Инстаграм:</S.AboutBlockSubTitle>
+                  <S.TelefonNumber>@elmardi.by</S.TelefonNumber>
                 </S.WrapperText>
-              </S.WrapperIcon>
+              </S.WrapperIcon>  
               <S.AboutBlockIconQR src={QR}></S.AboutBlockIconQR>
+
+              <S.AboutBlockSubTitleBig>Адрес офиса:</S.AboutBlockSubTitleBig>
+              <S.WrapperTextFlex>
+              <S.AboutBlockIcon src={local}></S.AboutBlockIcon>
+              <S.TelefonNumber> г. Минск ул. Тимирязева 114, 3-й этаж, офис 3087</S.TelefonNumber>
+              </S.WrapperTextFlex>
+
             </S.AboutBlockWrapper>
           </S.AboutBlockContainer>
         </S.AboutBlock>
