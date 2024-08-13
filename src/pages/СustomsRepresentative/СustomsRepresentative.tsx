@@ -1,12 +1,11 @@
 import { StyledСustomsRepresentative as S } from "./СustomsRepresentative.styles";
-import logo from "../../assets/about/logo.svg";
 import line from "../../assets/CustomerSection/line.svg";
 import foto1 from "../../assets/CustomerSection/foto1.svg";
 import email from "../../assets/about/inf-mail.svg";
 import emailblue from "../../assets/footer/email.svg";
 import foto2 from "../../assets/CustomerSection/foto2.svg";
 import foto3 from "../../assets/CustomerSection/foto3.svg";
-
+import logo from "../../assets/about/logo.svg";
 
 export const СustomsRepresentative = () => {
   return (
@@ -60,15 +59,17 @@ export const СustomsRepresentative = () => {
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
               <S.CustomerButton>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                    elmardirab@mail.ru
+                    taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
+
             </S.CustomContainerIcon>
           </S.CustomTextContainer>
         </S.CustomContainer>
@@ -77,6 +78,7 @@ export const СustomsRepresentative = () => {
       <S.CustomSectionBackWhite>
         <S.CustomTitle>ТАМОЖЕННОЕ ОФОРМЛЕНИЕ</S.CustomTitle>
         <S.CustomContainer>
+        <S.AboutBlockIconEmailblue></S.AboutBlockIconEmailblue>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
               Таможенное оформление – это процедура по проверке и утверждению
@@ -91,14 +93,14 @@ export const СustomsRepresentative = () => {
                 <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                    elmardirab@mail.ru
+                  taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
             </S.CustomContainerIcon>
           </S.CustomTextContainer>
-          <S.CustomImage src={foto2}></S.CustomImage>
+          <S.CustomImageTwo src={foto2}></S.CustomImageTwo>
         </S.CustomContainer>
       </S.CustomSectionBackWhite>
 
@@ -127,7 +129,7 @@ export const СustomsRepresentative = () => {
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                    elmardirab@mail.ru
+                  taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>

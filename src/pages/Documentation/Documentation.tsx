@@ -8,6 +8,7 @@ import foto2 from "../../assets/DocumentsPage/foto2.svg";
 import foto3 from "../../assets/DocumentsPage/foto3.svg";
 import foto4 from "../../assets/DocumentsPage/foto4.svg";
 
+
 export const Documentation = () => {
   return (
     <>
@@ -71,6 +72,7 @@ export const Documentation = () => {
 
       <S.CustomSectionBackWhite>
         <S.CustomTitle>АУТСОРСИНГ ВЭД</S.CustomTitle>
+        <S.AboutBlockIconEmailDock></S.AboutBlockIconEmailDock>
         <S.CustomContainer>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
@@ -79,7 +81,7 @@ export const Documentation = () => {
             <S.CustomContainerIcon>
               <S.CustomerButtonWhite>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
               <S.WrapperIcon>
-                <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
+              <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
                     elmardirab@mail.ru
@@ -89,7 +91,7 @@ export const Documentation = () => {
               </S.WrapperIcon>
             </S.CustomContainerIcon>
           </S.CustomTextContainer>
-          <S.CustomImage src={foto2}></S.CustomImage>
+          <S.CustomImageTwo src={foto2}></S.CustomImageTwo>
         </S.CustomContainer>
       </S.CustomSectionBackWhite>
 
@@ -104,7 +106,7 @@ export const Documentation = () => {
             <S.CustomContainerIcon>
               <S.CustomerButton>КОНСУЛЬТАЦИЯ</S.CustomerButton>
               <S.WrapperIcon>
-                <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
+              <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
                     elmardirab@mail.ru
