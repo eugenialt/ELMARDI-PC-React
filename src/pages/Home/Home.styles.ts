@@ -2,7 +2,6 @@ import styled from "styled-components";
 import homeBackground from "../../assets/HomeBackground.png";
 import section3 from "../../assets/section3/block.svg";
 import fon from "../../assets/section4/fon.svg";
-import icon1 from "../../assets/home/icon1.svg";
 
 interface HeaderContainerProps {
   textColor?: string;

@@ -13,10 +13,10 @@ import profBack3 from "../../assets/home/profBack3.svg";
 import menu from "../../assets/menu.svg";
 import { useNavigate } from "react-router-dom";
 import menuBurger from "../../assets/home/menuBurger.svg";
-import icon1 from "../../assets/home/icon1.svg";
-import icon2 from "../../assets/home/icon2.svg";
-import icon3 from "../../assets/home/icon3.svg";
-import icon4 from "../../assets/home/icon4.svg";
+// import icon1 from "../../assets/home/icon1.svg";
+// import icon2 from "../../assets/home/icon2.svg";
+// import icon3 from "../../assets/home/icon3.svg";
+// import icon4 from "../../assets/home/icon4.svg";
 
 export const Home = () => {
   const navigate = useNavigate();
@@ -53,9 +53,9 @@ export const Home = () => {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  const toggleMenu = () => {
-    setMenuVisible(!menuVisible);
-  };
+  // const toggleMenu = () => {
+  //   setMenuVisible(!menuVisible);
+  // };
   const handleToCustomer = () => {
     navigate("/customer");
     window.scrollTo({
