@@ -44,7 +44,7 @@ export const StyledAbout = {
 
     @media (max-width: 680px) {
       display: block;
-      width: 410px;
+      width: 370px;
       height: 53px;
       object-fit: cover;
       background-size: cover;
@@ -210,6 +210,7 @@ export const StyledAbout = {
   AboutBlockSubTitleBig: styled.div`
     font-size: 1.5rem;
     font-weight: 700;
+    margin-bottom: 24px;
 
     @media (max-width: 990px) {
       font-size: 18px;
@@ -246,7 +247,11 @@ export const StyledAbout = {
   WrapperIcon: styled.div`
     gap: 10px;
     display: flex;
-    align-items: center;
+
+    @media (max-width: 990px) {
+     align-items: center;
+    }
+    
   `,
 
   AboutBlockIconQR: styled.img`
@@ -264,6 +269,8 @@ export const StyledAbout = {
   TelefonNumber: styled.div`
     display: block;
     margin-top: 0;
+    margin-bottom: 24px;
+
 
     @media (max-width: 990px) {
       margin-bottom: 17px;
