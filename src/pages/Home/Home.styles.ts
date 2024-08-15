@@ -12,7 +12,7 @@ export const StyledHome = {
     color: #fafafa;
 
     @media (max-width: 1441px) {
-      height: 130vh;
+      height: 100vh;
     }
   `,
 
@@ -60,19 +60,26 @@ export const StyledHome = {
     align-items: center;
     line-height: 1;
 
-    @media (max-width: 1440px) {
-      padding: 412px 20px 0 20px;
-    }
     @media (max-width: 1651px) {
       padding: 189px 20px 130px 20px;
     }
+
+        
+    @media (max-width: 1441px) {
+      padding: 412px 20px 0 20px;
+    }
+
+    @media (max-width: 1000px) {
+      padding: 328px 0px 0 0px;
+    }
+
   `,
   HomeTitle: styled.div`
     font-size: 6rem;
     font-weight: 600;
     line-height: 1.5;
 
-    @media (max-width: 560px) {
+    @media (max-width: 980px) {
       font-size: 33px;
     }
   `,
@@ -80,7 +87,7 @@ export const StyledHome = {
     font-size: 33px;
     padding: 0px 0 15px 0;
     line-height: 1.5;
-    @media (max-width: 560px) {
+    @media (max-width: 980px) {
       font-size: 18px;
     }
   `,
@@ -89,7 +96,7 @@ export const StyledHome = {
     max-width: 43rem;
     text-align: center;
 
-    @media (max-width: 580px) {
+    @media (max-width: 1000px) {
       font-size: 15px;
       max-width: 20rem;
     }
@@ -121,7 +128,7 @@ export const StyledHome = {
       margin-bottom: 22px;
     }
 
-    @media (max-width: 560px) {
+    @media (max-width: 980px) {
       width: 114px;
       height: 27px;
       font-size: 12px;
@@ -163,7 +170,7 @@ export const StyledHome = {
     text-align: center;
     margin-bottom: 18px;
 
-    @media (max-width: 480px) {
+    @media (max-width: 980px) {
       font-size: 21px;
       margin-bottom: 0px;
     }
@@ -236,6 +243,10 @@ export const StyledHome = {
       @media (max-width: 580px) {
         left: 16%;
       }
+
+      @media (max-width: 980px) {
+        left: 28%;
+      }
     }
   `,
 
@@ -270,7 +281,7 @@ export const StyledHome = {
       font-size: 30px;
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 980px) {
       font-size: 16px;
     }
   `,
@@ -356,7 +367,7 @@ export const StyledHome = {
     font-size: 1.5rem;
     font-weight: 500;
 
-    @media (max-width: 580px) {
+    @media (max-width: 980px) {
       width: 114px;
       height: 27px;
       font-size: 12px;
@@ -373,7 +384,7 @@ export const StyledHome = {
     @media (max-width: 1200px) {
       font-size: 30px;
     }
-    @media (max-width: 580px) {
+    @media (max-width: 980px) {
       font-size: 15px;
     }
   `,
@@ -389,7 +400,7 @@ export const StyledHome = {
     @media (max-width: 1300px) {
       font-size: 30px;
     }
-    @media (max-width: 580px) {
+    @media (max-width: 980px) {
       font-size: 15px;
       margin-bottom: 10px;
     }
@@ -410,8 +421,12 @@ export const StyledHome = {
       display: block;
       position: absolute;
       top: 10%;
-      right: -6%;
+      right: 2%;
       transform: translate(-50%, -50%);
+    }
+
+    @media (max-width: 500px) {
+       right: -6%;
     }
   `,
 
@@ -464,16 +479,25 @@ export const StyledHome = {
   `,
 
   HeaderDropdown: styled.div<{ isVisible: boolean }>`
-    position: fixed;
+  @media (max-width: 1024px) {
+     position: fixed;
     top: -170%;
     right: ${({ isVisible }) =>
-      isVisible ? "0" : "-300px"}; /* Начальное положение за экраном */
+      isVisible ? "-40px" : "-300px"}; /* Начальное положение за экраном */
     width: 182px; /* Ширина меню */
     height: 3137px;
     background-color: #fff;
     box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
     z-index: 1001;
     transition: right 0.3s ease; /* Анимация появления */
+  }
+
+  @media (max-width: 500px) {
+  right: ${({ isVisible }) =>
+      isVisible ? "0" : "-300px"};
+  }
+   
+    
   `,
 
   HeaderDropdownItem: styled.div`

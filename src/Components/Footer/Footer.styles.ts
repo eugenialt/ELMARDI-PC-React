@@ -10,7 +10,7 @@ export const StyledFooter = {
     color: #202e42;
     padding: 45px 163px;
 
-    @media (max-width: 600px) {
+    @media (max-width: 980px) {
       padding: 36px 25px;
     }
   `,
@@ -27,23 +27,15 @@ export const StyledFooter = {
     flex-direction: column;
     width: 100%;
 
-    @media (max-width: 460px) {
+    @media (max-width: 980px) {
       align-items: flex-start;
-    }
-
-    @media (min-width: 740px) and (max-width: 999px) {
-      flex-direction: row;
-      justify-content: space-between;
-    }
-
-    @media (min-width: 768px) {
-      flex-direction: row;
-      justify-content: space-between;
     }
 
     @media (min-width: 1000px) and (max-width: 1990px) {
       align-items: center;
       justify-content: space-around;
+       flex-direction: row;
+      justify-content: space-between;
     }
 
     @media (min-width: 1990px) {
@@ -89,7 +81,7 @@ export const StyledFooter = {
     display: flex;
     flex-direction: column;
 
-    @media (max-width: 500px) {
+    @media (max-width: 980px) {
       padding: 18px 65px;
     }
   `,
@@ -105,7 +97,7 @@ export const StyledFooter = {
     font-size: 24px;
     margin-bottom: 10px;
 
-    @media (max-width: 600px) {
+    @media (max-width: 980px) {
       margin-bottom: 3px;
     }
   `,
