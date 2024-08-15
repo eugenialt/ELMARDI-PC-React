@@ -31,7 +31,7 @@ export const StyledСustomsRepresentative = {
     width: 547px;
     height: auto;
 
-    @media (max-width: 580px) {
+    @media (max-width: 980px) {
       display: block;
       width: 440px;
       height: 53px;
@@ -39,7 +39,7 @@ export const StyledСustomsRepresentative = {
       background-size: cover;
       padding: 129px 25px 36px 25px;
     }
-    @media (max-width: 480px) {
+    @media (max-width: 470px) {
       display: block;
       width: 370px;
       height: 53px;

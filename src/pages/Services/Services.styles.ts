@@ -140,24 +140,27 @@ export const StyledServices = {
       padding: 10px;
     }
 
-    @media (max-width: 990px) {
-     
+    @media (max-width: 600px) {
+     font-size: 16px;
+        bottom: -16%;
+        left: 5%;
+        width: 132px;
+        height: 33px;
     }
 
-    @media (max-width: 560px) {
-      font-size: 25px;
-      bottom: -17%;
-      left: 5%;
-      right: 59%;
-      padding: 3px;
-    }
+    @media (max-width: 500px) {
+      // font-size: 12px;
+      // bottom: -15%;
+      // left: 8%;
+      // width: 114px;
+      // height: 18px;
 
-    @media (max-width: 480px) {
       font-size: 12px;
-      bottom: -15%;
-      left: 8%;
-      width: 114px;
-      height: 18px;
+        bottom: -16%;
+        left: 5%;
+        width: 131px;
+        height: 29px;
+
     }
   `,
 
