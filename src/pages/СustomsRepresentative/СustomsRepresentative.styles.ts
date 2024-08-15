@@ -23,7 +23,7 @@ export const StyledСustomsRepresentative = {
 
   CustomTextContainer: styled.div`
     @media (max-width: 990px) {
-      padding: 0px 25px 36px 25px;
+      padding: 0px 25px 0px 25px;
     }
   `,
 
@@ -208,7 +208,7 @@ export const StyledСustomsRepresentative = {
   CustomContainerIcon: styled.div`
     display: flex;
     gap: 10px;
-    margin-bottom: 30px;
+  
     flex-direction: column-reverse;
     flex-wrap: wrap;
     align-content: center;
@@ -226,7 +226,7 @@ export const StyledСustomsRepresentative = {
     padding: 50px 110px;
 
     @media (max-width: 990px) {
-      padding: 36px 0px 17px 0px;
+      padding: 36px 0px 0px 0px;
     }
   `,
 
