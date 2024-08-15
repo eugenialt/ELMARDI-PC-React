@@ -66,7 +66,7 @@ export const StyledHome = {
 
         
     @media (max-width: 1441px) {
-      padding: 412px 20px 0 20px;
+      padding: 412px 20px 93px 20px;
     }
 
     @media (max-width: 1000px) {

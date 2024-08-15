@@ -86,12 +86,11 @@ export const StyledSlideBar = {
   SideBar: styled.div``,
 
   SlidebarImage: styled.img`
-    width: 100%;
     height: 534px;
 
     object-fit: cover; /* Подгоняет изображение под размеры контейнера, сохраняя пропорции */
 
-    @media (max-width: 1024px) {
+    @media (max-width: 1290px) {
       width: 100%;
       height: 100vh;
       object-fit: cover; /* Подгоняет изображение под размеры контейнера, сохраняя пропорции */
