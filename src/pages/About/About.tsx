@@ -131,15 +131,17 @@ export const About = () => {
                   <S.AboutBlockSubTitle>Инстаграм:</S.AboutBlockSubTitle>
                   <S.TelefonNumber>@elmardi.by</S.TelefonNumber>
                 </S.WrapperText>
-              </S.WrapperIcon>  
+              </S.WrapperIcon>
               <S.AboutBlockIconQR src={QR}></S.AboutBlockIconQR>
-
-              <S.AboutBlockSubTitleBig>Адрес офиса:</S.AboutBlockSubTitleBig>
-              <S.WrapperTextFlex>
-              <S.AboutBlockIcon src={local}></S.AboutBlockIcon>
-              <S.TelefonNumber> г. Минск ул. Тимирязева 114, 3-й этаж, офис 3087</S.TelefonNumber>
-              </S.WrapperTextFlex>
-
+              <S.AboutBlockVisible>
+                <S.AboutBlockSubTitleBig>Адрес офиса:</S.AboutBlockSubTitleBig>
+                <S.WrapperTextFlex>
+                  <S.AboutBlockIcon src={local} />
+                  <S.TelefonNumber>
+                    г. Минск ул. Тимирязева 114, 3-й этаж, офис 3087
+                  </S.TelefonNumber>
+                </S.WrapperTextFlex>
+              </S.AboutBlockVisible>
             </S.AboutBlockWrapper>
           </S.AboutBlockContainer>
         </S.AboutBlock>

@@ -282,4 +282,11 @@ export const StyledAbout = {
       gap: 3px;
     }
   `,
+
+  AboutBlockVisible: styled.div`
+  @media (min-width: 990px) {
+    display: none;
+  }
+  `,
+
 };
