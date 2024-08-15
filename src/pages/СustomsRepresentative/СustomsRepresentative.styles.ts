@@ -1,4 +1,4 @@
-import styled from "styled-components";
+  import styled from "styled-components";
 import foto2 from "../../assets/CustomerSection/foto2.svg";
 import fotoDock from "../../assets/DocumentsPage/foto2.svg";
 
@@ -27,17 +27,18 @@ export const StyledСustomsRepresentative = {
     }
 
     @media (max-width: 400px) {
-    padding: 0px 11px 0px 11px;
+    padding: 0px 5px 0px 5px;
     }
   `,
 
   AboutLogo: styled.img`
-    width: 547px;
+    // width: 547px;
     height: auto;
+    width: 90%;
 
     @media (max-width: 980px) {
       display: block;
-      width: 370px;
+      // width: 370px;
       height: 53px;
       object-fit: cover;
       background-size: cover;
@@ -45,7 +46,7 @@ export const StyledСustomsRepresentative = {
     }
     @media (max-width: 470px) {
       display: block;
-      width: 370px;
+      // width: 370px;
       height: 53px;
       object-fit: cover;
       background-size: cover;
@@ -54,11 +55,15 @@ export const StyledСustomsRepresentative = {
 
     @media (max-width: 400px) {
       display: block;
-      width: 340px;
+      // width: 340px;
       height: 53px;
       object-fit: cover;
       background-size: cover;
       padding: 129px 11px 36px 11px;
+    }
+
+    @media (max-width: 380px) {
+    // width: 328px;
     }
 
   `,
@@ -82,6 +87,9 @@ export const StyledСustomsRepresentative = {
     margin-bottom: 15px;
 
     @media (max-width: 680px) {
+    justify-content: center;
+        display: flex;
+        align-items: center;
       font-size: 21px;
     }
   `,
