@@ -433,6 +433,7 @@ export const StyledHome = {
       top: 10%;
       right: 2%;
       transform: translate(-50%, -50%);
+      z-index: 1001;
     }
 
     @media (max-width: 500px) {
