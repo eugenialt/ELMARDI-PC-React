@@ -240,12 +240,12 @@ export const StyledHome = {
 
       z-index: 1;
 
-      @media (max-width: 580px) {
-        left: 16%;
-      }
-
       @media (max-width: 980px) {
         left: 28%;
+      }
+
+          @media (max-width: 580px) {
+        left: 16%;
       }
     }
   `,
