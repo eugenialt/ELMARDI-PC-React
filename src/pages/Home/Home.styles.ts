@@ -247,6 +247,10 @@ export const StyledHome = {
           @media (max-width: 580px) {
         left: 16%;
       }
+
+      @media (max-width: 400px) {
+        left: 8%;
+      }
     }
   `,
 
@@ -354,6 +358,12 @@ export const StyledHome = {
       width: auto;
       height: 168px;
       padding: 0px 80px 0px 80px;
+    }
+
+    @media (max-width: 400px) {
+      width: auto;
+      height: 168px;
+      padding:0px 20px 0px 20px;
     }
   `,
 
@@ -494,7 +504,7 @@ export const StyledHome = {
 
   @media (max-width: 500px) {
   right: ${({ isVisible }) =>
-      isVisible ? "0" : "-300px"};
+      isVisible ? "-5px" : "-300px"};
   }
    
     

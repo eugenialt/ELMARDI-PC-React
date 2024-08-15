@@ -84,6 +84,10 @@ export const StyledFooter = {
     @media (max-width: 980px) {
       padding: 18px 65px;
     }
+
+     @media (max-width: 400px) {
+    padding: 18px 40px;
+    }
   `,
 
   IconTextWrapper: styled.div`
