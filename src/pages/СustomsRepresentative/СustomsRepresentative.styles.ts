@@ -32,13 +32,14 @@ export const StyledСustomsRepresentative = {
   `,
 
   AboutLogo: styled.img`
-    // width: 547px;
+    width: 547px;
     height: auto;
-    width: 90%;
+    // width: 90%;
 
     @media (max-width: 980px) {
       display: block;
       // width: 370px;
+      width: 90%;
       height: 53px;
       object-fit: cover;
       background-size: cover;
@@ -47,6 +48,7 @@ export const StyledСustomsRepresentative = {
     @media (max-width: 470px) {
       display: block;
       // width: 370px;
+      width: 90%;
       height: 53px;
       object-fit: cover;
       background-size: cover;
@@ -56,6 +58,7 @@ export const StyledСustomsRepresentative = {
     @media (max-width: 400px) {
       display: block;
       // width: 340px;
+      width: 90%;
       height: 53px;
       object-fit: cover;
       background-size: cover;
@@ -64,6 +67,7 @@ export const StyledСustomsRepresentative = {
 
     @media (max-width: 380px) {
     // width: 328px;
+    width: 90%;
     }
 
   `,
