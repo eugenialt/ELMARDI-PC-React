@@ -182,6 +182,26 @@ export const StyledСustomsRepresentative = {
     }
   `,
 
+  CustomImagelittle: styled.img`
+    display: none;
+    @media (max-width: 980px) {
+      display: block;
+      object-fit: cover;
+      width: 100%;
+      height: 81px;
+      padding: 0px 0px 18px 0px;
+    }
+  `,
+
+  CustomImageLast: styled.img`
+  width: 600px;
+    height: auto;
+
+    @media (max-width: 980px) {
+      display: none;
+    }
+  `,
+
   CustomTitle: styled.div`
     font-weight: 700;
     margin-bottom: 30px;
@@ -191,7 +211,7 @@ export const StyledСustomsRepresentative = {
       font-size: 21px;
     }
 
-        @media (max-width: 400px) {
+    @media (max-width: 400px) {
       font-size: 20px;
     }
   `,
@@ -208,7 +228,7 @@ export const StyledСustomsRepresentative = {
       font-size: 15px;
     }
 
-        @media (max-width: 400px) {
+    @media (max-width: 400px) {
       padding: 0px 15px;
     }
   `,
@@ -230,7 +250,7 @@ export const StyledСustomsRepresentative = {
       padding: 0px;
     }
 
-      @media (max-width: 400px) {
+    @media (max-width: 400px) {
       margin: 0px 15px;
     }
   `,
@@ -310,7 +330,7 @@ export const StyledСustomsRepresentative = {
       padding: 0px;
     }
 
-        @media (max-width: 400px) {
+    @media (max-width: 400px) {
       margin: 0px 15px;
     }
   `,
@@ -325,9 +345,8 @@ export const StyledСustomsRepresentative = {
       font-size: 15px;
     }
 
-        @media (max-width: 400px) {
+    @media (max-width: 400px) {
       padding: 0px 15px;
-
     }
   `,
 

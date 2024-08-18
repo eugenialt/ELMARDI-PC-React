@@ -106,7 +106,7 @@ export const СustomsRepresentative = () => {
       </S.CustomSectionBackWhite>
 
       <S.CustomSectionBack>
-        <S.CustomTitle>ТАМОЖЕННЫЙ ДОСМТОР</S.CustomTitle>
+        <S.CustomTitle>ТАМОЖЕННЫЙ ДОСМОТР</S.CustomTitle>
         <S.CustomContainer>
           <S.CustomImage src={foto3}></S.CustomImage>
           <S.CustomTextContainer>

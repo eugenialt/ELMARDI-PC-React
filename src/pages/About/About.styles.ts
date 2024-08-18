@@ -42,15 +42,21 @@ export const StyledAbout = {
     width: 600px;
     height: auto;
 
-    @media (max-width: 680px) {
-      display: block;
-      width: 370px;
-      height: 53px;
-      object-fit: cover;
-      background-size: cover;
-      margin-bottom: 36px;
+    @media (max-width: 980px) {
+      display: none;
+    
     }
   `,
+
+  AboutLittleLogo: styled.img`
+  display: none;
+
+  @media (max-width: 980px) {
+    display: block;
+    width: 100%;
+    padding: 0px 0px 36px 0px;
+  }
+`,
 
   AboutDescription: styled.div`
     font-size: 1.5rem;

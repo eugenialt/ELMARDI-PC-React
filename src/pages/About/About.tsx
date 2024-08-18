@@ -11,6 +11,7 @@ import infLogistic from "../../assets/about/inf-logistic.svg";
 import infMail from "../../assets/about/inf-mail.svg";
 import QR from "../../assets/about/QRINST.svg";
 import local from "../../assets/about/local.svg";
+import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 
 export const About = () => {
   return (
@@ -18,6 +19,7 @@ export const About = () => {
       <S.AboutSectionLittle>
         <S.AboutContainerLittleSection>
           <S.AboutLogo src={logo}></S.AboutLogo>
+          <S.AboutLittleLogo src={litleLogo} ></S.AboutLittleLogo>
           <S.AboutDescription>
             Мы начинали свой путь с 2003 года с оптовой торговли и международных
             грузоперевозок. За почти двадцать лет работы маленькое частное

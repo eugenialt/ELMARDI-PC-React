@@ -123,6 +123,7 @@ export const Documentation = () => {
       <S.CustomSectionBackWhite>
         <S.CustomTitle>СТАТИСТИЧЕСКОЕ ДЕКЛАРИРОВАНИЕ</S.CustomTitle>
         <S.CustomContainer>
+          <S.CustomImagelittle src={foto4}></S.CustomImagelittle>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
             Статистическая декларация составляется и предоставляется в таможенный орган исключительно в электронном виде. Регистрация производится благодаря специальным программам и техническим средствам.
@@ -142,7 +143,7 @@ export const Documentation = () => {
               </S.WrapperIcon>
             </S.CustomContainerIcon>
           </S.CustomTextContainer>
-          <S.CustomImage src={foto4}></S.CustomImage>
+          <S.CustomImageLast src={foto4}></S.CustomImageLast>
         </S.CustomContainer>
       </S.CustomSectionBackWhite>
     </>
