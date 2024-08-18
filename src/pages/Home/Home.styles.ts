@@ -64,7 +64,6 @@ export const StyledHome = {
       padding: 189px 20px 130px 20px;
     }
 
-        
     @media (max-width: 1441px) {
       padding: 412px 20px 93px 20px;
     }
@@ -72,7 +71,6 @@ export const StyledHome = {
     @media (max-width: 1000px) {
       padding: 328px 0px 0 0px;
     }
-
   `,
   HomeTitle: styled.div`
     font-size: 6rem;
@@ -82,6 +80,9 @@ export const StyledHome = {
     @media (max-width: 980px) {
       font-size: 33px;
     }
+    @media (max-width: 380px) {
+      font-size: 30px;
+    }
   `,
   HomeSubtitle: styled.div`
     font-size: 33px;
@@ -89,6 +90,11 @@ export const StyledHome = {
     line-height: 1.5;
     @media (max-width: 980px) {
       font-size: 18px;
+    }
+
+    @media (max-width: 380px) {
+      font-size: 15px;
+      font-weight: 200;
     }
   `,
   HomeDescription: styled.div`
@@ -107,6 +113,14 @@ export const StyledHome = {
 
     @media (max-width: 1651px) {
       margin-bottom: 22px;
+    }
+
+    @media (max-width: 380px) {
+      padding: 0 20px;
+    }
+
+    @media (max-width: 360px) {
+      padding: 0 11px;
     }
   `,
 
@@ -174,6 +188,10 @@ export const StyledHome = {
       font-size: 21px;
       margin-bottom: 0px;
     }
+
+    @media (max-width: 380px) {
+      font-size: 18px;
+    }
   `,
 
   TitleChoise: styled.div`
@@ -237,20 +255,23 @@ export const StyledHome = {
       position: absolute;
       left: 7%;
       color: white;
-
       z-index: 1;
+    }
 
-      @media (max-width: 980px) {
-        left: 28%;
-      }
+    @media (max-width: 980px) {
+      left: 28%;
+    }
 
-          @media (max-width: 580px) {
-        left: 16%;
-      }
+    @media (max-width: 580px) {
+      left: 16%;
+    }
 
-      @media (max-width: 400px) {
-        left: 8%;
-      }
+    @media (max-width: 400px) {
+      left: 8%;
+    }
+
+    @media (max-width: 380px) {
+    left: 14%;
     }
   `,
 
@@ -287,6 +308,10 @@ export const StyledHome = {
 
     @media (max-width: 980px) {
       font-size: 16px;
+    }
+
+    @media (max-width: 380px) {
+      font-size: 13px;
     }
   `,
 
@@ -363,7 +388,7 @@ export const StyledHome = {
     @media (max-width: 400px) {
       width: auto;
       height: 168px;
-      padding:0px 20px 0px 20px;
+      padding: 0px 20px 0px 20px;
     }
   `,
 
@@ -437,7 +462,7 @@ export const StyledHome = {
     }
 
     @media (max-width: 500px) {
-       right: -6%;
+      right: -6%;
     }
   `,
 
@@ -470,13 +495,13 @@ export const StyledHome = {
   `,
 
   HeaderMenuButtonTwo: styled.button<{ isActive: boolean }>`
-  background: none;
-  color: #202e42;
-  border: none;
-  cursor: pointer;
+    background: none;
+    color: #202e42;
+    border: none;
+    cursor: pointer;
     font-weight: 500;
-  z-index: 1001;
-`,
+    z-index: 1001;
+  `,
 
   Overlay: styled.div<{ isVisible: boolean }>`
     display: ${({ isVisible }) => (isVisible ? "block" : "none")};
@@ -490,25 +515,22 @@ export const StyledHome = {
   `,
 
   HeaderDropdown: styled.div<{ isVisible: boolean }>`
-  @media (max-width: 1024px) {
-     position: fixed;
-    top: -170%;
-    right: ${({ isVisible }) =>
-      isVisible ? "-40px" : "-300px"}; /* Начальное положение за экраном */
-    width: 182px; /* Ширина меню */
-    height: 3137px;
-    background-color: #fff;
-    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
-    z-index: 1001;
-    transition: right 0.3s ease; /* Анимация появления */
-  }
+    @media (max-width: 1024px) {
+      position: fixed;
+      top: -170%;
+      right: ${({ isVisible }) =>
+        isVisible ? "-40px" : "-300px"}; /* Начальное положение за экраном */
+      width: 182px; /* Ширина меню */
+      height: 3137px;
+      background-color: #fff;
+      box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+      z-index: 1001;
+      transition: right 0.3s ease; /* Анимация появления */
+    }
 
-  @media (max-width: 500px) {
-  right: ${({ isVisible }) =>
-      isVisible ? "-5px" : "-300px"};
-  }
-   
-    
+    @media (max-width: 500px) {
+      right: ${({ isVisible }) => (isVisible ? "-5px" : "-300px")};
+    }
   `,
 
   HeaderDropdownItem: styled.div`
@@ -520,22 +542,20 @@ export const StyledHome = {
 
   MenuBurger: styled.img``,
 
-  HeaderIcon: styled.img`
-  `,
+  HeaderIcon: styled.img``,
 
   ContainerMenuIcon: styled.div`
-      padding: 0px 0px 3px 15px;
-
+    padding: 0px 0px 3px 15px;
   `,
 
   ContainerMenuIconPast: styled.div`
-      padding: 0px 0px 18px 15px;
+    padding: 0px 0px 18px 15px;
   `,
 
   Line: styled.div`
-  width: 170px;
-  height: 1px;
-  color: #202e42; 
+    width: 170px;
+    height: 1px;
+    color: #202e42;
   `,
 
   FooterButton: styled.button`
@@ -554,15 +574,13 @@ export const StyledHome = {
       height: 19px;
       font-size: 9px;
       padding: 0;
-        margin: 0px 75px 0px 12px;
-
+      margin: 0px 75px 0px 12px;
     }
   `,
 
   FooterDescriptionNum: styled.div`
-  padding: 36px 70px 9px 12px;
-   font-weight: 500;
+    padding: 36px 70px 9px 12px;
+    font-weight: 500;
     font-size: 12px;
   `,
-
 };
