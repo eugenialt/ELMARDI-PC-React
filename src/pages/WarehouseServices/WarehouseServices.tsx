@@ -2,6 +2,7 @@ import { StyledСustomsRepresentative as S } from "../СustomsRepresentative/Сu
 import logo from "../../assets/about/logo.svg";
 import foto1 from "../../assets/Warehouse/foto1.svg";
 import email from "../../assets/about/inf-mail.svg";
+import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 
 
 export const WarehouseServices = () => {
@@ -10,6 +11,7 @@ export const WarehouseServices = () => {
       <S.CustomSection>
         <S.CustomContainer>
           <S.AboutLogo src={logo}></S.AboutLogo>
+          <S.AboutLittleLogo src={litleLogo} ></S.AboutLittleLogo>
           <S.CustomTextContainer>
             <S.CustomerTitle>СКЛАДСКИЕ УСЛУГИ</S.CustomerTitle>
             <S.AboutDescription>

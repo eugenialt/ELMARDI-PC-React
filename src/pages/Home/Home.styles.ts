@@ -80,7 +80,7 @@ export const StyledHome = {
     @media (max-width: 980px) {
       font-size: 33px;
     }
-    @media (max-width: 380px) {
+    @media (max-width: 400px) {
       font-size: 30px;
     }
   `,
@@ -92,7 +92,7 @@ export const StyledHome = {
       font-size: 18px;
     }
 
-    @media (max-width: 380px) {
+    @media (max-width: 400px) {
       font-size: 15px;
       font-weight: 200;
     }
@@ -115,7 +115,7 @@ export const StyledHome = {
       margin-bottom: 22px;
     }
 
-    @media (max-width: 380px) {
+    @media (max-width: 400px) {
       padding: 0 20px;
     }
 
@@ -189,7 +189,7 @@ export const StyledHome = {
       margin-bottom: 0px;
     }
 
-    @media (max-width: 380px) {
+    @media (max-width: 400px) {
       font-size: 18px;
     }
   `,
@@ -266,11 +266,15 @@ export const StyledHome = {
       left: 16%;
     }
 
+    @media (max-width: 480px) {
+      left: 12%;
+    }
+
     @media (max-width: 400px) {
       left: 8%;
     }
 
-    @media (max-width: 380px) {
+    @media (max-width: 400px) {
     left: 14%;
     }
   `,
@@ -310,7 +314,7 @@ export const StyledHome = {
       font-size: 16px;
     }
 
-    @media (max-width: 380px) {
+    @media (max-width: 400px) {
       font-size: 13px;
     }
   `,
@@ -438,6 +442,13 @@ export const StyledHome = {
     @media (max-width: 980px) {
       font-size: 15px;
       margin-bottom: 10px;
+    }
+
+    @media (max-width: 400px) {
+      font-size: 18px;
+    }
+    @media (max-width: 390px) {
+    font-size: 16px;
     }
   `,
 

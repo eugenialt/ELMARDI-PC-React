@@ -7,7 +7,7 @@ import emailblue from "../../assets/footer/email.svg";
 import foto2 from "../../assets/DocumentsPage/foto2.svg";
 import foto3 from "../../assets/DocumentsPage/foto3.svg";
 import foto4 from "../../assets/DocumentsPage/foto4.svg";
-
+import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 
 export const Documentation = () => {
   return (
@@ -15,6 +15,7 @@ export const Documentation = () => {
       <S.CustomSection>
         <S.CustomContainer>
           <S.AboutLogo src={logo}></S.AboutLogo>
+          <S.AboutLittleLogo src={litleLogo} ></S.AboutLittleLogo>
           <S.CustomTextContainer>
             <S.CustomerTitle>ДОКУМЕНТАЦИИ</S.CustomerTitle>
             <S.AboutDescription>

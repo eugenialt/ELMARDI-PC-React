@@ -1,4 +1,4 @@
-  import styled from "styled-components";
+import styled from "styled-components";
 import foto2 from "../../assets/CustomerSection/foto2.svg";
 import fotoDock from "../../assets/DocumentsPage/foto2.svg";
 
@@ -27,7 +27,7 @@ export const StyledСustomsRepresentative = {
     }
 
     @media (max-width: 400px) {
-    padding: 0px 5px 0px 5px;
+      padding: 0px 5px 0px 5px;
     }
   `,
 
@@ -37,39 +37,48 @@ export const StyledСustomsRepresentative = {
     // width: 90%;
 
     @media (max-width: 980px) {
+      display: none;
+    //   // width: 370px;
+    //   width: 90%;
+    //   height: 53px;
+    //   object-fit: cover;
+    //   background-size: cover;
+    //   padding: 129px 25px 36px 25px;
+    // }
+    // @media (max-width: 470px) {
+    //   display: block;
+    //   // width: 370px;
+    //   width: 90%;
+    //   height: 53px;
+    //   object-fit: cover;
+    //   background-size: cover;
+    //   padding: 129px 25px 36px 25px;
+    // }
+
+    // @media (max-width: 400px) {
+    //   display: block;
+    //   // width: 340px;
+    //   width: 90%;
+    //   height: 53px;
+    //   object-fit: cover;
+    //   background-size: cover;
+    //   padding: 129px 11px 36px 11px;
+    // }
+
+    // @media (max-width: 400px) {
+    //   // width: 328px;
+    //   width: 90%;
+    // }
+  `,
+
+  AboutLittleLogo: styled.img`
+    display: none;
+
+    @media (max-width: 980px) {
       display: block;
-      // width: 370px;
-      width: 90%;
-      height: 53px;
-      object-fit: cover;
-      background-size: cover;
+      width: 86%;
       padding: 129px 25px 36px 25px;
     }
-    @media (max-width: 470px) {
-      display: block;
-      // width: 370px;
-      width: 90%;
-      height: 53px;
-      object-fit: cover;
-      background-size: cover;
-      padding: 129px 25px 36px 25px;
-    }
-
-    @media (max-width: 400px) {
-      display: block;
-      // width: 340px;
-      width: 90%;
-      height: 53px;
-      object-fit: cover;
-      background-size: cover;
-      padding: 129px 11px 36px 11px;
-    }
-
-    @media (max-width: 380px) {
-    // width: 328px;
-    width: 90%;
-    }
-
   `,
 
   AboutDescription: styled.div`
@@ -83,6 +92,11 @@ export const StyledСustomsRepresentative = {
     @media (max-width: 680px) {
       font-size: 18px;
     }
+
+    @media (max-width: 400px) {
+      padding: 0px 15px;
+      font-size: 16px;
+    }
   `,
 
   CustomerTitle: styled.div`
@@ -91,16 +105,24 @@ export const StyledСustomsRepresentative = {
     margin-bottom: 15px;
 
     @media (max-width: 680px) {
-    justify-content: center;
-        display: flex;
-        align-items: center;
+      justify-content: center;
+      display: flex;
+      align-items: center;
       font-size: 21px;
+    }
+
+    @media (max-width: 400px) {
+      font-size: 20px;
     }
   `,
 
   LineTextContainer: styled.div`
     display: flex;
     gap: 20px;
+
+    @media (max-width: 400px) {
+      padding: 0px 15px;
+    }
   `,
 
   LineTextDescription: styled.div`
@@ -112,6 +134,10 @@ export const StyledСustomsRepresentative = {
 
     @media (max-width: 680px) {
       font-size: 18px;
+    }
+
+    @media (max-width: 400px) {
+      font-size: 16px;
     }
   `,
 
@@ -140,7 +166,7 @@ export const StyledСustomsRepresentative = {
     height: auto;
 
     @media (max-width: 640px) {
-      display: none;  
+      display: none;
     }
   `,
 
@@ -164,6 +190,10 @@ export const StyledСustomsRepresentative = {
     @media (max-width: 680px) {
       font-size: 21px;
     }
+
+        @media (max-width: 400px) {
+      font-size: 20px;
+    }
   `,
 
   CustomBackDescription: styled.div`
@@ -176,7 +206,10 @@ export const StyledСustomsRepresentative = {
 
     @media (max-width: 680px) {
       font-size: 15px;
-      width: 100%;
+    }
+
+        @media (max-width: 400px) {
+      padding: 0px 15px;
     }
   `,
 
@@ -195,6 +228,10 @@ export const StyledСustomsRepresentative = {
       height: 27px;
       font-size: 12px;
       padding: 0px;
+    }
+
+      @media (max-width: 400px) {
+      margin: 0px 15px;
     }
   `,
 
@@ -234,7 +271,7 @@ export const StyledСustomsRepresentative = {
   CustomContainerIcon: styled.div`
     display: flex;
     gap: 10px;
-  
+
     flex-direction: column-reverse;
     flex-wrap: wrap;
     align-content: center;
@@ -272,6 +309,10 @@ export const StyledСustomsRepresentative = {
       font-size: 12px;
       padding: 0px;
     }
+
+        @media (max-width: 400px) {
+      margin: 0px 15px;
+    }
   `,
 
   CustomBackDescriptionPunkt: styled.div`
@@ -282,6 +323,11 @@ export const StyledСustomsRepresentative = {
 
     @media (max-width: 680px) {
       font-size: 15px;
+    }
+
+        @media (max-width: 400px) {
+      padding: 0px 15px;
+
     }
   `,
 
@@ -297,7 +343,7 @@ export const StyledСustomsRepresentative = {
   `,
 
   AboutBlockIconEmailDock: styled.div`
-   @media (max-width: 640px) {
+    @media (max-width: 640px) {
       background-image: url(${fotoDock});
       object-fit: cover;
       background-size: 100%;

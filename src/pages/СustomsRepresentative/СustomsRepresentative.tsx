@@ -6,13 +6,14 @@ import emailblue from "../../assets/footer/email.svg";
 import foto2 from "../../assets/CustomerSection/foto2.svg";
 import foto3 from "../../assets/CustomerSection/foto3.svg";
 import logo from "../../assets/about/logo.svg";
-
+import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 export const СustomsRepresentative = () => {
   return (
     <>
       <S.CustomSection>
         <S.CustomContainer>
           <S.AboutLogo src={logo}></S.AboutLogo>
+          <S.AboutLittleLogo src={litleLogo} ></S.AboutLittleLogo>
           <S.CustomTextContainer>
             <S.CustomerTitle>ТАМОЖЕННЫЙ ПРЕДСТАВИТЕЛЬ</S.CustomerTitle>
             <S.AboutDescription>

@@ -88,9 +88,8 @@ export const StyledServices = {
     }
 
     @media (max-width: 640px) {
-            width: 368px;
-        height: 360px;
-
+      width: 368px;
+      height: 360px;
     }
 
     @media (max-width: 360px) {
@@ -141,11 +140,11 @@ export const StyledServices = {
     }
 
     @media (max-width: 600px) {
-     font-size: 16px;
-        bottom: -16%;
-        left: 5%;
-        width: 132px;
-        height: 33px;
+      font-size: 16px;
+      bottom: -16%;
+      left: 5%;
+      width: 132px;
+      height: 33px;
     }
 
     @media (max-width: 500px) {
@@ -156,12 +155,15 @@ export const StyledServices = {
       // height: 18px;
 
       font-size: 12px;
-        bottom: -16%;
-        left: 5%;
-        width: 131px;
-        height: 29px;
-
+      bottom: -16%;
+      left: 5%;
+      width: 131px;
+      height: 29px;
     }
+
+    @media (max-width: 360px) {
+        bottom: -23%;
+      }
   `,
 
   Row: styled.div`
