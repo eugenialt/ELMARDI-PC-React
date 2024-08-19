@@ -13,6 +13,7 @@ import profBack3 from "../../assets/home/profBack3.svg";
 import menu from "../../assets/menu.svg";
 import { useNavigate } from "react-router-dom";
 import menuBurger from "../../assets/home/menuBurger.svg";
+import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
 // import icon1 from "../../assets/home/icon1.svg";
 // import icon2 from "../../assets/home/icon2.svg";
 // import icon3 from "../../assets/home/icon3.svg";
@@ -120,6 +121,18 @@ export const Home = () => {
     };
   }, []);
 
+  const [isFormVisible, setIsFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setIsFormVisible(true);
+  };
+
+  const handleOverlayClick = (event: React.MouseEvent) => {
+    // Проверяем, если клик был по оверлею, а не по форме
+    if (event.target === event.currentTarget) {
+      setIsFormVisible(false);
+    }
+  };
   return (
     <>
       <Header textColor="white" />
@@ -194,9 +207,16 @@ export const Home = () => {
               Мы обеспечиваем надежное и эффективное решение всех вопросов,
               связанных с таможенным оформлением товаров.
             </S.HomeDescription>
-            <S.HomeButton>КОНСУЛЬТАЦИЯ</S.HomeButton>
+            <S.HomeButton onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.HomeButton>
             <S.HomeLine src={line}></S.HomeLine>
           </S.HomeBlock>
+
+          {isFormVisible && (
+             <S.FormOverlay onClick={handleOverlayClick}>
+        <FormOverlay />
+        </S.FormOverlay>
+      )}
+
         </S.HomeContainer>
       </S.Section>
 

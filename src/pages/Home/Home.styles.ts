@@ -60,7 +60,7 @@ export const StyledHome = {
     align-items: center;
     line-height: 1;
 
-    @media (max-width: 1651px) {
+    @media (max-width: 1990px) {
       padding: 189px 20px 130px 20px;
     }
 
@@ -111,7 +111,7 @@ export const StyledHome = {
       margin-bottom: 45px;
     }
 
-    @media (max-width: 1651px) {
+    @media (max-width: 1990px) {
       margin-bottom: 22px;
     }
 
@@ -594,4 +594,18 @@ export const StyledHome = {
     font-weight: 500;
     font-size: 12px;
   `,
+
+// FormButton
+FormOverlay : styled.div`
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+`,
 };
