@@ -161,28 +161,28 @@ export const Home = () => {
 
               <S.ContainerMenuIcon>
                 <S.FooterDescription onClick={handleToCustomer}>
-                  {/* <S.HeaderIcon src={icon1}></S.HeaderIcon> */}
+                  <S.HeaderIcon></S.HeaderIcon>
                   Таможенный представитель
                 </S.FooterDescription>
               </S.ContainerMenuIcon>
 
               <S.ContainerMenuIcon>
                 <S.FooterDescription onClick={handleToDocumentation}>
-                  {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
+                <S.HeaderIconDoc></S.HeaderIconDoc> {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
                   Документации
                 </S.FooterDescription>
               </S.ContainerMenuIcon>
 
               <S.ContainerMenuIcon>
                 <S.FooterDescription onClick={handleHWarehouseClick}>
-                  {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
+                <S.HeaderIconServ></S.HeaderIconServ>  {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
                   Складские услуги
                 </S.FooterDescription>
               </S.ContainerMenuIcon>
 
               <S.ContainerMenuIconPast>
                 <S.FooterDescription onClick={handleHTransportClick}>
-                  {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
+                <S.HeaderIconTrans></S.HeaderIconTrans>  {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
                   Транспортные услуги
                 </S.FooterDescription>
               </S.ContainerMenuIconPast>
@@ -191,9 +191,9 @@ export const Home = () => {
                 О компании
               </S.HeaderDropdownItem>
 
-              <S.Line ></S.Line>
+              <S.HeaderLine ></S.HeaderLine>
               <S.FooterDescriptionNum>+375 44 535-00-52</S.FooterDescriptionNum>
-          <S.FooterButton>ЗАКАЗАТЬ ЗВОНОК</S.FooterButton>
+          <S.FooterButtonMenu>ЗАКАЗАТЬ ЗВОНОК</S.FooterButtonMenu>
 
             </S.HeaderDropdown>
           </S.Overlay>

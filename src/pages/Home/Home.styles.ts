@@ -2,7 +2,10 @@ import styled from "styled-components";
 import homeBackground from "../../assets/HomeBackground.png";
 import section3 from "../../assets/section3/block.svg";
 import fon from "../../assets/section4/fon.svg";
-
+import icon1 from "../../assets/home/icon1.svg";
+import icon2 from "../../assets/home/icon2.svg";
+import icon3 from "../../assets/home/icon3.svg";
+import icon4 from "../../assets/home/icon4.svg";
 interface HeaderContainerProps {
   textColor?: string;
 }
@@ -275,7 +278,7 @@ export const StyledHome = {
     }
 
     @media (max-width: 400px) {
-    left: 14%;
+      left: 14%;
     }
   `,
 
@@ -448,7 +451,7 @@ export const StyledHome = {
       font-size: 18px;
     }
     @media (max-width: 390px) {
-    font-size: 16px;
+      font-size: 16px;
     }
   `,
 
@@ -492,7 +495,25 @@ export const StyledHome = {
 
   FooterDescription: styled.div`
     font-weight: 500;
-    font-size: 12px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 20px;
+  `,
+
+  FooterButtonMenu: styled.button`
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+    width: 158px;
+    height: 48px;
+    font-size: 15px;
+    background-color: #202e42;
+    color: #b9a883;
+    border: none;
+    cursor: pointer;
   `,
 
   HeaderMenuButton: styled.button<{ isActive: boolean }>`
@@ -547,20 +568,57 @@ export const StyledHome = {
   HeaderDropdownItem: styled.div`
     cursor: pointer;
     font-weight: 700;
-    font-size: 15px;
-    padding: 0px 12px 3px 12px;
+    font-size: 18px;
+    padding: 0px 12px 14px 12px;
   `,
 
   MenuBurger: styled.img``,
 
-  HeaderIcon: styled.img``,
+  HeaderLine: styled.div`
+    width: 170px;
+    height: 1px;
+    background-color: #dadada;
+    margin-bottom: 12px;
+  `,
+
+  HeaderIcon: styled.div`
+    background-image: url(${icon1});
+    border: none;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+  `,
+
+  HeaderIconDoc: styled.div`
+    background-image: url(${icon2});
+    border: none;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+  `,
+
+  HeaderIconServ: styled.div`
+    background-image: url(${icon3});
+    border: none;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+  `,
+
+  HeaderIconTrans: styled.div`
+    background-image: url(${icon4});
+    border: none;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+  `,
 
   ContainerMenuIcon: styled.div`
     padding: 0px 0px 3px 15px;
   `,
 
   ContainerMenuIconPast: styled.div`
-    padding: 0px 0px 18px 15px;
+    padding: 0px 0px 0px 15px;
   `,
 
   Line: styled.div`
@@ -590,22 +648,25 @@ export const StyledHome = {
   `,
 
   FooterDescriptionNum: styled.div`
-    padding: 36px 70px 9px 12px;
-    font-weight: 500;
-    font-size: 12px;
+       display: flex;
+       padding: 0px 0px 9px 0px;
+       font-weight: 500;
+    font-size: 15px;
+    justify-content: center;
+}
   `,
 
-// FormButton
-FormOverlay : styled.div`
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.5);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 1000;
-`,
+  // FormButton
+  FormOverlay: styled.div`
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  `,
 };
