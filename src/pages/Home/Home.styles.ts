@@ -185,7 +185,7 @@ export const StyledHome = {
     font-size: 36px;
     color: white;
     text-align: center;
-    margin-bottom: 18px;
+    font-weight: 900;
 
     @media (max-width: 980px) {
       font-size: 21px;
@@ -284,6 +284,7 @@ export const StyledHome = {
 
   FLexLineBox: styled.div`
     position: relative;
+    margin-bottom: 24px;
   `,
 
   TextP: styled.div`
@@ -407,7 +408,7 @@ export const StyledHome = {
     height: 57px;
     width: 319px;
     font-size: 1.5rem;
-    font-weight: 500;
+    font-weight: 900;
 
     @media (max-width: 980px) {
       width: 114px;

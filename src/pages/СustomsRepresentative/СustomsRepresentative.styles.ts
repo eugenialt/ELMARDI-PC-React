@@ -13,7 +13,7 @@ export const StyledСustomsRepresentative = {
 
   CustomContainer: styled.div`
     display: flex;
-    gap: 20px;
+    gap: 45px;
     margin-bottom: 30px;
 
     @media (max-width: 990px) {
@@ -82,7 +82,7 @@ export const StyledСustomsRepresentative = {
   `,
 
   AboutDescription: styled.div`
-    font-size: 1.3rem;
+    font-size: 24px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -126,7 +126,7 @@ export const StyledСustomsRepresentative = {
   `,
 
   LineTextDescription: styled.div`
-    font-size: 1.3rem;
+    font-size: 24px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -217,7 +217,7 @@ export const StyledСustomsRepresentative = {
   `,
 
   CustomBackDescription: styled.div`
-    font-size: 1.3rem;
+    font-size: 24px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -236,12 +236,12 @@ export const StyledСustomsRepresentative = {
   CustomerButton: styled.button`
     position: absolute;
     color: #202e42;
-    font-size: 17px;
+    font-size: 18px;
     background-color: #b9a883;
-    padding: 5px 20px;
+    padding: 10px 20px;
     cursor: pointer;
     border: none;
-    font-weight: 700;
+    font-weight: 900;
 
     @media (max-width: 680px) {
       width: 114px;
@@ -256,21 +256,24 @@ export const StyledСustomsRepresentative = {
   `,
 
   WrapperIcon: styled.div`
-    gap: 10px;
+  position: relative;
+    gap: 3px;
     margin-left: 106px;
     display: flex;
     align-items: center;
   `,
 
-  AboutBlockIcon: styled.img`
-    width: 25px;
-    height: 25px;
+  AboutBlockIcon: styled.img` 
+  position: absolute;
+    top: 21px;
+    width: 18px;
+    height: 18px;
   `,
 
   TelefonNumber: styled.div`
     display: block;
     margin-top: 0;
-    font-size: 15px;
+    font-size: 24px;
   `,
 
   WrapperText: styled.div`
@@ -278,9 +281,10 @@ export const StyledСustomsRepresentative = {
   `,
 
   AboutBlockDescription: styled.p`
-    font-size: 1.2rem;
+    font-size: 18px;
     font-weight: 400;
-    display: block;
+    display: flex;
+    justify-content: center;
     margin-bottom: 0;
 
     @media (max-width: 680px) {
@@ -315,10 +319,10 @@ export const StyledСustomsRepresentative = {
 
   CustomerButtonWhite: styled.button`
     position: absolute;
-    color: #b9a883;
-    font-size: 17px;
+    color: white;
+    font-size: 18px;
     background-color: #202e42;
-    padding: 5px 20px;
+    padding: 10px 20px;
     cursor: pointer;
     border: none;
     font-weight: 700;

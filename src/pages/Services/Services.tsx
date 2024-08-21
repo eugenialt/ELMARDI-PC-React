@@ -3,9 +3,9 @@ import { Header } from "../../Components/Header/Header";
 import banner from "../../assets/services/banner1.png";
 // import tamozhnya from "../../assets/services/tamozhnya.svg";
 import tamozhnya from "../../assets/services/tam.svg";
-import dock from "../../assets/services/dockumentation.png";
-import servise from "../../assets/services/servise.png";
-import transport from "../../assets/services/transport.png";
+import dock from "../../assets/services/dock.svg";
+import servise from "../../assets/services/serv.svg";
+import transport from "../../assets/services/transport.svg";
 import { useNavigate } from "react-router-dom";
 export const Services = () => {
   const navigate = useNavigate();
@@ -18,7 +18,6 @@ export const Services = () => {
     navigate("/documentation");
   };
 
-  
   const handleHWarehouseClick = () => {
     navigate("/warehouseservices");
   };
@@ -26,7 +25,7 @@ export const Services = () => {
   const handleHTransportClick = () => {
     navigate("/transportservices");
   };
-  
+
   return (
     <div style={{ backgroundColor: "white", minHeight: "100vh" }}>
       <Header textColor="black" />
@@ -46,22 +45,35 @@ export const Services = () => {
         <S.ServicesContainer>
           <S.Row>
             <S.ServiceWrapperImage>
-              <S.ServiceTitle></S.ServiceTitle>
+             
               <S.ServiceWrapperBackground>
                 <S.ServiceImage src={tamozhnya}></S.ServiceImage>
-                <S.ServiceDescription></S.ServiceDescription>
-                <S.ServiceButton onClick={handleToCustomer}>
-                  ПОДРОБНЕЕ
-                </S.ServiceButton>
+                <S.ImageFilter></S.ImageFilter>
+                <S.ServiceTitle>ТАМОЖЕННЫЙ
+                ПРЕДСТАВИТЕЛЬ</S.ServiceTitle>
+                <S.ServiceDescription>
+                  <S.ServiceDescriptionTextOne>
+                    Оформление физических лиц, таможенный досмотр и таможенное
+                    оформление
+                  </S.ServiceDescriptionTextOne>
+                  <S.ServiceButton onClick={handleToCustomer}>
+                    ПОДРОБНЕЕ
+                  </S.ServiceButton>
+                </S.ServiceDescription>
               </S.ServiceWrapperBackground>
             </S.ServiceWrapperImage>
 
             <S.ServiceWrapperImage>
-              <S.ServiceTitle></S.ServiceTitle>
               <S.ServiceWrapperBackground>
                 <S.ServiceImage src={dock}></S.ServiceImage>
-                <S.ServiceDescription></S.ServiceDescription>
-                <S.ServiceButton onClick={handleToDocumentation}>ПОДРОБНЕЕ</S.ServiceButton>
+                <S.ImageFilter></S.ImageFilter>
+                <S.ServiceTitle>ДОКУМЕНТАЦИИ</S.ServiceTitle>
+                <S.ServiceDescription>
+                  <S.ServiceDescriptionText>Сертификация, аутсорсинг ВЭД, утилизационный сбор, статистическое декларирование</S.ServiceDescriptionText>
+                  <S.ServiceButton onClick={handleToDocumentation}>
+                  ПОДРОБНЕЕ
+                </S.ServiceButton>
+                </S.ServiceDescription>
               </S.ServiceWrapperBackground>
             </S.ServiceWrapperImage>
           </S.Row>
@@ -72,20 +84,30 @@ export const Services = () => {
         <S.ServicesContainer>
           <S.RowDown>
             <S.ServiceWrapperImage>
-              <S.ServiceTitle></S.ServiceTitle>
               <S.ServiceWrapperBackground>
                 <S.ServiceImage src={servise}></S.ServiceImage>
-                <S.ServiceDescription></S.ServiceDescription>
-                <S.ServiceButton onClick={handleHWarehouseClick}>ПОДРОБНЕЕ</S.ServiceButton>
+                <S.ImageFilter></S.ImageFilter>
+                <S.ServiceTitle>СКЛАДСКИЕ УСЛУГИ</S.ServiceTitle>
+                <S.ServiceDescription>
+                  <S.ServiceDescriptionText>Доставка грузов компаний и личных вещей, услуги грузчиков и погрузочной техники, безопасность собственности</S.ServiceDescriptionText>
+                  <S.ServiceButton onClick={handleHWarehouseClick}>
+                  ПОДРОБНЕЕ
+                </S.ServiceButton>
+                </S.ServiceDescription>
               </S.ServiceWrapperBackground>
             </S.ServiceWrapperImage>
 
             <S.ServiceWrapperImage>
-              <S.ServiceTitle></S.ServiceTitle>
               <S.ServiceWrapperBackground>
                 <S.ServiceImage src={transport}></S.ServiceImage>
-                <S.ServiceDescription></S.ServiceDescription>
-                <S.ServiceButton onClick={handleHTransportClick}>ПОДРОБНЕЕ</S.ServiceButton>
+                <S.ImageFilter></S.ImageFilter>
+                <S.ServiceTitle>ТРАНСПОРТНЫЕ УСЛУГИ</S.ServiceTitle>
+                <S.ServiceDescription>
+                  <S.ServiceDescriptionText>Доставка по оптимальному маршуруту, сопровождение нашими специалитами, помощь в погрузке/разгрузке товара</S.ServiceDescriptionText>
+                  <S.ServiceButton onClick={handleHTransportClick}>
+                  ПОДРОБНЕЕ
+                </S.ServiceButton>
+                </S.ServiceDescription>
               </S.ServiceWrapperBackground>
             </S.ServiceWrapperImage>
           </S.RowDown>

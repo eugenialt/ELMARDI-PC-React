@@ -1,5 +1,4 @@
 import styled from "styled-components";
-
 export const StyledServices = {
   ServicesSectionLittle: styled.section`
     padding: 160px 110px 0px 110px;
@@ -100,70 +99,77 @@ export const StyledServices = {
 
   ServiceImage: styled.img`
     width: 100%;
-    background: rgba(0, 0, 0, 0.2);
     height: auto;
+    position: relative;
   `,
 
-  ServiceTitle: styled.div``,
+  ImageFilter: styled.div`
+  	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: #202E42;
+	opacity: 0.5;
 
-  ServiceWrapperBackground: styled.div``,
+  // &:hover {
+  //     opacity: 0; /* Убираем фильтр при наведении */
+  //   }
+  `,
 
-  ServiceDescription: styled.div``,
+  ServiceTitle: styled.div`
+    position: absolute;
+    top: 21px;
+    left: 21px;
+    right: 0;
+    font-size: 36px;
+    color:white;
+  `,
+
+  ServiceWrapperBackground: styled.div`
+
+  `,
+
+  ServiceDescription: styled.div`
+  width: 100%;
+  height: 215px;
+  position: absolute;
+	left: 0;
+	right: 0;
+  bottom: -68px;
+	background: #202E42;
+   transition: transform 0.3s ease; /* Плавное увеличение вверх */
+    
+    &:hover {
+    bottom: -90px;
+    height: 300px;
+      transform: translateY(-30px); /* Перемещение вверх при наведении */
+    }
+  `,
+
+  ServiceDescriptionText: styled.div`
+  font-size: 25px;
+  color:#B9A883;
+  padding: 32px 31px 23px 21px;
+  `,
+
+  ServiceDescriptionTextOne: styled.div`
+  font-size: 25px;
+  color:#B9A883;
+  padding: 32px 31px 50px 21px;
+  `,
 
   ServiceButton: styled.button`
-    position: absolute;
-    bottom: 4%;
-    left: 5%;
-    right: 59%;
-    color: #202e42;
-    font-size: 19px;
+    margin: 0px 0px 32px 21px;
+    color: #202E42;
+    font-size: 18px;
     background-color: #b9a883;
-    padding: 10px;
-    z-index: 2;
+    padding: 10px 20px;
     cursor: pointer;
     font-weight: 700;
     border: none;
-
-    @media (max-width: 1999px) {
-      position: absolute;
-      bottom: -15%;
-      left: 5%;
-      right: 58%;
-      padding: 20px 49px;
-    }
-    @media (max-width: 1699px) {
-      position: absolute;
-      bottom: -15%;
-      left: 5%;
-      right: 59%;
-      padding: 10px;
-    }
-
-    @media (max-width: 600px) {
-      font-size: 16px;
-      bottom: -16%;
-      left: 5%;
-      width: 132px;
-      height: 33px;
-    }
-
-    @media (max-width: 500px) {
-      // font-size: 12px;
-      // bottom: -15%;
-      // left: 8%;
-      // width: 114px;
-      // height: 18px;
-
-      font-size: 12px;
-      bottom: -16%;
-      left: 5%;
-      width: 131px;
-      height: 29px;
-    }
-
-    @media (max-width: 360px) {
-        bottom: -23%;
-      }
   `,
 
   Row: styled.div`

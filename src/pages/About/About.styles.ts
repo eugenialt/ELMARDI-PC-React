@@ -44,23 +44,21 @@ export const StyledAbout = {
 
     @media (max-width: 980px) {
       display: none;
-    
     }
   `,
 
   AboutLittleLogo: styled.img`
-  display: none;
+    display: none;
 
-  @media (max-width: 980px) {
-    display: block;
-    width: 100%;
-    padding: 0px 0px 36px 0px;
-  }
-`,
+    @media (max-width: 980px) {
+      display: block;
+      width: 100%;
+      padding: 0px 0px 36px 0px;
+    }
+  `,
 
   AboutDescription: styled.div`
-    font-size: 1.5rem;
-    width: 47%;
+    font-size: 27px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -81,7 +79,7 @@ export const StyledAbout = {
 
   SlideBarTitle: styled.div`
     font-size: 40px;
-    font-weight: 400;
+    font-weight: 500;
     text-align: center;
     color: black;
     margin: 0 20px;
@@ -158,7 +156,7 @@ export const StyledAbout = {
     position: absolute;
     left: 22%;
     color: white;
-    width: 60%;
+    width: 70%;
     font-size: 25px;
 
     @media (max-width: 990px) {
@@ -201,7 +199,7 @@ export const StyledAbout = {
     text-align: center;
     margin-bottom: 20px;
     color: #b9a883;
-    font-size: 1.5rem;
+    font-size: 36px;
     font-weight: 700;
 
     @media (max-width: 990px) {
@@ -214,7 +212,7 @@ export const StyledAbout = {
   `,
 
   AboutBlockSubTitleBig: styled.div`
-    font-size: 1.5rem;
+    font-size: 36px;
     font-weight: 700;
     margin-bottom: 24px;
 
@@ -226,7 +224,7 @@ export const StyledAbout = {
   `,
 
   AboutBlockSubTitle: styled.div`
-    font-size: 1.5rem;
+    font-size: 27px;
     font-weight: 700;
 
     @media (max-width: 990px) {
@@ -255,15 +253,14 @@ export const StyledAbout = {
     display: flex;
 
     @media (max-width: 990px) {
-     align-items: center;
+      align-items: center;
     }
-    
   `,
 
   AboutBlockIconQR: styled.img`
-    width: 100px;
-    height: 100px;
-    padding: 20px 33px;
+    width: 114px;
+    height: 114px;
+    padding: 8px 0px 33px 39px;
 
     @media (max-width: 990px) {
       width: 54px;
@@ -276,7 +273,19 @@ export const StyledAbout = {
     display: block;
     margin-top: 0;
     margin-bottom: 24px;
+    font-size: 27px;
+    font-weight: 200;
 
+    @media (max-width: 990px) {
+      margin-bottom: 17px;
+    }
+  `,
+
+  TelefonNumberLast: styled.div`
+    display: block;
+    marigin-top: 0;
+    font-size: 27px;
+    font-weight: 200;
 
     @media (max-width: 990px) {
       margin-bottom: 17px;
@@ -297,9 +306,8 @@ export const StyledAbout = {
   `,
 
   AboutBlockVisible: styled.div`
-  @media (min-width: 990px) {
-    display: none;
-  }
+    @media (min-width: 990px) {
+      display: none;
+    }
   `,
-
 };

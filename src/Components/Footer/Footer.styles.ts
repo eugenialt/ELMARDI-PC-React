@@ -91,9 +91,9 @@ export const StyledFooter = {
   `,
 
   IconTextWrapper: styled.div`
+  gap:3px;
     display: flex;
     align-items: center;
-    margin: 5px 0;
   `,
 
   FooterTitle: styled.div`
@@ -123,15 +123,16 @@ export const StyledFooter = {
 
   FooterDescriptionLocal: styled.div`
     line-height: 0.9;
+    font-size: 18px;
   `,
 
   FooterButton: styled.button`
     background-color: #202e42;
-    color: #b9a883;
-    border: none;
+    color: white;
+        border: none;
     cursor: pointer;
     padding: 10px 20px;
-    font-size: 0.8rem;
+    font-size: 18px;
     font-weight: 500;
     margin-bottom: 7px;
     margin-top: 7px;

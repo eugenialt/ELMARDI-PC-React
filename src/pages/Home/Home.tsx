@@ -251,10 +251,12 @@ export const Home = () => {
         <S.FlexContainer>
           <S.FlexItemImageTwo src={images.img2}></S.FlexItemImageTwo>
           <S.FlexItem>
+          <S.FLexLineBox>
             <S.LineTextContainer>
               <S.Line3 src={line3}></S.Line3>
               <S.Title>ЭФФЕКТИВНОСТЬ</S.Title>
             </S.LineTextContainer>
+            </S.FLexLineBox>
             <S.PunktDescription>
               Снижение нагрузки на бухгалтера и отдел кадров
             </S.PunktDescription>

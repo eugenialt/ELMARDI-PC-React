@@ -131,7 +131,7 @@ export const About = () => {
                 <S.AboutBlockIcon src={infInst}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockSubTitle>Инстаграм:</S.AboutBlockSubTitle>
-                  <S.TelefonNumber>@elmardi.by</S.TelefonNumber>
+                  <S.TelefonNumberLast>@elmardi.by</S.TelefonNumberLast>
                 </S.WrapperText>
               </S.WrapperIcon>
               <S.AboutBlockIconQR src={QR}></S.AboutBlockIconQR>
