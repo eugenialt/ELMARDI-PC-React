@@ -8,6 +8,10 @@ export const StyledAbout = {
     @media (max-width: 990px) {
       padding: 129px 25px 0px 25px;
     }
+
+    @media (min-width: 1560px) and (max-width: 1999px) {
+      padding: 170px 263px 50px 263px;
+    }
   `,
 
   AboutSection: styled.section`
@@ -15,6 +19,10 @@ export const StyledAbout = {
 
     @media (max-width: 990px) {
       padding: 30px 30px 22px 30px;
+    }
+
+    @media (min-width: 1560px) and (max-width: 1999px) {
+      padding: 50px 263px;
     }
   `,
 
@@ -117,7 +125,8 @@ export const StyledAbout = {
       height: 100%;
     }
 
-    @media (max-width: 680px) {
+    @media (min-width: 1560px) and (max-width: 1999px) {
+      padding: 50px 263px;
     }
   `,
 

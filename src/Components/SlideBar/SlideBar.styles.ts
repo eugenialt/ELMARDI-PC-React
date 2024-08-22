@@ -16,7 +16,6 @@ export const StyledSlideBar = {
       padding: 36px 25px;
       margin-bottom: 0px;
     }
-
   `,
 
   SlideBarWrapper: styled.div`
@@ -26,15 +25,14 @@ export const StyledSlideBar = {
   `,
 
   SlideBarTitle: styled.div`
-       font-size: 36px;
+    font-size: 36px;
     font-weight: 900;
     text-align: center;
     color: black;
     margin: 0 20px;
 
     @media (max-width: 990px) {
-       padding: 30px 0 30px;
-
+      padding: 30px 0 30px;
     }
 
     @media (max-width: 480px) {
@@ -50,14 +48,15 @@ export const StyledSlideBar = {
 
     @media (max-width: 1990px) {
       width: 37rem;
-}
+    }
 
     @media (max-width: 1651px) {
-      width: 363px;}
+      width: 363px;
+    }
 
     @media (max-width: 1440px) {
-      width: 380px;}
-
+      width: 380px;
+    }
 
     @media (max-width: 1024px) {
       width: 200px;
@@ -65,17 +64,15 @@ export const StyledSlideBar = {
 
     @media (max-width: 680px) {
       width: 72px;
-              margin: 0 10px;
-
+      margin: 0 10px;
     }
 
     @media (max-width: 460px) {
-        width: 65px;
-        margin: 0 10px;
+      width: 65px;
+      margin: 0 10px;
     }
-        @media (max-width: 400px) {
-        width: 32px;
-
+    @media (max-width: 400px) {
+      width: 32px;
     }
   `,
 
@@ -97,17 +94,15 @@ export const StyledSlideBar = {
       z-index: -1;
 
       @media (max-width: 680px) {
-                 width: 90vw;
-            height: 59vh;
-              margin-bottom: 18px;
-        
+        width: 90vw;
+        height: 59vh;
+        margin-bottom: 18px;
       }
 
       @media (max-width: 400px) {
-                   width: 90vw;
-            height: 45vh;
-            margin-bottom: 18px;
-      
+        width: 90vw;
+        height: 45vh;
+        margin-bottom: 18px;
       }
     }
   `,
@@ -122,10 +117,10 @@ export const StyledSlideBar = {
     font-size: 1.5rem;
     font-weight: 500;
 
-     @media (max-width:560px) {
-     width: 90px;
-     height: 27px;
-     font-size: 12px;
-}
+    @media (max-width: 560px) {
+      width: 90px;
+      height: 27px;
+      font-size: 12px;
+    }
   `,
 };

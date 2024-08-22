@@ -35,8 +35,9 @@ export const StyledHeader = {
     padding: 50px 75px;
     gap: 25px;
 
-    @media (max-width: 1990px) {
-      padding: 40px 60px;
+    @media (min-width: 1700px) and (max-width: 1999px) {
+      padding: 50px 163px;
+      gap:73px;
     }
 
     @media (max-width: 1440px) {
@@ -53,9 +54,6 @@ export const StyledHeader = {
     @media (max-width: 768px) {
       padding: 30px 20px; 
       width:  80%;
-    }
-
-    @media (max-width: 480px) {
     }
   `,
 

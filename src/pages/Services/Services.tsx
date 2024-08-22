@@ -11,18 +11,22 @@ export const Services = () => {
   const navigate = useNavigate();
 
   const handleToCustomer = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     navigate("/customer");
   };
 
   const handleToDocumentation = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     navigate("/documentation");
   };
 
   const handleHWarehouseClick = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     navigate("/warehouseservices");
   };
 
   const handleHTransportClick = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     navigate("/transportservices");
   };
 

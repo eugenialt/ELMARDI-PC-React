@@ -31,14 +31,14 @@ export const StyledFooter = {
       align-items: flex-start;
     }
 
-    @media (min-width: 1000px) and (max-width: 1990px) {
+    @media (min-width: 1000px) and (max-width: 1999px) {
       align-items: center;
       justify-content: space-around;
        flex-direction: row;
       justify-content: space-between;
     }
 
-    @media (min-width: 1990px) {
+    @media (min-width: 1999px) {
       align-items: flex-start;
     }
   `,

@@ -9,6 +9,10 @@ export const StyledСustomsRepresentative = {
     @media (max-width: 990px) {
       padding: 0;
     }
+
+    @media (min-width: 1560px) and (max-width: 1999px) {
+      padding: 170px 263px 0px 263px;
+    }
   `,
 
   CustomContainer: styled.div`
@@ -159,6 +163,10 @@ export const StyledСustomsRepresentative = {
     @media (max-width: 990px) {
       padding: 36px 0px 17px 0px;
     }
+
+    @media (min-width: 1560px) and (max-width: 1999px) {
+      padding: 50px 263px;
+    }
   `,
 
   CustomImageTwo: styled.img`
@@ -194,7 +202,7 @@ export const StyledСustomsRepresentative = {
   `,
 
   CustomImageLast: styled.img`
-  width: 600px;
+    width: 600px;
     height: auto;
 
     @media (max-width: 980px) {
@@ -256,15 +264,15 @@ export const StyledСustomsRepresentative = {
   `,
 
   WrapperIcon: styled.div`
-  position: relative;
+    position: relative;
     gap: 3px;
     margin-left: 106px;
     display: flex;
     align-items: center;
   `,
 
-  AboutBlockIcon: styled.img` 
-  position: absolute;
+  AboutBlockIcon: styled.img`
+    position: absolute;
     top: 21px;
     width: 18px;
     height: 18px;
@@ -314,6 +322,10 @@ export const StyledСustomsRepresentative = {
 
     @media (max-width: 990px) {
       padding: 36px 0px 0px 0px;
+    }
+
+    @media (min-width: 1560px) and (max-width: 1999px) {
+      padding: 50px 263px;
     }
   `,
 

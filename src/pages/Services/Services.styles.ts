@@ -147,6 +147,10 @@ export const StyledServices = {
     height: 300px;
       transform: translateY(-30px); /* Перемещение вверх при наведении */
     }
+
+    @media (max-width: 1999px) {
+      bottom: -83px;
+    }
   `,
 
   ServiceDescriptionText: styled.div`

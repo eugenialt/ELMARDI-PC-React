@@ -53,6 +53,10 @@ export const StyledHome = {
     @media (max-width: 1000px) {
       background-size: contain;
     }
+
+    @media (max-width: 1999px) {
+      height: 100vh;
+    }
   `,
 
   HomeBlock: styled.div`
@@ -63,8 +67,8 @@ export const StyledHome = {
     align-items: center;
     line-height: 1;
 
-    @media (max-width: 1990px) {
-      padding: 189px 20px 130px 20px;
+    @media (max-width: 1991px) {
+      padding: 412px 20px 130px 20px;
     }
 
     @media (max-width: 1441px) {
@@ -114,7 +118,7 @@ export const StyledHome = {
       margin-bottom: 45px;
     }
 
-    @media (max-width: 1990px) {
+    @media (max-width: 1991px) {
       margin-bottom: 22px;
     }
 
