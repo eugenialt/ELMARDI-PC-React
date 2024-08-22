@@ -201,7 +201,7 @@ export const Home = () => {
         </S.HeaderMenu>
 
         <S.HomeContainer>
-        <S.Video autoPlay loop muted>
+        <S.Video autoPlay loop muted playsInline>
       <source src={video} type="video/mp4" />
       Your browser does not support the video tag.
     </S.Video>
