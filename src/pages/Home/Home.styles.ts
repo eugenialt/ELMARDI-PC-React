@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import homeBackground from "../../assets/HomeBackground.png";
+// import homeBackground from "../../assets/HomeBackground.png";
 import section3 from "../../assets/section3/block.svg";
 import fon from "../../assets/section4/fon.svg";
 import icon1 from "../../assets/home/icon1.svg";
@@ -23,12 +23,19 @@ export const StyledHome = {
     color: #fafafa;
   `,
 
+  Video: styled.video`
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+  `,
+
   HomeContainer: styled.div`
     width: 100%;
     height: 100%;
-    background-image: url(${homeBackground});
-    background-size: cover;
-    background-position: center;
     display: flex;
     justify-content: center;
     align-items: center;

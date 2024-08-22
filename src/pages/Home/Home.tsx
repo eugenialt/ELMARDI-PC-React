@@ -14,6 +14,7 @@ import menu from "../../assets/menu.svg";
 import { useNavigate } from "react-router-dom";
 import menuBurger from "../../assets/home/menuBurger.svg";
 import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
+import video from "../../assets/video/ELMARDI.mp4";
 // import icon1 from "../../assets/home/icon1.svg";
 // import icon2 from "../../assets/home/icon2.svg";
 // import icon3 from "../../assets/home/icon3.svg";
@@ -200,6 +201,10 @@ export const Home = () => {
         </S.HeaderMenu>
 
         <S.HomeContainer>
+        <S.Video autoPlay loop muted>
+      <source src={video} type="video/mp4" />
+      Your browser does not support the video tag.
+    </S.Video>
           <S.HomeBlock>
             <S.HomeTitle>ELMARDI</S.HomeTitle>
             <S.HomeSubtitle>профессиональные таможенные услуги</S.HomeSubtitle>
