@@ -32,7 +32,7 @@ export const Services = () => {
 
   return (
     <div style={{ backgroundColor: "white", minHeight: "100vh" }}>
-      <Header textColor="black" />
+      <Header  />
       <S.ServicesSectionLittle>
         <S.ServicesContainer>
           <S.SecvicesBanner src={banner}></S.SecvicesBanner>
