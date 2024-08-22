@@ -1,32 +1,40 @@
 import { StyledFormOverlay as S } from "./FormOverlay.styles";
 import { useState } from "react";
 export const FormOverlay = () => {
-  const [isOpen, setIsOpen] = useState(false);
-  const [selectedOption, setSelectedOption] = useState("Выберите услугу");
-  const [checked, setChecked] = useState(false);
-
-  const toggleDropdown = () => setIsOpen(!isOpen);
-
-  const selectOption = (option: any) => {
-    setSelectedOption(option);
-    setIsOpen(false);
-  };
-  interface CheckboxProps {
-    checked: boolean;
-    onChange: () => void;
-  }
+    const [isOpen, setIsOpen] = useState(false);
+    const [selectedOption, setSelectedOption] = useState("Выберите услугу");
+    const [checked, setChecked] = useState(false);
+    const [formData, setFormData] = useState({
+      фамилия: "",
+      имя: "",
+      отчество: "",
+      почта: "",
+      телефон: "",
+      услуга: "",
+    });
   
-  const Checkbox: React.FC<CheckboxProps> = ({ checked, onChange }) => (
-   <S.CheckboxContainer>
-      <S.HiddenCheckbox checked={checked} onChange={onChange}  />
-      <S.StyledCheckbox checked={checked}>
-        <S.Icon viewBox="0 0 24 24">
-          <polyline points="20 6 9 17 4 12" />
-        </S.Icon>
-      </S.StyledCheckbox>
-    </S.CheckboxContainer>
-  );
+    const submitHandler = (e: React.FormEvent<HTMLFormElement>) => {
+        e.preventDefault();
+        console.log(formData);
+        // axios.post('https://sheet.best/api/sheets/5a960b0a-e5b6-4934-9c59-996050335591  ', formData)
+        // .then(response => {
+        //   console.log(response);
+        // })
+      };
+
+    const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+      const { name, value } = e.target;
+      setFormData((prev) => ({ ...prev, [name]: value }));
+    };
   
+    const toggleDropdown = () => setIsOpen(!isOpen);
+  
+    const selectOption = (option: string) => {
+        setSelectedOption(option);
+        setFormData((prev) => ({ ...prev, услуга: option }));
+        setIsOpen(false);
+      };
+
   return (
     <S.FormContainer>
       <S.HeaderForm>
@@ -39,33 +47,65 @@ export const FormOverlay = () => {
           заполните анкету для оформления заявки
         </S.TextDescription>
       </S.HeaderForm>
-      <S.Form>
+      <S.Form onSubmit={submitHandler} >
         <S.FormFlexContainer>
           <S.FormTextTitle>Фамилия</S.FormTextTitle>
-          <S.Input type="text" placeholder="Введите свою фамилию" />
+          <S.Input
+            type="text"
+            name="фамилия"
+            placeholder="Введите свою фамилию"
+            value={formData.фамилия}
+            onChange={handleChange}
+            required
+          />
         </S.FormFlexContainer>
 
         <S.FormFlexContainer>
           <S.FormTextTitle>Имя</S.FormTextTitle>
-          <S.Input type="text" placeholder="Введите свою фамилию" />
+          <S.Input
+            type="text"
+            name="имя"
+            placeholder="Введите свое имя"
+            value={formData.имя}
+            onChange={handleChange}
+            required
+          />
         </S.FormFlexContainer>
 
         <S.FormFlexContainer>
           <S.FormTextTitle>Отчество</S.FormTextTitle>
-          <S.Input type="text" placeholder="Введите свою фамилию" />
+          <S.Input
+            type="text"
+            name="отчество"
+            placeholder="Введите свое отчество"
+            value={formData.отчество}
+            onChange={handleChange}
+            required
+          />
         </S.FormFlexContainer>
 
         <S.FormFlexContainer>
           <S.FormTextTitle>Электронная почта</S.FormTextTitle>
           <S.Input
             type="text"
+            name="почта"
             placeholder="Введите адрес своей электронной почты"
+            value={formData.почта}
+            onChange={handleChange}
+            required
           />
         </S.FormFlexContainer>
 
         <S.FormFlexContainer>
           <S.FormTextTitle>Номер телефона</S.FormTextTitle>
-          <S.Input type="text" placeholder="Введите свой номер телефона" />
+          <S.Input
+            type="text"
+            name="телефон"
+            placeholder="Введите свой номер телефона"
+            value={formData.телефон}
+            onChange={handleChange}
+            required
+          />
         </S.FormFlexContainer>
 
         <S.FormFlexContainer>
@@ -76,28 +116,28 @@ export const FormOverlay = () => {
             </S.DropdownHeader>
             {isOpen && (
               <S.DropdownList>
-                <S.ListItem onClick={() => selectOption("Таможенный представитель")}>
-                Таможенный представитель
+                <S.ListItem
+                  onClick={() => selectOption("Таможенный представитель")}
+                >
+                  Таможенный представитель
                 </S.ListItem>
                 <S.ListItem onClick={() => selectOption("Документации")}>
-                Документации
+                  Документации
                 </S.ListItem>
                 <S.ListItem onClick={() => selectOption("Складские услуги")}>
-                Складские услуги
+                  Складские услуги
                 </S.ListItem>
-                <S.ListItem onClick={() => selectOption("Складские услуги")}>
-                Транспортные услуги
+                <S.ListItem onClick={() => selectOption("Транспортные услуги")}>
+                  Транспортные услуги
                 </S.ListItem>
               </S.DropdownList>
             )}
           </S.DropdownContainer>
 
-          <Checkbox
-      checked={checked}
-      onChange={() => setChecked(!checked)}
-    />
-
+          <S.Checkbox checked={checked} onChange={() => setChecked(!checked)} />
         </S.FormFlexContainer>
+
+        <S.SubmitButton type="submit">Отправить</S.SubmitButton>
       </S.Form>
     </S.FormContainer>
   );

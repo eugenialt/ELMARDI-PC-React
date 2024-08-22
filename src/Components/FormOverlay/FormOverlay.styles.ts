@@ -147,4 +147,9 @@ export const StyledFormOverlay = {
   }
 
 `,
+
+
+SubmitButton: styled.button``,
+
+Checkbox: styled.div<{ checked: boolean }>``,
 };
