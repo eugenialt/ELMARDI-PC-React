@@ -115,7 +115,7 @@ export const StyledSlideBar = {
     height: 57px;
     width: 265px;
     font-size: 1.5rem;
-    font-weight: 500;
+    font-weight: 700;
 
     @media (max-width: 560px) {
       width: 90px;

@@ -146,7 +146,7 @@ export const StyledHome = {
     height: 57px;
     width: 319px;
     font-size: 1.5rem;
-    font-weight: 500;
+    font-weight: 800;
 
     @media (max-width: 1441px) {
       margin-bottom: 93px;

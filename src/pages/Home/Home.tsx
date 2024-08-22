@@ -138,7 +138,7 @@ export const Home = () => {
   
   return (
     <>
-      <Header textColor="white" />
+      <Header/>
       <S.Section>
         <S.HeaderMenu>
           <S.HeaderMenuButton
