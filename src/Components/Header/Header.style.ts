@@ -8,6 +8,15 @@ interface NavItemProps {
   isActive?: boolean;
 }
 
+interface HeaderButtonProps {
+  textColor?: string;
+  bgColor?: string;
+}
+
+interface HeaderLineProps {
+  lineColor?: string;
+}
+
 export const StyledHeader = {
   HeaderSection: styled.section`
     position: relative;
@@ -92,10 +101,10 @@ export const StyledHeader = {
     }
   `,
 
-  HeaderLine: styled.div`
+   HeaderLine: styled.div<HeaderLineProps>`
     width: 23rem;
     height: 1px;
-    background-color: #fff;
+    background-color: ${({ lineColor }) => lineColor || '#fff'};
 
     @media (max-width: 1440px) {
       display: none;
@@ -196,9 +205,9 @@ export const StyledHeader = {
     }
   `,
 
-  HeaderButton: styled.button`
-    background-color: #fafafa;
-    color: #202e42;
+  HeaderButton: styled.button<HeaderButtonProps>`
+    background-color: ${({ bgColor }) => bgColor || '#fafafa'};
+    color: ${({ textColor }) => textColor || '#202e42'};
     border: none;
     cursor: pointer;
     padding: 10px 20px;

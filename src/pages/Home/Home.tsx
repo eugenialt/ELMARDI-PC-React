@@ -134,6 +134,8 @@ export const Home = () => {
       setIsFormVisible(false);
     }
   };
+
+  
   return (
     <>
       <Header textColor="white" />
