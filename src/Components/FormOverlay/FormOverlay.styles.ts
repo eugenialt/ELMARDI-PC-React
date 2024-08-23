@@ -8,6 +8,15 @@ export const StyledFormOverlay = {
     border-radius: 10px;
     width: 627px;
     height: 860px;
+
+    @media (max-width: 1440px) {
+      height: 780px;
+    }
+
+    @media (max-width: 990px) {
+      width: 340px;
+      height: 561px;
+    }
   `,
 
   HeaderForm: styled.header`
@@ -18,6 +27,10 @@ export const StyledFormOverlay = {
     align-items: center;
     flex-direction: column;
     color: #b9a883;
+
+    @media (max-width: 990px) {
+      height: 73px;
+    }
   `,
 
   FlexToLineContainer: styled.div`
@@ -32,20 +45,38 @@ export const StyledFormOverlay = {
     height: 2px;
     background-color: #b9a883;
     width: 137px;
+    
+    @media (max-width: 990px) {
+     display: none;
+    }
   `,
 
   TextDescription: styled.div`
     font-size: 21px;
+
+    
+    @media (max-width: 990px) {
+     font-size: 15px;
+    }
   `,
   FormTitle: styled.div`
     font-size: 27px;
     font-weight: 700;
+
+    @media (max-width: 990px) {
+     font-size: 18px;
+    }
   `,
   Form: styled.form`
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 24px 127px 24px 128px;
+    padding: 18px 51px 35px 50px;
+
+    
+    @media (max-width: 990px) {
+     font-size: 18px;
+    }
   `,
 
   FormFlexContainer: styled.div`
@@ -58,6 +89,12 @@ export const StyledFormOverlay = {
   FormTextTitle: styled.div`
     color: black;
     font-size: 27px;
+
+    
+    @media (max-width: 990px) {
+     font-size: 18px;
+     font-weight: 800;
+    }
   `,
 
   Input: styled.input`
@@ -66,6 +103,11 @@ export const StyledFormOverlay = {
     font-size: 18px;
     color: #202e42;
     padding: 3px;
+
+    
+    @media (max-width: 990px) {
+     font-size: 15px;
+    }
   `,
 
   DropdownContainer: styled.div`
@@ -87,7 +129,6 @@ export const StyledFormOverlay = {
     margin: 0;
     padding: 0;
     list-style: none;
-    position: absolute;
     width: 100%;
     border: none;
     z-index: 1000;
@@ -129,18 +170,67 @@ export const StyledFormOverlay = {
   width: 1px;
 `,
 
- StyledCheckbox :styled.div<{ checked: boolean }>`
+SubmitButton: styled.button`
+ background-color: #202e42;
+    color: #B9A883;
+        border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 7px;
+    margin-top: 7px;
+    width: 208px;
+    height: 47px;
+
+
+    @media (max-width: 980px) {
+    display: none;
+      width: 95px;
+      height: 19px;
+      font-size: 9px;
+      padding: 0;
+    }
+`,
+
+FormFlexContainerCheckbox: styled.div`
+display: flex;
+justify-content: center;
+margin: 15px 0;
+gap: 6px;
+`,
+
+FormFlexContainerButton: styled.div`
+  display: flex;
+  justify-content: center;
+`,
+
+CheckboxContainerCheck :styled.div`
   display: inline-block;
-  width: 20px;
-  height: 20px;
-  background: ${props => (props.checked ? 'blue' : 'lightgray')};
+  vertical-align: middle;
+`,
+
+ HiddenCheckboxCheck :styled.input.attrs({ type: 'checkbox' })`
+  border: 0;
+  clip: rect(0 0 0 0);
+  clippath: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+`,
+
+Checkbox: styled.div<{ checked: boolean }>`
+display: inline-block;
+  width: 18px;
+  height: 18px;
+  background: ${props => (props.checked ? '#202E42' : 'white')};
   border-radius: 3px;
   transition: all 150ms;
-  border: 2px solid ${props => (props.checked ? 'blue' : 'gray')};
-
-  input:focus + & {
-    box-shadow: 0 0 0 3px pink;
-  }
+  border: 3px solid #202E42;
 
   svg {
     visibility: ${props => (props.checked ? 'visible' : 'hidden')};
@@ -148,8 +238,13 @@ export const StyledFormOverlay = {
 
 `,
 
+FormTextCheckbox: styled.div`
+color: #202e42;
+font-size: 18px;
+font-weight: 600;
 
-SubmitButton: styled.button``,
-
-Checkbox: styled.div<{ checked: boolean }>``,
+@media (max-width: 980px) {
+  font-size: 12px;
+}
+`,
 };

@@ -1,5 +1,6 @@
 import { StyledFormOverlay as S } from "./FormOverlay.styles";
 import { useState } from "react";
+
 export const FormOverlay = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [selectedOption, setSelectedOption] = useState("Выберите услугу");
@@ -13,6 +14,17 @@ export const FormOverlay = () => {
       услуга: "",
     });
   
+    const Checkbox = ({  checked, onChange }: any) => (
+      <S.CheckboxContainerCheck >
+        <S.HiddenCheckboxCheck checked={checked} onChange={onChange}/>
+        <S.Checkbox checked={checked} onClick={onChange}>
+          <svg width="18" height="18" viewBox="0 0 20 20">
+            <polyline points="20 6 9 17 4 12" stroke="#B9A883" strokeWidth="2" fill="none" />
+          </svg>
+        </S.Checkbox>
+      </S.CheckboxContainerCheck>
+    );
+
     const submitHandler = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
         console.log(formData);
@@ -89,7 +101,7 @@ export const FormOverlay = () => {
           <S.Input
             type="text"
             name="почта"
-            placeholder="Введите адрес своей электронной почты"
+            placeholder="Введите свою почту"
             value={formData.почта}
             onChange={handleChange}
             required
@@ -101,7 +113,7 @@ export const FormOverlay = () => {
           <S.Input
             type="text"
             name="телефон"
-            placeholder="Введите свой номер телефона"
+            placeholder="Введите свой номер "
             value={formData.телефон}
             onChange={handleChange}
             required
@@ -134,10 +146,16 @@ export const FormOverlay = () => {
             )}
           </S.DropdownContainer>
 
-          <S.Checkbox checked={checked} onChange={() => setChecked(!checked)} />
+        <S.FormFlexContainerCheckbox>
+          <Checkbox checked={checked} onChange={() => setChecked(!checked)} />
+            <S.FormTextCheckbox>Я согласен с Условиями обработки персональных данных</S.FormTextCheckbox>
+        </S.FormFlexContainerCheckbox>
+
         </S.FormFlexContainer>
 
-        <S.SubmitButton type="submit">Отправить</S.SubmitButton>
+        <S.FormFlexContainerButton>
+        <S.SubmitButton type="submit">ОСТАВИТЬ ЗАЯВКУ</S.SubmitButton>
+        </S.FormFlexContainerButton>
       </S.Form>
     </S.FormContainer>
   );
