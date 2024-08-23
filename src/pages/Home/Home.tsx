@@ -299,7 +299,7 @@ export const Home = () => {
           <S.ChoiseTitle>
             ТАМОЖЕННЫЕ УСЛУГИ С ИННОВАЦИОННЫМ ПОДХОДОМ
           </S.ChoiseTitle>
-          <S.ChoiseButton>КОНСУЛЬТАЦИЯ</S.ChoiseButton>
+          <S.ChoiseButton onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.ChoiseButton>
         </S.ContainerChoice>
       </S.SectionChoise>
     </>
