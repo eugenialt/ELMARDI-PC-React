@@ -287,10 +287,7 @@ export const Home = () => {
             <S.PunktDescription>
               Снижение затрат по выплате заработной платы
             </S.PunktDescription>
-            <S.PunktDescription>Отсутсвие выплат сторонним</S.PunktDescription>
-            <S.PunktDescription>
-              организациям и лицензионных сборов
-            </S.PunktDescription>
+            <S.PunktDescription>Отсутсвие выплат сторонним организациям и лицензионных сборов</S.PunktDescription>
           </S.FlexItem>
           <S.FlexItemImage src={images.img3}></S.FlexItemImage>
         </S.FlexContainer>

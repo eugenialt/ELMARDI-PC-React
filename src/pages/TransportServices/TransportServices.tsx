@@ -1,6 +1,6 @@
 import { StyledСustomsRepresentative as S } from "../СustomsRepresentative/СustomsRepresentative.styles";
 import logo from "../../assets/about/logo.svg";
-import foto1 from "../../assets/CustomerSection/foto1.svg";
+import foto1 from "../../assets/Transport/foto2.svg";
 import email from "../../assets/about/inf-mail.svg";
 import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 
@@ -23,7 +23,8 @@ export const TransportServices = () => {
 
       <S.CustomSectionBack>
         <S.CustomContainer>
-          <S.CustomImage src={foto1}></S.CustomImage>
+          <S.CustomImageTwo src={foto1}></S.CustomImageTwo>
+          <S.AboutBlockIconTransport></S.AboutBlockIconTransport>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
             Мы готовы принять Вашу заявку в удобном для Вас виде и формате данных.

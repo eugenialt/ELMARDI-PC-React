@@ -331,6 +331,8 @@ export const StyledHome = {
 
     @media (max-width: 400px) {
       font-size: 13px;
+      width: 90%;
+
     }
   `,
 

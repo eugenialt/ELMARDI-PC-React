@@ -137,7 +137,8 @@ export const StyledFooter = {
     margin-bottom: 7px;
     margin-top: 7px;
 
-    @media (max-width: 600px) {
+    @media (max-width: 980px) {
+    display: none;
       width: 95px;
       height: 19px;
       font-size: 9px;

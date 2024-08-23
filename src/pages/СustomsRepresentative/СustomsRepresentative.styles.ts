@@ -1,6 +1,8 @@
 import styled from "styled-components";
-import foto2 from "../../assets/CustomerSection/foto2.svg";
-import fotoDock from "../../assets/DocumentsPage/foto2.svg";
+import foto2 from "../../assets/CustomerSection/oto2-2.svg";
+import fotoDock from "../../assets/DocumentsPage/oto2-2.svg";
+import fotoTwo from "../../assets/Transport/foto1.svg";
+
 
 export const StyledСustomsRepresentative = {
   CustomSection: styled.section`
@@ -171,7 +173,7 @@ export const StyledСustomsRepresentative = {
 
   CustomImageTwo: styled.img`
     width: 600px;
-    height: auto;
+    height: auto; 
 
     @media (max-width: 640px) {
       display: none;
@@ -276,12 +278,21 @@ export const StyledСustomsRepresentative = {
     top: 21px;
     width: 18px;
     height: 18px;
+
+    @media (max-width: 680px) {
+    left: -19px;
+    top: 16px;
+    }
   `,
 
   TelefonNumber: styled.div`
     display: block;
     margin-top: 0;
     font-size: 24px;
+
+    @media (max-width: 680px) {
+      font-size: 15px;
+    }
   `,
 
   WrapperText: styled.div`
@@ -369,6 +380,17 @@ export const StyledСustomsRepresentative = {
   AboutBlockIconEmailblue: styled.div`
     @media (max-width: 640px) {
       background-image: url(${foto2});
+      object-fit: cover;
+      background-size: 100%;
+      width: 100%;
+      height: 81px;
+      margin-bottom: 18px;
+    }
+  `,
+
+  AboutBlockIconTransport: styled.div`
+    @media (max-width: 640px) {
+      background-image: url(${fotoTwo});
       object-fit: cover;
       background-size: 100%;
       width: 100%;
