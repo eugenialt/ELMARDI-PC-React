@@ -515,10 +515,10 @@ export const StyledHome = {
   `,
 
   FooterButtonMenu: styled.button`
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
     width: 158px;
     height: 48px;
     font-size: 15px;
@@ -595,6 +595,8 @@ export const StyledHome = {
 
   HeaderIcon: styled.div`
     background-image: url(${icon1});
+    background-size: contain;
+    background-repeat: no-repeat;
     border: none;
     cursor: pointer;
     width: 20px;
@@ -603,6 +605,8 @@ export const StyledHome = {
 
   HeaderIconDoc: styled.div`
     background-image: url(${icon2});
+    background-size: contain;
+    background-repeat: no-repeat;
     border: none;
     cursor: pointer;
     width: 20px;
@@ -611,6 +615,8 @@ export const StyledHome = {
 
   HeaderIconServ: styled.div`
     background-image: url(${icon3});
+    background-size: contain;
+    background-repeat: no-repeat;
     border: none;
     cursor: pointer;
     width: 20px;
@@ -619,6 +625,8 @@ export const StyledHome = {
 
   HeaderIconTrans: styled.div`
     background-image: url(${icon4});
+    background-size: contain;
+    background-repeat: no-repeat;
     border: none;
     cursor: pointer;
     width: 20px;

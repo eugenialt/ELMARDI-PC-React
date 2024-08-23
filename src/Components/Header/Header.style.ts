@@ -45,7 +45,7 @@ export const StyledHeader = {
     gap: 25px;
 
     @media (min-width: 1700px) and (max-width: 1999px) {
-      padding: 50px 163px;
+      padding: 50px;
       gap:73px;
     }
 
@@ -156,7 +156,7 @@ export const StyledHeader = {
   `,
 
   HeaderAbout: styled.div<NavItemProps>`
-    font-size: 18px;
+    font-size: 24px;
     cursor: pointer;
     position: relative;
 
@@ -189,7 +189,7 @@ export const StyledHeader = {
   `,
 
   HeaderNumber: styled.div`
-    font-size: 18px;
+    font-size: 24px;
     cursor: pointer;
 
     @media (max-width: 1024px) {

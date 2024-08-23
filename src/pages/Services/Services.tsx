@@ -39,7 +39,7 @@ export const Services = () => {
 
           <S.SlideBarWrapper>
             <S.SlideLine></S.SlideLine>
-            <S.SlideBarTitle>Наши услуги</S.SlideBarTitle>
+            <S.SlideBarTitle>НАШИ УСЛУГИ</S.SlideBarTitle>
             <S.SlideLine></S.SlideLine>
           </S.SlideBarWrapper>
         </S.ServicesContainer>

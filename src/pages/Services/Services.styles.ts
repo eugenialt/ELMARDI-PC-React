@@ -53,8 +53,8 @@ export const StyledServices = {
   `,
 
   SlideBarTitle: styled.div`
-    font-size: 40px;
-    font-weight: 400;
+    font-size: 45px;
+    font-weight: 700;
     text-align: center;
     color: black;
     margin: 0 20px;
@@ -126,6 +126,10 @@ export const StyledServices = {
     right: 0;
     font-size: 36px;
     color:white;
+
+    @media (min-width: 1560px) and (max-width: 1999px) {
+      font-size: 44px;
+    }
   `,
 
   ServiceWrapperBackground: styled.div`
@@ -163,6 +167,8 @@ export const StyledServices = {
   font-size: 25px;
   color:#B9A883;
   padding: 32px 31px 50px 21px;
+
+    
   `,
 
   ServiceButton: styled.button`
