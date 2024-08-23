@@ -71,12 +71,12 @@ export const StyledFormOverlay = {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 18px 51px 35px 50px;
+      padding: 24px 127px 24px 128px;
 
     
     @media (max-width: 990px) {
      font-size: 18px;
-    }
+    padding: 18px 51px 35px 50px;    }
   `,
 
   FormFlexContainer: styled.div`
@@ -114,6 +114,10 @@ export const StyledFormOverlay = {
     position: relative;
     width: 100%;
     color: #202e42;
+
+        @media (max-width: 990px) {
+     font-size: 15px;
+    }
   `,
 
   DropdownHeader: styled.div`
@@ -142,6 +146,8 @@ export const StyledFormOverlay = {
     &:hover {
       background-color: #f0f0f0;
     }
+
+
   `,
 
   // Checkbox
@@ -241,7 +247,7 @@ display: inline-block;
 FormTextCheckbox: styled.div`
 color: #202e42;
 font-size: 18px;
-font-weight: 600;
+font-weight: 700;
 
 @media (max-width: 980px) {
   font-size: 12px;
