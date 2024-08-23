@@ -191,18 +191,18 @@ SubmitButton: styled.button`
 
 
     @media (max-width: 980px) {
-    display: none;
-      width: 95px;
-      height: 19px;
-      font-size: 9px;
-      padding: 0;
+   
+      width: 129px;
+      height: 27px;
+      font-size: 12px;
+      padding: 6px 9px;
     }
 `,
 
 FormFlexContainerCheckbox: styled.div`
 display: flex;
 justify-content: center;
-margin: 15px 0;
+margin: 15px 0 0 0;
 gap: 6px;
 `,
 
