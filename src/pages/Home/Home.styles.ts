@@ -597,6 +597,7 @@ export const StyledHome = {
     background-image: url(${icon1});
     background-size: contain;
     background-repeat: no-repeat;
+    z-index: 1001;
     border: none;
     cursor: pointer;
     width: 20px;
@@ -611,6 +612,7 @@ export const StyledHome = {
     cursor: pointer;
     width: 20px;
     height: 20px;
+    z-index: 1001;
   `,
 
   HeaderIconServ: styled.div`
@@ -621,6 +623,7 @@ export const StyledHome = {
     cursor: pointer;
     width: 20px;
     height: 20px;
+    z-index: 1001;
   `,
 
   HeaderIconTrans: styled.div`
@@ -631,6 +634,7 @@ export const StyledHome = {
     cursor: pointer;
     width: 20px;
     height: 20px;
+    z-index: 1001;
   `,
 
   ContainerMenuIcon: styled.div`
