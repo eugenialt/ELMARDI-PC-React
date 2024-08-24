@@ -5,9 +5,23 @@ import inst from "../../assets/footer/inst.svg";
 import place from "../../assets/footer/place.svg";
 import home from "../../assets/footer/home.svg";
 import { useNavigate } from "react-router";
+import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
+import { useState } from "react";
 export const Footer = () => {
 
   const navigate = useNavigate();
+  const [isFormVisible, setIsFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setIsFormVisible(true);
+  };
+
+  const handleOverlayClick = (event: React.MouseEvent) => {
+    // Проверяем, если клик был по оверлею, а не по форме
+    if (event.target === event.currentTarget) {
+      setIsFormVisible(false);
+    }
+  };
 
   const handleHomeClick = () => {
     navigate('/'); // Переключение на домашнюю страницу
@@ -100,11 +114,16 @@ export const Footer = () => {
         <S.FooterBlock>
           <S.FooterTitle>О компании</S.FooterTitle>
           <S.FooterDescription>+375 44 535-00-52</S.FooterDescription>
-          <S.FooterButton>ЗАКАЗАТЬ ЗВОНОК</S.FooterButton>
+          <S.FooterButton onClick={handleButtonClick}>ЗАКАЗАТЬ ЗВОНОК</S.FooterButton>
         </S.FooterBlock>
         <S.IconHome onClick={handleUpClick} src={home}></S.IconHome>
       </S.FooterContainer>
       </S.Container>
+      {isFormVisible && (
+             <S.FormOverlay onClick={handleOverlayClick}>
+        <FormOverlay />
+        </S.FormOverlay>
+      )}
     </S.Footer>
   );
 };

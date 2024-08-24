@@ -3,9 +3,23 @@ import logo from "../../assets/about/logo.svg";
 import foto1 from "../../assets/Transport/foto2.svg";
 import email from "../../assets/about/inf-mail.svg";
 import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
+import { useState } from "react";
+import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
 
 
 export const TransportServices = () => {
+  const [isFormVisible, setIsFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setIsFormVisible(true);
+  };
+
+  const handleOverlayClick = (event: React.MouseEvent) => {
+    // Проверяем, если клик был по оверлею, а не по форме
+    if (event.target === event.currentTarget) {
+      setIsFormVisible(false);
+    }
+  };
   return (
     <>
       <S.CustomSection>
@@ -36,12 +50,12 @@ export const TransportServices = () => {
             — По мере необходимости машины могут сопровождаться нашими специалистами по погрузочно-разгрузочным работам.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButton>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                    elmardirab@mail.ru
+                  taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -49,6 +63,11 @@ export const TransportServices = () => {
             </S.CustomContainerIcon>
           </S.CustomTextContainer>
         </S.CustomContainer>
+        {isFormVisible && (
+             <S.FormOverlay onClick={handleOverlayClick}>
+        <FormOverlay />
+        </S.FormOverlay>
+      )}
       </S.CustomSectionBack>
     </>
   );

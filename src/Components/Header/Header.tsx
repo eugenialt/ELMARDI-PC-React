@@ -2,11 +2,27 @@ import { useEffect, useState } from 'react';
 import { StyledHeader as S } from "./Header.style";
 import logo from "../../assets/headerLogo.svg";
 import { useNavigate, useLocation } from "react-router-dom";
+import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
+
 
 export const Header: React.FC = () => {
   const [activeLink, setActiveLink] = useState<string>('');
   const navigate = useNavigate();
   const location = useLocation();
+  const [isFormVisible, setIsFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setIsFormVisible(true);
+  };
+
+  const handleOverlayClick = (event: React.MouseEvent) => {
+    // Проверяем, если клик был по оверлею, а не по форме
+    if (event.target === event.currentTarget) {
+      setIsFormVisible(false);
+    }
+  };
+
+  
 
   useEffect(() => {
     setActiveLink(location.pathname);
@@ -57,10 +73,16 @@ export const Header: React.FC = () => {
         <S.HeaderButton
           textColor={buttonTextColor}
           bgColor={buttonBackgroundColor}
+          onClick={handleButtonClick}
         >
           ЗАКАЗАТЬ ЗВОНОК
         </S.HeaderButton>
       </S.HeaderContainer>
+      {isFormVisible && (
+             <S.FormOverlay onClick={handleOverlayClick}>
+        <FormOverlay />
+        </S.FormOverlay>
+      )}
     </>
   );
 };

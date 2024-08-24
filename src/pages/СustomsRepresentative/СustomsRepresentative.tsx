@@ -7,7 +7,23 @@ import foto2 from "../../assets/CustomerSection/foto2.svg";
 import foto3 from "../../assets/CustomerSection/foto3.svg";
 import logo from "../../assets/about/logo.svg";
 import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
+import { useState } from "react";
+import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
+
 export const СustomsRepresentative = () => {
+  const [isFormVisible, setIsFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setIsFormVisible(true);
+  };
+
+  const handleOverlayClick = (event: React.MouseEvent) => {
+    // Проверяем, если клик был по оверлею, а не по форме
+    if (event.target === event.currentTarget) {
+      setIsFormVisible(false);
+    }
+  };
+
   return (
     <>
       <S.CustomSection>
@@ -59,7 +75,7 @@ export const СustomsRepresentative = () => {
               физических лиц и гарантирует быстрое прохождение таможенных служб.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButton>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
 
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
@@ -89,7 +105,7 @@ export const СustomsRepresentative = () => {
               всех вопросов!
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButtonWhite>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
+              <S.CustomerButtonWhite  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
@@ -125,7 +141,7 @@ export const СustomsRepresentative = () => {
               • Открытый диалог с таможенными органами.
             </S.CustomBackDescriptionPunkt>
             <S.CustomContainerIcon>
-              <S.CustomerButton>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
@@ -137,8 +153,15 @@ export const СustomsRepresentative = () => {
               </S.WrapperIcon>
             </S.CustomContainerIcon>
           </S.CustomTextContainer>
+          
         </S.CustomContainer>
+        {isFormVisible && (
+             <S.FormOverlay onClick={handleOverlayClick}>
+        <FormOverlay />
+        </S.FormOverlay>
+      )}
       </S.CustomSectionBack>
+      
     </>
   );
 };

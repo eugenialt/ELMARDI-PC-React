@@ -8,8 +8,22 @@ import foto2 from "../../assets/DocumentsPage/foto2.svg";
 import foto3 from "../../assets/DocumentsPage/foto3.svg";
 import foto4 from "../../assets/DocumentsPage/foto4.svg";
 import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
+import { useState } from "react";
+import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
 
 export const Documentation = () => {
+  const [isFormVisible, setIsFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setIsFormVisible(true);
+  };
+
+  const handleOverlayClick = (event: React.MouseEvent) => {
+    // Проверяем, если клик был по оверлею, а не по форме
+    if (event.target === event.currentTarget) {
+      setIsFormVisible(false);
+    }
+  };
   return (
     <>
       <S.CustomSection>
@@ -56,13 +70,13 @@ export const Documentation = () => {
             Добровольная сертификация в РБ становится все более популярной. Компании, прошедшие эту процедуру, получают значительные преимущества перед конкурентами, так как потребители больше доверяют товарам с документированным соответствием высоким стандартам.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButton>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                    elmardirab@mail.ru
-                  </S.AboutBlockDescription>
+                  taim-plus@tut.by
+                 </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
@@ -80,12 +94,12 @@ export const Documentation = () => {
             Аутсорсинг ВЭД позволяет компаниям сосредоточиться на основной деятельности, а специалисты по ВЭД берут на себя работу по таможенному оформлению, логистике, подготовке документов и другим аспектам внешнеэкономической деятельности.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButtonWhite>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
+              <S.CustomerButtonWhite onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
               <S.WrapperIcon>
               <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                    elmardirab@mail.ru
+                  taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -105,12 +119,12 @@ export const Documentation = () => {
             Утилизационный сбор действует в Республике Беларусь с 1 марта 2014 года, был введен Указом Президента РБ от 04 февраля 2014 года №64 . После того, как гражданин или юридическое лицо, привез транспортное средство, до того как он поставит его на учет нужно в обязательном порядке уплатить утилизационный сбор и провести оформление всех необходимых документов в таможенных органах.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButton>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
               <S.WrapperIcon>
               <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                    elmardirab@mail.ru
+                  taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -131,12 +145,12 @@ export const Documentation = () => {
             <S.CustomBackDescription>
             Статистическая декларация должна быть предоставлена с 1-го по 10-е число месяца, следующего за отчетным, по одному и более фактам отгрузок (поставок) товаров .</S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButtonWhite>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
+              <S.CustomerButtonWhite  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                    elmardirab@mail.ru
+                  taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -145,6 +159,11 @@ export const Documentation = () => {
           </S.CustomTextContainer>
           <S.CustomImageLast src={foto4}></S.CustomImageLast>
         </S.CustomContainer>
+        {isFormVisible && (
+             <S.FormOverlay onClick={handleOverlayClick}>
+        <FormOverlay />
+        </S.FormOverlay>
+      )}
       </S.CustomSectionBackWhite>
     </>
   );
