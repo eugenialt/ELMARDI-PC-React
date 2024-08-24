@@ -602,8 +602,8 @@ export const StyledHome = {
     z-index: 1001;
     border: none;
     cursor: pointer;
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
   `,
 
   HeaderIconDoc: styled.div`
@@ -612,8 +612,8 @@ export const StyledHome = {
     background-repeat: no-repeat;
     border: none;
     cursor: pointer;
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
     z-index: 1001;
   `,
 
@@ -623,8 +623,8 @@ export const StyledHome = {
     background-repeat: no-repeat;
     border: none;
     cursor: pointer;
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
     z-index: 1001;
   `,
 
@@ -634,13 +634,14 @@ export const StyledHome = {
     background-repeat: no-repeat;
     border: none;
     cursor: pointer;
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
     z-index: 1001;
   `,
 
   ContainerMenuIcon: styled.div`
     padding: 0px 0px 3px 15px;
+    z-index: 1001;
   `,
 
   ContainerMenuIconPast: styled.div`
