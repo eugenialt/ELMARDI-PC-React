@@ -15,10 +15,10 @@ import { useNavigate } from "react-router-dom";
 import menuBurger from "../../assets/home/menuBurger.svg";
 import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
 import video from "../../assets/video/ELMARDI.mp4";
-// import icon1 from "../../assets/home/icon1.svg";
-// import icon2 from "../../assets/home/icon2.svg";
-// import icon3 from "../../assets/home/icon3.svg";
-// import icon4 from "../../assets/home/icon4.svg";
+import icon1 from "../../assets/home/icon1.svg";
+import icon2 from "../../assets/home/icon2.svg";
+import icon3 from "../../assets/home/icon3.svg";
+import icon4 from "../../assets/home/icon4.svg";
 
 export const Home = () => {
   const navigate = useNavigate();
@@ -164,28 +164,28 @@ export const Home = () => {
 
               <S.ContainerMenuIcon>
                 <S.FooterDescription onClick={handleToCustomer}>
-                  <S.HeaderIcon></S.HeaderIcon>
+                  <S.HeaderIcon src={icon1}></S.HeaderIcon>
                   Таможенный представитель
                 </S.FooterDescription>
               </S.ContainerMenuIcon>
 
               <S.ContainerMenuIcon>
                 <S.FooterDescription onClick={handleToDocumentation}>
-                <S.HeaderIconDoc></S.HeaderIconDoc> {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
+                <S.HeaderIconDoc src={icon2}></S.HeaderIconDoc> {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
                   Документации
                 </S.FooterDescription>
               </S.ContainerMenuIcon>
 
               <S.ContainerMenuIcon>
                 <S.FooterDescription onClick={handleHWarehouseClick}>
-                <S.HeaderIconServ></S.HeaderIconServ>  {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
+                <S.HeaderIconServ src={icon3}></S.HeaderIconServ>  {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
                   Складские услуги
                 </S.FooterDescription>
               </S.ContainerMenuIcon>
 
               <S.ContainerMenuIconPast>
                 <S.FooterDescription onClick={handleHTransportClick}>
-                <S.HeaderIconTrans></S.HeaderIconTrans>  {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
+                <S.HeaderIconTrans src={icon4}></S.HeaderIconTrans>  {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
                   Транспортные услуги
                 </S.FooterDescription>
               </S.ContainerMenuIconPast>

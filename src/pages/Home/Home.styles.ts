@@ -332,7 +332,6 @@ export const StyledHome = {
     @media (max-width: 400px) {
       font-size: 13px;
       width: 90%;
-
     }
   `,
 
@@ -595,7 +594,7 @@ export const StyledHome = {
     margin-bottom: 12px;
   `,
 
-  HeaderIcon: styled.div`
+  HeaderIcon: styled.img`
     background-image: url(${icon1});
     background-size: contain;
     background-repeat: no-repeat;
@@ -606,7 +605,7 @@ export const StyledHome = {
     height: 24px;
   `,
 
-  HeaderIconDoc: styled.div`
+  HeaderIconDoc: styled.img`
     background-image: url(${icon2});
     background-size: contain;
     background-repeat: no-repeat;
@@ -617,7 +616,7 @@ export const StyledHome = {
     z-index: 1001;
   `,
 
-  HeaderIconServ: styled.div`
+  HeaderIconServ: styled.img`
     background-image: url(${icon3});
     background-size: contain;
     background-repeat: no-repeat;
@@ -628,7 +627,7 @@ export const StyledHome = {
     z-index: 1001;
   `,
 
-  HeaderIconTrans: styled.div`
+  HeaderIconTrans: styled.img`
     background-image: url(${icon4});
     background-size: contain;
     background-repeat: no-repeat;
@@ -641,9 +640,8 @@ export const StyledHome = {
 
   ContainerMenuIcon: styled.div`
     padding: 0px 0px 3px 15px;
-        position: relative;
+    position: relative;
     z-index: 1001;
-
   `,
 
   ContainerMenuIconPast: styled.div`
