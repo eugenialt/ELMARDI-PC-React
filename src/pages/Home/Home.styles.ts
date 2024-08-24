@@ -486,7 +486,7 @@ export const StyledHome = {
       top: 10%;
       right: 2%;
       transform: translate(-50%, -50%);
-      z-index: 1001;
+      z-index: 1000;
     }
 
     @media (max-width: 500px) {
@@ -641,7 +641,9 @@ export const StyledHome = {
 
   ContainerMenuIcon: styled.div`
     padding: 0px 0px 3px 15px;
+        position: relative;
     z-index: 1001;
+
   `,
 
   ContainerMenuIconPast: styled.div`
