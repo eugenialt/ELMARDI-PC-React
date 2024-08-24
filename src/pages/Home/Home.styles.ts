@@ -602,8 +602,8 @@ export const StyledHome = {
     z-index: 1001;
     border: none;
     cursor: pointer;
-    width: 40px;
-height: 40px;
+    width: 24px;
+    height: 24px;
   `,
 
   HeaderIconDoc: styled.div`
@@ -677,6 +677,8 @@ height: 40px;
   `,
 
   FooterDescriptionNum: styled.div`
+  z-index: 1000;
+  position: relative;
        display: flex;
        padding: 0px 0px 9px 0px;
        font-weight: 500;
