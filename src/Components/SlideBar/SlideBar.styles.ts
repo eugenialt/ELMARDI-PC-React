@@ -95,13 +95,13 @@ export const StyledSlideBar = {
 
       @media (max-width: 680px) {
         width: 90vw;
-        height: 75vh;
+        height: 63vh;
         margin-bottom: 18px;
       }
 
       @media (max-width: 400px) {
         width: 94vw;
-        height: 70vh;
+        height: 57vh;
         margin-bottom: 18px;
       }
 
