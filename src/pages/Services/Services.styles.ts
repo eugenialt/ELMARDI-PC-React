@@ -147,7 +147,7 @@ export const StyledServices = {
    transition: transform 0.3s ease; /* Плавное увеличение вверх */
     
     &:hover {
-    bottom: -90px;
+    bottom: -110px;
     height: 300px;
       transform: translateY(-30px); /* Перемещение вверх при наведении */
     }
