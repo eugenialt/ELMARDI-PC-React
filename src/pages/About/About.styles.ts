@@ -287,6 +287,7 @@ export const StyledAbout = {
 
     @media (max-width: 990px) {
       margin-bottom: 17px;
+      font-size: 15px;
     }
   `,
 
@@ -298,6 +299,7 @@ export const StyledAbout = {
 
     @media (max-width: 990px) {
       margin-bottom: 17px;
+      font-size: 15px;
     }
   `,
 

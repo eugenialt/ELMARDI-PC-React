@@ -13,7 +13,7 @@ export const StyledSlideBar = {
     }
 
     @media (max-width: 680px) {
-      padding: 36px 25px;
+      padding: 0px 25px 36px 25px;
       margin-bottom: 0px;
     }
   `,
@@ -95,19 +95,19 @@ export const StyledSlideBar = {
 
       @media (max-width: 680px) {
         width: 90vw;
-        height: 59vh;
+        height: 75vh;
         margin-bottom: 18px;
       }
 
       @media (max-width: 400px) {
         width: 94vw;
-        height: 58vh;
+        height: 70vh;
         margin-bottom: 18px;
       }
 
       @media (max-width: 360px) {
         width: 94vw;
-        height: 53vh;
+        height: 67vh;
         margin-bottom: 18px;
       }
     }
