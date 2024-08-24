@@ -602,8 +602,8 @@ export const StyledHome = {
     z-index: 1001;
     border: none;
     cursor: pointer;
-    width: 24px;
-    height: 24px;
+    width: 40px;
+height: 40px;
   `,
 
   HeaderIconDoc: styled.div`
