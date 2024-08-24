@@ -238,6 +238,10 @@ export const StyledHome = {
     height: 100%;
     margin: 0 auto;
 
+    @media (min-width: 1600px) and (max-width: 1999px) {
+    padding: 51px 263px;
+    }
+
     @media (max-width: 990px) {
       display: block;
       padding: 3px 0px;

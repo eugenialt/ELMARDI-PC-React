@@ -107,7 +107,10 @@ export const StyledFooter = {
   `,
 
   ContainerFooterDescription: styled.div`
-    width: 60%;
+      width: 60%;
+  @media (max-width: 980px) {
+    width: 100%;
+  }
   `,
 
   FooterDescription: styled.div`
