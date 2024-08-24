@@ -1,4 +1,43 @@
 import styled from "styled-components";
+
+
+export const ServiceImage = styled.img`
+    width: 100%;
+    height: auto;
+    position: relative;
+  `
+
+export const  ServiceWrapperImage= styled.div`
+position: relative;
+height: 700px;
+width: 700px;
+
+@media (max-width: 1440px) {
+  height: 500px;
+  width: 500px;
+}
+
+@media (max-width: 1699px) {
+  height: 500px;
+  width: 500px;
+}
+
+@media (max-width: 990px) {
+  width: 460px;
+  height: 450px;
+}
+
+@media (max-width: 640px) {
+  width: 368px;
+  height: 360px;
+}
+
+@media (max-width: 360px) {
+  width: 333px;
+  height: 310px;
+}
+`
+
 export const StyledServices = {
   ServicesSectionLittle: styled.section`
     padding: 160px 110px 0px 110px;
@@ -66,43 +105,6 @@ export const StyledServices = {
     background-color: black;
   `,
 
-  ServiceWrapperImage: styled.div`
-    position: relative;
-    height: 700px;
-    width: 700px;
-
-    @media (max-width: 1440px) {
-      height: 500px;
-      width: 500px;
-    }
-
-    @media (max-width: 1699px) {
-      height: 500px;
-      width: 500px;
-    }
-
-    @media (max-width: 990px) {
-      width: 460px;
-      height: 450px;
-    }
-
-    @media (max-width: 640px) {
-      width: 368px;
-      height: 360px;
-    }
-
-    @media (max-width: 360px) {
-      width: 333px;
-      height: 310px;
-    }
-  `,
-
-  ServiceImage: styled.img`
-    width: 100%;
-    height: auto;
-    position: relative;
-  `,
-
   ImageFilter: styled.div`
   	width: 100%;
 	height: 100%;
@@ -133,7 +135,16 @@ export const StyledServices = {
   `,
 
   ServiceWrapperBackground: styled.div`
+ opacity: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: all 0.3s ease;
 
+  /* Анимация при наведении на ServiceTitle */
+ ${ServiceImage}:hover & {
+    opacity: 10%; /* Прозрачность пропадает */
+  }
   `,
 
   ServiceDescription: styled.div`

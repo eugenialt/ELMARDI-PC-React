@@ -7,6 +7,7 @@ import dock from "../../assets/services/dock.svg";
 import servise from "../../assets/services/serv.svg";
 import transport from "../../assets/services/transport.svg";
 import { useNavigate } from "react-router-dom";
+import {ServiceWrapperImage, ServiceImage} from "./Services.styles";
 export const Services = () => {
   const navigate = useNavigate();
 
@@ -48,10 +49,10 @@ export const Services = () => {
       <S.ServicesSection>
         <S.ServicesContainer>
           <S.Row>
-            <S.ServiceWrapperImage>
+            <ServiceWrapperImage>
              
               <S.ServiceWrapperBackground>
-                <S.ServiceImage src={tamozhnya}></S.ServiceImage>
+                <ServiceImage src={tamozhnya}></ServiceImage>
                 <S.ImageFilter></S.ImageFilter>
                 <S.ServiceTitle>ТАМОЖЕННЫЙ
                 ПРЕДСТАВИТЕЛЬ</S.ServiceTitle>
@@ -65,11 +66,11 @@ export const Services = () => {
                   </S.ServiceButton>
                 </S.ServiceDescription>
               </S.ServiceWrapperBackground>
-            </S.ServiceWrapperImage>
+            </ServiceWrapperImage>
 
-            <S.ServiceWrapperImage>
+            <ServiceWrapperImage>
               <S.ServiceWrapperBackground>
-                <S.ServiceImage src={dock}></S.ServiceImage>
+                <ServiceImage src={dock}></ServiceImage>
                 <S.ImageFilter></S.ImageFilter>
                 <S.ServiceTitle>ДОКУМЕНТАЦИИ</S.ServiceTitle>
                 <S.ServiceDescription>
@@ -79,7 +80,7 @@ export const Services = () => {
                 </S.ServiceButton>
                 </S.ServiceDescription>
               </S.ServiceWrapperBackground>
-            </S.ServiceWrapperImage>
+            </ServiceWrapperImage>
           </S.Row>
         </S.ServicesContainer>
       </S.ServicesSection>
@@ -87,9 +88,9 @@ export const Services = () => {
       <S.ServicesSection>
         <S.ServicesContainer>
           <S.RowDown>
-            <S.ServiceWrapperImage>
+            <ServiceWrapperImage>
               <S.ServiceWrapperBackground>
-                <S.ServiceImage src={servise}></S.ServiceImage>
+                <ServiceImage src={servise}></ServiceImage>
                 <S.ImageFilter></S.ImageFilter>
                 <S.ServiceTitle>СКЛАДСКИЕ УСЛУГИ</S.ServiceTitle>
                 <S.ServiceDescription>
@@ -99,11 +100,11 @@ export const Services = () => {
                 </S.ServiceButton>
                 </S.ServiceDescription>
               </S.ServiceWrapperBackground>
-            </S.ServiceWrapperImage>
+            </ServiceWrapperImage>
 
-            <S.ServiceWrapperImage>
+            <ServiceWrapperImage>
               <S.ServiceWrapperBackground>
-                <S.ServiceImage src={transport}></S.ServiceImage>
+                <ServiceImage src={transport}></ServiceImage>
                 <S.ImageFilter></S.ImageFilter>
                 <S.ServiceTitle>ТРАНСПОРТНЫЕ УСЛУГИ</S.ServiceTitle>
                 <S.ServiceDescription>
@@ -113,7 +114,7 @@ export const Services = () => {
                 </S.ServiceButton>
                 </S.ServiceDescription>
               </S.ServiceWrapperBackground>
-            </S.ServiceWrapperImage>
+            </ServiceWrapperImage>
           </S.RowDown>
         </S.ServicesContainer>
       </S.ServicesSection>
