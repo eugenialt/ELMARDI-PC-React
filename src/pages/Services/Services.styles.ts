@@ -99,31 +99,7 @@ export const StyledServices = {
     transition: all 0.3s ease;
   `,
 
-  ServiceDescription: styled.div`
-    width: 100%;
-    height: 215px;
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -68px;
-    background: #202e42;
-    transition: transform 0.3s ease; /* Плавное увеличение вверх */
-    cursor: pointer;
 
-    &:hover {
-      bottom: -110px;
-      height: 300px;
-      transform: translateY(-30px); /* Перемещение вверх при наведении */
-    }
-    /* Анимация при наведении на ServiceTitle */
-    ${ImageFilter}:hover & {
-      opacity: 0%; /* Прозрачность пропадает */
-    }
-
-    @media (max-width: 1999px) {
-      bottom: -83px;
-    }
-  `,
 
   ServiceDescriptionText: styled.div`
     font-size: 25px;
@@ -217,17 +193,43 @@ export const ServiceWrapperImage = styled.div`
     height: 310px;
   }
 
-  &:hover ${ImageFilter} {
-    opacity: 0.3; /* Пример изменения прозрачности при наведении */
-  }
-  &:hover ${StyledServices.ServiceWrapperBackground} {
-    justify-content: flex-end; /* Перемещаем элементы вниз при наведении */
-  } 
-
-  &:hover ${StyledServices.ServiceTitle} {
-    top: 0;
-    display: flex;
-    position: relative;
-    margin: 16px 0px 0px 0px;
-  }
 `;
+
+export const ServiceDescription=  styled.div`
+width: 100%;
+height: 215px;
+position: absolute;
+left: 0;
+right: 0;
+bottom: -68px;
+background: #202e42;
+transition: transform 0.3s ease; /* Плавное увеличение вверх */
+cursor: pointer;
+
+&:hover {
+  bottom: -110px;
+  height: 300px;
+  transform: translateY(-30px); /* Перемещение вверх при наведении */
+}
+/* Анимация при наведении на ServiceTitle */
+${ImageFilter}:hover & {
+  opacity: 0%; /* Прозрачность пропадает */
+}
+
+@media (max-width: 1999px) {
+  bottom: -83px;
+}
+
+
+&:hover ${ImageFilter} {
+  opacity: 0.3; /* Пример изменения прозрачности при наведении */
+}
+
+
+&:hover ${StyledServices.ServiceTitle} {
+  top: 0;
+  display: flex;
+  position: relative;
+  margin: 16px 0px 0px 0px;
+}
+`
