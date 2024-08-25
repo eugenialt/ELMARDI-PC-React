@@ -520,8 +520,7 @@ export const StyledHome = {
     justify-content: center;
     align-items: center;
     margin: 0 auto;
-    width: 158px;
-    height: 48px;
+    padding: 16px 9px;
     font-size: 15px;
     background-color: #202e42;
     color: #b9a883;
