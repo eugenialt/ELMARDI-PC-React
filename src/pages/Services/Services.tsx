@@ -7,7 +7,7 @@ import dock from "../../assets/services/dock.svg";
 import servise from "../../assets/services/serv.svg";
 import transport from "../../assets/services/transport.svg";
 import { useNavigate } from "react-router-dom";
-import {ServiceWrapperImage, ServiceImage, ImageFilter, ServiceDescription} from "./Services.styles";
+import {ServiceWrapperImage, ServiceImage, ImageFilter, ServiceDescription, ServiceDescriptionTwo} from "./Services.styles";
 export const Services = () => {
   const navigate = useNavigate();
 
@@ -54,7 +54,7 @@ export const Services = () => {
               <S.ServiceWrapperBackground>
                 <ServiceImage src={tamozhnya}></ServiceImage>
                 <ImageFilter></ImageFilter>
-                <ServiceDescription>
+                <ServiceDescriptionTwo>
                 <S.ServiceTitle>ТАМОЖЕННЫЙ
                 ПРЕДСТАВИТЕЛЬ</S.ServiceTitle>
                   <S.ServiceDescriptionTextOne>
@@ -64,7 +64,7 @@ export const Services = () => {
                   <S.ServiceButton onClick={handleToCustomer}>
                     ПОДРОБНЕЕ
                   </S.ServiceButton>
-                </ServiceDescription>
+                </ServiceDescriptionTwo>
               </S.ServiceWrapperBackground>
             </ServiceWrapperImage>
 
