@@ -271,7 +271,7 @@ export const ServiceDescription = styled.div`
     opacity: 0%; /* Прозрачность пропадает */
   }
 
-  @media (max-width: 1999px) {
+  @media  (min-width: 1560px) and (max-width: 1999px){
     bottom: -83px;
 
     &:hover {
@@ -328,7 +328,7 @@ export const ServiceDescriptionTwo = styled.div`
     opacity: 0%; /* Прозрачность пропадает */
   }
 
-  @media (max-width: 1999px) {
+  @media  (min-width: 1560px) and (max-width: 1999px){
     bottom: -83px;
 
     &:hover {
