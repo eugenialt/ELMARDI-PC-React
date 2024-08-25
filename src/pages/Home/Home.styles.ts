@@ -582,6 +582,7 @@ export const StyledHome = {
     font-weight: 700;
     font-size: 18px;
     padding: 0px 12px 14px 12px;
+    text-decoration: underline;
   `,
 
   MenuBurger: styled.img``,
