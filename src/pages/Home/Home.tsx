@@ -76,10 +76,18 @@ export const Home = () => {
 
   const handleServiceClick = () => {
     navigate("/services");
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
   };
 
   const handleAboutClick = () => {
     navigate("/about");
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
   };
 
   const handleHWarehouseClick = () => {
