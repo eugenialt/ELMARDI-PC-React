@@ -118,14 +118,13 @@ export const StyledSlideBar = {
     color: #b9a883;
     border: none;
     cursor: pointer;
-    height: 57px;
-    width: 265px;
-    font-size: 1.5rem;
+    padding: 13px 49px;
+    font-size: 25px;
     font-weight: 700;
 
-    @media (max-width: 560px) {
-      width: 90px;
-      height: 27px;
+    @media (max-width: 990px) {
+       font-size: 12px;
+      padding: 6px 9px;
       font-size: 12px;
     }
   `,

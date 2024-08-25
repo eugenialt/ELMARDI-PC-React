@@ -143,9 +143,8 @@ export const StyledHome = {
     color: #202e42;
     border: none;
     cursor: pointer;
-    height: 57px;
-    width: 319px;
-    font-size: 1.5rem;
+    padding: 13px 49px;
+    font-size: 25px;
     font-weight: 800;
 
     @media (max-width: 1441px) {
@@ -157,9 +156,8 @@ export const StyledHome = {
     }
 
     @media (max-width: 980px) {
-      width: 114px;
-      height: 27px;
       font-size: 12px;
+      padding: 6px 9px;
     }
   `,
 
@@ -421,14 +419,12 @@ export const StyledHome = {
     color: #202e42;
     border: none;
     cursor: pointer;
-    height: 57px;
-    width: 319px;
-    font-size: 1.5rem;
+    padding: 13px 49px;
+    font-size: 25px;
     font-weight: 900;
 
     @media (max-width: 980px) {
-      width: 114px;
-      height: 27px;
+      padding: 6px 9px;
       font-size: 12px;
     }
   `,
