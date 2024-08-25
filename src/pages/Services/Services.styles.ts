@@ -55,6 +55,10 @@ export const StyledServices = {
 
   ServicesContainer: styled.div`
     padding: 20px 0px;
+
+    @media (max-width: 990px) {
+      padding: 15px 0px;
+    }
   `,
 
   SlideBarWrapper: styled.div`
@@ -70,6 +74,10 @@ export const StyledServices = {
     text-align: center;
     color: black;
     margin: 0 20px;
+
+    @media (max-width: 990px) {
+      font-size: 21px;
+    }
   `,
 
   SlideLine: styled.div`
@@ -89,6 +97,16 @@ export const StyledServices = {
     @media (min-width: 1560px) and (max-width: 1999px) {
       font-size: 44px;
     }
+
+    @media (max-width: 900px) {
+      top: -187%;
+      font-size: 21px;
+      left: 35px;
+    }
+
+    @media (max-width: 360px) {
+      top: -158%;
+    }
   `,
 
   ServiceWrapperBackground: styled.div`
@@ -99,18 +117,26 @@ export const StyledServices = {
     transition: all 0.3s ease;
   `,
 
-
-
   ServiceDescriptionText: styled.div`
     font-size: 25px;
     color: #b9a883;
     padding: 32px 31px 23px 21px;
+
+    @media (max-width: 900px) {
+      font-size: 18px;
+      padding: 12px 18px 22px 18px;
+    }
   `,
 
   ServiceDescriptionTextOne: styled.div`
     font-size: 25px;
     color: #b9a883;
     padding: 32px 31px 50px 21px;
+
+    @media (max-width: 900px) {
+      font-size: 18px;
+      padding: 12px 18px 22px 18px;
+    }
   `,
 
   ServiceButton: styled.button`
@@ -122,6 +148,11 @@ export const StyledServices = {
     cursor: pointer;
     font-weight: 700;
     border: none;
+
+    @media (max-width: 900px) {
+      font-size: 12px;
+      padding: 6px 21px;
+    }
   `,
 
   Row: styled.div`
@@ -161,6 +192,10 @@ export const ServiceImage = styled.img`
   width: 100%;
   height: auto;
   position: relative;
+
+  @media (max-width: 900px) {
+    height: auto;
+  }
 `;
 
 export const ServiceWrapperImage = styled.div`
@@ -188,48 +223,67 @@ export const ServiceWrapperImage = styled.div`
     height: 360px;
   }
 
+  @media (max-width: 390px) {
+    width: 344px;
+
+  }
   @media (max-width: 360px) {
     width: 333px;
     height: 310px;
   }
 
+  @media (max-width: 350px) {
+    width: 315px;
+  }
 `;
 
-export const ServiceDescription=  styled.div`
-width: 100%;
-height: 215px;
-position: absolute;
-left: 0;
-right: 0;
-bottom: -68px;
-background: #202e42;
-transition: transform 0.3s ease; /* Плавное увеличение вверх */
-cursor: pointer;
+export const ServiceDescription = styled.div`
+  width: 100%;
+  height: 215px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -68px;
+  background: #202e42;
+  transition: transform 0.3s ease; /* Плавное увеличение вверх */
+  cursor: pointer;
 
-&:hover {
-  bottom: -110px;
-  height: 300px;
-  transform: translateY(-30px); /* Перемещение вверх при наведении */
-}
-/* Анимация при наведении на ServiceTitle */
-${ImageFilter}:hover & {
-  opacity: 0%; /* Прозрачность пропадает */
-}
+  &:hover {
+    bottom: -110px;
+    height: 300px;
+    transform: translateY(-30px); /* Перемещение вверх при наведении */
+  }
 
-@media (max-width: 1999px) {
-  bottom: -83px;
-}
+  @media (max-width: 900px) {
+    height: 146px;
 
+    &:hover {
+      bottom: -80px;
+      height: 220px;
+    }
+  }
 
-&:hover ${ImageFilter} {
-  opacity: 0.3; /* Пример изменения прозрачности при наведении */
-}
+  ${ImageFilter}:hover & {
+    opacity: 0%; /* Прозрачность пропадает */
+  }
 
+  @media (max-width: 1999px) {
+    bottom: -83px;
+  }
 
-&:hover ${StyledServices.ServiceTitle} {
-  top: 0;
-  display: flex;
-  position: relative;
-  margin: 16px 0px 0px 0px;
-}
-`
+  &:hover ${ImageFilter} {
+    opacity: 0.3; /* Пример изменения прозрачности при наведении */
+  }
+
+  &:hover ${StyledServices.ServiceTitle} {
+    top: 0;
+    display: flex;
+    position: relative;
+    margin: 16px 0px 0px 0px;
+
+    @media (max-width: 900px) {
+      left: 20px;
+      width: 80%;
+    }
+  }
+`;
