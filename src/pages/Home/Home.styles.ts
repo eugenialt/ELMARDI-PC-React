@@ -320,6 +320,10 @@ export const StyledHome = {
       font-size: 20px;
     }
 
+    @media (min-width: 1600px) and (max-width: 1999px) {
+    width: 86%;
+    }
+
     @media (max-width: 1100px) {
       font-size: 18px;
     }
