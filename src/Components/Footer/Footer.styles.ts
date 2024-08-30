@@ -1,3 +1,4 @@
+
 import styled from "styled-components";
 import logoLitle from "../../assets/headerLogo.svg";
 
@@ -188,4 +189,22 @@ export const StyledFooter = {
   align-items: center;
   z-index: 1000;
 `,
+
+ImageLS: styled.img`
+    width: 45px;
+    height: 36px;
+  object-fit: cover;  
+`,
+
+FooterFlexContainer: styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+`,
+
+FooterTextContainer: styled.div`
+font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal; 
+`
 };

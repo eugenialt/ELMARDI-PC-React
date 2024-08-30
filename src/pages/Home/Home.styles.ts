@@ -237,7 +237,7 @@ export const StyledHome = {
     margin: 0 auto;
 
     @media (min-width: 1600px) and (max-width: 1999px) {
-    padding: 51px 263px;
+    padding: 51px 307px;
     }
 
     @media (max-width: 990px) {
