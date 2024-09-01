@@ -204,7 +204,8 @@ FooterFlexContainer: styled.div`
 
 FooterTextContainer: styled.div`
 font-family: "Inria Serif", serif;
-  font-weight: 700;
   font-style: normal; 
+  font-size: 13px;
+  font-weight: 400;
 `
 };

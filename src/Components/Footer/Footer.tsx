@@ -7,7 +7,7 @@ import home from "../../assets/footer/home.svg";
 import { useNavigate } from "react-router";
 import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
 import { useState } from "react";
-import LS from "../../assets/LS/LS.svg";
+// import LS from "../../assets/LS/LS.svg";
 export const Footer = () => {
 
   const navigate = useNavigate();
@@ -126,8 +126,8 @@ export const Footer = () => {
         </S.FormOverlay>
       )}
       <S.FooterFlexContainer>
-      <S.ImageLS src={LS}></S.ImageLS>
-      <S.FooterTextContainer>Lensi Studio</S.FooterTextContainer>
+      {/* <S.ImageLS src={LS}></S.ImageLS> */}
+      <S.FooterTextContainer>© made by Lensi Studio</S.FooterTextContainer>
       </S.FooterFlexContainer>
     </S.Footer>
   );
