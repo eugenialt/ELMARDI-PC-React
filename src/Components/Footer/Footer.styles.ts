@@ -32,7 +32,7 @@ export const StyledFooter = {
       align-items: flex-start;
     }
 
-    @media (min-width: 1000px) and (max-width: 1999px) {
+    @media (min-width: 1000px)  {
       align-items: center;
       justify-content: space-around;
        flex-direction: row;
@@ -67,7 +67,7 @@ export const StyledFooter = {
   `,
 
   TextToLogo: styled.div`
-    @media (max-width: 1990px) {
+    @media (min-width: 1990px) {
       display: none;
     }
 
