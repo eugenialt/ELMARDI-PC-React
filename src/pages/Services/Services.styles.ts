@@ -94,7 +94,7 @@ export const StyledServices = {
     font-size: 36px;
     color: white;
 
-    @media (min-width: 1560px) and (max-width: 1999px) {
+    @media (min-width: 1560px) and (max-width: 9999px) {
       font-size: 44px;
           top: -248%;
 
@@ -164,7 +164,7 @@ export const StyledServices = {
       margin-bottom: 16px;
     }
 
-    @media (max-width: 1999px) {
+    @media (max-width: 9999px) {
       margin-bottom: 76px;
     }
 
@@ -271,7 +271,7 @@ export const ServiceDescription = styled.div`
     opacity: 0%; /* Прозрачность пропадает */
   }
 
-  @media  (min-width: 1560px) and (max-width: 1999px){
+  @media  (min-width: 1560px) and (max-width: 9999px){
     bottom: -83px;
 
     &:hover {
@@ -328,7 +328,7 @@ export const ServiceDescriptionTwo = styled.div`
     opacity: 0%; /* Прозрачность пропадает */
   }
 
-  @media  (min-width: 1560px) and (max-width: 1999px){
+  @media  (min-width: 1560px) and (max-width: 9999px){
     bottom: -83px;
 
     &:hover {
