@@ -5,12 +5,11 @@ export const StyledFormOverlay = {
   FormContainer: styled.div`
     position: relative;
     background: white;
-    border-radius: 10px;
     width: 627px;
     height: 860px;
 
-    @media (max-width: 1440px) {
-      height: 780px;
+    @media (max-width: 1499px) {
+      height: 740px;
     }
 
     @media (max-width: 1400px) {
@@ -32,7 +31,7 @@ export const StyledFormOverlay = {
     flex-direction: column;
     color: #b9a883;
 
-   @media (min-width: 900px) and (max-width: 1400px) {
+   @media (min-width: 900px) and (max-width: 1499px) {
     height: 102px;
     }
     @media (max-width: 990px) {

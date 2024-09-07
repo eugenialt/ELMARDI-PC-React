@@ -147,6 +147,7 @@ export const StyledHome = {
     padding: 13px 51px;
     font-size: 25px;
     font-weight: 900;
+      -webkit-backdrop-filter: blur(10px); 
 
     @media (max-width: 1441px) {
       margin-bottom: 93px;

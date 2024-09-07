@@ -212,7 +212,20 @@ export const StyledHeader = {
     cursor: pointer;
     padding: 10px 20px;
     font-weight: 500;
-
+     position: relative;
+  overflow: hidden; /* Для обрезки размытого фона */
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+ 
+    backdrop-filter: blur(1px); /* Размытие фона */
+    z-index: -1;
+  } 
     @media (max-width: 1024px) {
       display: none;
     }

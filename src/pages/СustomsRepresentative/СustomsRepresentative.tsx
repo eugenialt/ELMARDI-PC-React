@@ -41,17 +41,16 @@ export const СustomsRepresentative = () => {
             <S.LineTextContainer>
               <S.Line src={line}></S.Line>
               <S.LineTextDescription>
-                Таможенное оформление юридических лиц и физических лиц 
+              Оформление физических лиц
               </S.LineTextDescription>
             </S.LineTextContainer>
 
-            {/* <S.LineTextContainer>
+            <S.LineTextContainer>
               <S.Line src={line}></S.Line>
-              <S.LineTextDescription>
-              и физических лиц 
-              </S.LineTextDescription>
-            </S.LineTextContainer> */}
-
+              <S.LineTextDescriptionOff>
+              Таможенное оформление юридических и физических лиц 
+              </S.LineTextDescriptionOff>
+            </S.LineTextContainer>
             <S.LineTextContainer>
               <S.Line src={line}></S.Line>
               <S.LineTextDescription>Таможенный досмтор</S.LineTextDescription>

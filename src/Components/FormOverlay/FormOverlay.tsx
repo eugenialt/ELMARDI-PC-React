@@ -18,7 +18,6 @@ export const FormOverlay = () => {
     телефон: "",
     услуга: "",
   });
-
   const Checkbox = ({ checked, onChange }: any) => (
     <S.CheckboxContainerCheck>
       <S.HiddenCheckboxCheck checked={checked} onChange={onChange} />
@@ -57,9 +56,7 @@ export const FormOverlay = () => {
   };
 
   const closeForm = () => {
-    // Сбрасываем все состояния и закрываем форму
-    setIsFormVisible(true); // Показываем форму заново
-    setIsThankYouVisible(false); // Скрываем окно благодарности
+    setIsFormVisible(false); // Закрываем форму
     setFormData({
       фамилия: "",
       имя: "",
@@ -70,11 +67,16 @@ export const FormOverlay = () => {
     }); // Очищаем данные формы
     setChecked(false); // Сбрасываем чекбокс
     setSelectedOption("Выберите услугу"); // Сбрасываем dropdown
+  
+    // Перезагружаем страницу
+    window.location.reload();
+  
+ 
   };
 
   return (
     <S.FormContainer>
-      {isFormVisible && (
+       {isFormVisible && !isThankYouVisible && (
         <>
           <S.HeaderForm>
             <S.FlexToLineContainer>

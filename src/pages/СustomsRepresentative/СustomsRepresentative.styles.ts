@@ -147,6 +147,23 @@ export const StyledСustomsRepresentative = {
     }
   `,
 
+  LineTextDescriptionOff: styled.div`
+   font-size: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+
+    @media (max-width: 680px) {
+      font-size: 18px;
+    }
+
+    @media (max-width: 400px) {
+      font-size: 16px;
+    }
+  `,
+
   Line: styled.img`
     width: 30px;
   `,
