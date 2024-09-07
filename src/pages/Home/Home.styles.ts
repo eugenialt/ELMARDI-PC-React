@@ -139,13 +139,14 @@ export const StyledHome = {
   `,
 
   HomeButton: styled.button`
-    background-color: #fafafa;
+    background-color: rgba(250, 250, 250, 0.3);
+    backdrop-filter: blur(3px);
+    border: solid 1px #fafafa;
     color: #202e42;
-    border: none;
     cursor: pointer;
-    padding: 13px 49px;
+    padding: 13px 51px;
     font-size: 25px;
-    font-weight: 800;
+    font-weight: 900;
 
     @media (max-width: 1441px) {
       margin-bottom: 93px;

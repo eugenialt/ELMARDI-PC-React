@@ -33,7 +33,7 @@ export const СustomsRepresentative = () => {
           <S.CustomTextContainer>
             <S.CustomerTitle>ТАМОЖЕННЫЙ ПРЕДСТАВИТЕЛЬ</S.CustomerTitle>
             <S.AboutDescription>
-              Наша команда обеспечит профессиональное оформление физических лиц,
+              Наша команда обеспечит профессиональное оформление юридическим лицам и физизическим лицам,
               таможенное оформление грузов и проведение таможенного досмотра.
               Доверьте нам заботу о вашем таможенном представительстве, и вы
               получите надежного партнера с опытом и качественным сервисом.
@@ -41,16 +41,16 @@ export const СustomsRepresentative = () => {
             <S.LineTextContainer>
               <S.Line src={line}></S.Line>
               <S.LineTextDescription>
-                Таможенное оформление
+                Таможенное оформление юридических лиц и физических лиц 
               </S.LineTextDescription>
             </S.LineTextContainer>
 
-            <S.LineTextContainer>
+            {/* <S.LineTextContainer>
               <S.Line src={line}></S.Line>
               <S.LineTextDescription>
-                Оформление физических лиц
+              и физических лиц 
               </S.LineTextDescription>
-            </S.LineTextContainer>
+            </S.LineTextContainer> */}
 
             <S.LineTextContainer>
               <S.Line src={line}></S.Line>
@@ -72,7 +72,7 @@ export const СustomsRepresentative = () => {
             </S.CustomBackDescription>
             <S.CustomBackDescription>
               Наша компания специализируется на работе с отправлениями
-              физических лиц и гарантирует быстрое прохождение таможенных служб.
+              физических лиц и гарантирует быстрое прохождение таможенных процедур.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
               <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>

@@ -13,6 +13,10 @@ export const StyledFormOverlay = {
       height: 780px;
     }
 
+    @media (max-width: 1400px) {
+    height: 720px;
+    }
+
     @media (max-width: 990px) {
       width: 340px;
       height: 561px;
@@ -28,6 +32,9 @@ export const StyledFormOverlay = {
     flex-direction: column;
     color: #b9a883;
 
+   @media (min-width: 900px) and (max-width: 1400px) {
+    height: 102px;
+    }
     @media (max-width: 990px) {
       height: 73px;
     }

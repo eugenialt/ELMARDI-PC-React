@@ -207,5 +207,10 @@ font-family: "Inria Serif", serif;
   font-style: normal; 
   font-size: 13px;
   font-weight: 400;
+`,
+
+LinkToInst: styled.a`
+  text-decoration: none;
+  color: inherit;
 `
 };

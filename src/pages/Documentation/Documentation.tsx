@@ -142,8 +142,6 @@ export const Documentation = () => {
             <S.CustomBackDescription>
             Статистическая декларация составляется и предоставляется в таможенный орган исключительно в электронном виде. Регистрация производится благодаря специальным программам и техническим средствам.
             </S.CustomBackDescription>
-            <S.CustomBackDescription>
-            Статистическая декларация должна быть предоставлена с 1-го по 10-е число месяца, следующего за отчетным, по одному и более фактам отгрузок (поставок) товаров .</S.CustomBackDescription>
             <S.CustomContainerIcon>
               <S.CustomerButtonWhite  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
               <S.WrapperIcon>
