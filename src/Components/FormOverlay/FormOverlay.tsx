@@ -68,10 +68,16 @@ export const FormOverlay = () => {
     setChecked(false); // Сбрасываем чекбокс
     setSelectedOption("Выберите услугу"); // Сбрасываем dropdown
   
-    // Перезагружаем страницу
-    window.location.reload();
+    // Прокручиваем страницу к началу
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth", // Плавная прокрутка
+    });
   
- 
+    // Перезагружаем страницу через небольшой таймаут, чтобы скролл успел выполниться
+    setTimeout(() => {
+      window.location.reload();
+    }, 700); // 500ms задержка перед перезагрузкой
   };
 
   return (

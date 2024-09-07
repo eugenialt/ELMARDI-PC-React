@@ -3,10 +3,11 @@ export const StyledFormOverlay = {
   // FormButton
 
   FormContainer: styled.div`
-    position: relative;
-    background: white;
-    width: 627px;
-    height: 860px;
+   position: relative;
+  background: white;
+  width: 627px;
+  height: 860px;
+  overflow-y: auto;
 
     @media (max-width: 1499px) {
       height: 740px;

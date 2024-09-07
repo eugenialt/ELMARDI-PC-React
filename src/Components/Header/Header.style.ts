@@ -223,7 +223,6 @@ export const StyledHeader = {
     right: 0;
     bottom: 0;
  
-    backdrop-filter: blur(1px); /* Размытие фона */
     z-index: -1;
   } 
     @media (max-width: 1024px) {

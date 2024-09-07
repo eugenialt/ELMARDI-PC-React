@@ -204,7 +204,7 @@ export const Home = () => {
 
               <S.HeaderLine ></S.HeaderLine>
               <S.FooterDescriptionNum>+375 44 535-00-52</S.FooterDescriptionNum>
-          <S.FooterButtonMenu>ЗАКАЗАТЬ ЗВОНОК</S.FooterButtonMenu>
+          <S.FooterButtonMenu onClick={handleButtonClick}>ЗАКАЗАТЬ ЗВОНОК</S.FooterButtonMenu>
 
             </S.HeaderDropdown>
           </S.Overlay>

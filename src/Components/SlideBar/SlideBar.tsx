@@ -6,6 +6,8 @@ import side3 from "../../assets/slide-3.svg";
 import img1 from "../../assets/home/img1.svg";
 import img2 from "../../assets/home/img2.svg";
 import img3 from "../../assets/home/img3.svg";
+import img4 from "../../assets/home/img4.svg";
+// import side4 from "../../assets/home/slide4.svg";
 import { useNavigate } from "react-router-dom";
 
 export const SlideBar = () => {
@@ -18,7 +20,7 @@ export const SlideBar = () => {
     const handleResize = () => {
       const smallScreen = window.innerWidth <= 1024;
       setIsSmallScreen(smallScreen);
-      setImages(smallScreen ? [img1, img2, img3] : [side1, side2, side3]);
+      setImages(smallScreen ? [img1, img2, img3, img4] : [side1, side2, side3]);
     };
 
     window.addEventListener('resize', handleResize);
