@@ -139,10 +139,10 @@ export const StyledHome = {
   `,
 
   HomeButton: styled.button`
-    background-color: rgba(250, 250, 250, 0.3);
-    backdrop-filter: blur(3px);
+    background-color: rgba(250, 250, 250, 0.0);
+    backdrop-filter: blur(10px);
     border: solid 1px #fafafa;
-    color: #202e42;
+    color: white;
     cursor: pointer;
     padding: 13px 51px;
     font-size: 25px;

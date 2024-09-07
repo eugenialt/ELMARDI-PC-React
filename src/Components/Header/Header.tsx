@@ -45,8 +45,8 @@ export const Header: React.FC = () => {
 
   // Установка стилей в зависимости от страницы
   const textColor = isHomePage ? "#fff" : "#202E42";
-  const buttonTextColor = isHomePage ? "#202E42" : "#fff";
-  const buttonBackgroundColor = isHomePage ? "#fff" : "#202E42";
+  const buttonTextColor = isHomePage ? "#fff" : "#fff";
+  const buttonBackgroundColor = isHomePage ? "rgba(250, 250, 250, 0.0)" : "#202E42";
   const lineColor = isHomePage ? "#fff" : "#202E42"; // Цвет линии
 
   return (

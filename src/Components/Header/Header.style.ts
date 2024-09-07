@@ -208,7 +208,7 @@ export const StyledHeader = {
   HeaderButton: styled.button<HeaderButtonProps>`
     background-color: ${({ bgColor }) => bgColor || '#fafafa'};
     color: ${({ textColor }) => textColor || '#202e42'};
-    border: none;
+    border: 1px solid #fff;
     cursor: pointer;
     padding: 10px 20px;
     font-weight: 500;
