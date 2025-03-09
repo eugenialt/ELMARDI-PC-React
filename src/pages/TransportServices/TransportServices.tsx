@@ -4,8 +4,7 @@ import foto1 from "../../assets/Transport/foto2.svg";
 import email from "../../assets/about/inf-mail.svg";
 import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 import { useState } from "react";
-import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
-
+import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 
 export const TransportServices = () => {
   const [isFormVisible, setIsFormVisible] = useState(false);
@@ -14,22 +13,20 @@ export const TransportServices = () => {
     setIsFormVisible(true);
   };
 
-  const handleOverlayClick = (event: React.MouseEvent) => {
-    // Проверяем, если клик был по оверлею, а не по форме
-    if (event.target === event.currentTarget) {
-      setIsFormVisible(false);
-    }
-  };
   return (
     <>
       <S.CustomSection>
         <S.CustomContainer>
           <S.AboutLogo src={logo}></S.AboutLogo>
-          <S.AboutLittleLogo src={litleLogo} ></S.AboutLittleLogo>
+          <S.AboutLittleLogo src={litleLogo}></S.AboutLittleLogo>
           <S.CustomTextContainer>
             <S.CustomerTitle>ТРАНСПОРТНЫЕ УСЛУГИ </S.CustomerTitle>
             <S.AboutDescription>
-            За долгие годы работы в сфере международных перевозок, наша компания наработала неоценимый опыт и репутацию на рынке как надежного и честного партнера в этой сфере. Нам доверяют как владельцы грузов, так и владельцы транспортно-экспедиционных компаний не только в Республике Беларусь, но и в других странах.
+              За долгие годы работы в сфере международных перевозок, наша
+              компания наработала неоценимый опыт и репутацию на рынке как
+              надежного и честного партнера в этой сфере. Нам доверяют как
+              владельцы грузов, так и владельцы транспортно-экспедиционных
+              компаний не только в Республике Беларусь, но и в других странах.
             </S.AboutDescription>
           </S.CustomTextContainer>
         </S.CustomContainer>
@@ -41,21 +38,32 @@ export const TransportServices = () => {
           <S.AboutBlockIconTransport></S.AboutBlockIconTransport>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
-            Мы готовы принять Вашу заявку в удобном для Вас виде и формате данных.
+              Мы готовы принять Вашу заявку в удобном для Вас виде и формате
+              данных.
             </S.CustomBackDescription>
             <S.CustomBackDescription>
-            — Мы организуем доставку Вашего груза до места погрузки/разгрузки по наиболее оптимальному маршруту.
+              — Мы организуем доставку Вашего груза до места погрузки/разгрузки
+              по наиболее оптимальному маршруту.
             </S.CustomBackDescription>
             <S.CustomBackDescription>
-            — По мере необходимости машины могут сопровождаться нашими специалистами по погрузочно-разгрузочным работам.
+              — По мере необходимости машины могут сопровождаться нашими
+              специалистами по погрузочно-разгрузочным работам.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButton onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton onClick={handleButtonClick}>
+                КОНСУЛЬТАЦИЯ
+              </S.CustomerButton>
+              {isFormVisible && (
+                <BitrixForm
+                  isVisible={isFormVisible}
+                  onClose={() => setIsFormVisible(false)}
+                />
+              )}
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                  taim-plus@tut.by
+                    taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -64,10 +72,11 @@ export const TransportServices = () => {
           </S.CustomTextContainer>
         </S.CustomContainer>
         {isFormVisible && (
-             <S.FormOverlay onClick={handleOverlayClick}>
-        <FormOverlay />
-        </S.FormOverlay>
-      )}
+          <BitrixForm
+            isVisible={isFormVisible}
+            onClose={() => setIsFormVisible(false)}
+          />
+        )}
       </S.CustomSectionBack>
     </>
   );

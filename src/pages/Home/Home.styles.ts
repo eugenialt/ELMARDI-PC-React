@@ -99,18 +99,23 @@ export const StyledHome = {
     }
   `,
   HomeSubtitle: styled.div`
-    font-size: 33px;
-    padding: 0px 0 15px 0;
-    line-height: 1.5;
-    @media (max-width: 980px) {
-      font-size: 18px;
-    }
+  font-size: 33px;
+  padding: 0px 0 15px 0;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto; 
 
-    @media (max-width: 400px) {
-      font-size: 15px;
-      font-weight: 200;
-    }
-  `,
+  @media (max-width: 980px) {
+    font-size: 18px;
+    max-width: 400px;
+  }
+
+  @media (max-width: 400px) {
+    font-size: 15px;
+    font-weight: 200;
+  }
+`
+,
   HomeDescription: styled.div`
     font-size: 24px;
     max-width: 43rem;

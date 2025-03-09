@@ -9,7 +9,7 @@ import foto3 from "../../assets/DocumentsPage/foto3.svg";
 import foto4 from "../../assets/DocumentsPage/foto4.svg";
 import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 import { useState } from "react";
-import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
+import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 
 export const Documentation = () => {
   const [isFormVisible, setIsFormVisible] = useState(false);
@@ -18,18 +18,12 @@ export const Documentation = () => {
     setIsFormVisible(true);
   };
 
-  const handleOverlayClick = (event: React.MouseEvent) => {
-    // Проверяем, если клик был по оверлею, а не по форме
-    if (event.target === event.currentTarget) {
-      setIsFormVisible(false);
-    }
-  };
   return (
     <>
       <S.CustomSection>
         <S.CustomContainer>
           <S.AboutLogo src={logo}></S.AboutLogo>
-          <S.AboutLittleLogo src={litleLogo} ></S.AboutLittleLogo>
+          <S.AboutLittleLogo src={litleLogo}></S.AboutLittleLogo>
           <S.CustomTextContainer>
             <S.CustomerTitle>ДОКУМЕНТАЦИИ</S.CustomerTitle>
             <S.AboutDescription>
@@ -54,9 +48,10 @@ export const Documentation = () => {
 
             <S.LineTextContainer>
               <S.Line src={line}></S.Line>
-              <S.LineTextDescription>Статистическое декларирование</S.LineTextDescription>
+              <S.LineTextDescription>
+                Статистическое декларирование
+              </S.LineTextDescription>
             </S.LineTextContainer>
-
           </S.CustomTextContainer>
         </S.CustomContainer>
       </S.CustomSection>
@@ -67,16 +62,28 @@ export const Documentation = () => {
           <S.CustomImage src={foto1}></S.CustomImage>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
-            Добровольная сертификация в РБ становится все более популярной. Компании, прошедшие эту процедуру, получают значительные преимущества перед конкурентами, так как потребители больше доверяют товарам с документированным соответствием высоким стандартам.
+              Добровольная сертификация в РБ становится все более популярной.
+              Компании, прошедшие эту процедуру, получают значительные
+              преимущества перед конкурентами, так как потребители больше
+              доверяют товарам с документированным соответствием высоким
+              стандартам.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton onClick={handleButtonClick}>
+                КОНСУЛЬТАЦИЯ
+              </S.CustomerButton>
+              {isFormVisible && (
+                <BitrixForm
+                  isVisible={isFormVisible}
+                  onClose={() => setIsFormVisible(false)}
+                />
+              )}
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                  taim-plus@tut.by
-                 </S.AboutBlockDescription>
+                    taim-plus@tut.by
+                  </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
@@ -91,15 +98,26 @@ export const Documentation = () => {
         <S.CustomContainer>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
-            Аутсорсинг ВЭД позволяет компаниям сосредоточиться на основной деятельности, а специалисты по ВЭД берут на себя работу по таможенному оформлению, логистике, подготовке документов и другим аспектам внешнеэкономической деятельности.
+              Аутсорсинг ВЭД позволяет компаниям сосредоточиться на основной
+              деятельности, а специалисты по ВЭД берут на себя работу по
+              таможенному оформлению, логистике, подготовке документов и другим
+              аспектам внешнеэкономической деятельности.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButtonWhite onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
+              <S.CustomerButtonWhite onClick={handleButtonClick}>
+                КОНСУЛЬТАЦИЯ
+              </S.CustomerButtonWhite>
+              {isFormVisible && (
+                <BitrixForm
+                  isVisible={isFormVisible}
+                  onClose={() => setIsFormVisible(false)}
+                />
+              )}
               <S.WrapperIcon>
-              <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
+                <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                  taim-plus@tut.by
+                    taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -116,15 +134,28 @@ export const Documentation = () => {
           <S.CustomImage src={foto3}></S.CustomImage>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
-            Утилизационный сбор действует в Республике Беларусь с 1 марта 2014 года, был введен Указом Президента РБ от 04 февраля 2014 года №64 . После того, как гражданин или юридическое лицо, привез транспортное средство, до того как он поставит его на учет нужно в обязательном порядке уплатить утилизационный сбор и провести оформление всех необходимых документов в таможенных органах.
+              Утилизационный сбор действует в Республике Беларусь с 1 марта 2014
+              года, был введен Указом Президента РБ от 04 февраля 2014 года №64
+              . После того, как гражданин или юридическое лицо, привез
+              транспортное средство, до того как он поставит его на учет нужно в
+              обязательном порядке уплатить утилизационный сбор и провести
+              оформление всех необходимых документов в таможенных органах.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton onClick={handleButtonClick}>
+                КОНСУЛЬТАЦИЯ
+              </S.CustomerButton>
+              {isFormVisible && (
+                <BitrixForm
+                  isVisible={isFormVisible}
+                  onClose={() => setIsFormVisible(false)}
+                />
+              )}
               <S.WrapperIcon>
-              <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
+                <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                  taim-plus@tut.by
+                    taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -140,15 +171,26 @@ export const Documentation = () => {
           <S.CustomImagelittle src={foto4}></S.CustomImagelittle>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
-            Статистическая декларация составляется и предоставляется в таможенный орган исключительно в электронном виде. Регистрация производится благодаря специальным программам и техническим средствам.
+              Статистическая декларация составляется и предоставляется в
+              таможенный орган исключительно в электронном виде. Регистрация
+              производится благодаря специальным программам и техническим
+              средствам.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButtonWhite  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
+              <S.CustomerButtonWhite onClick={handleButtonClick}>
+                КОНСУЛЬТАЦИЯ
+              </S.CustomerButtonWhite>
+              {isFormVisible && (
+                <BitrixForm
+                  isVisible={isFormVisible}
+                  onClose={() => setIsFormVisible(false)}
+                />
+              )}
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                  taim-plus@tut.by
+                    taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -158,10 +200,11 @@ export const Documentation = () => {
           <S.CustomImageLast src={foto4}></S.CustomImageLast>
         </S.CustomContainer>
         {isFormVisible && (
-             <S.FormOverlay onClick={handleOverlayClick}>
-        <FormOverlay />
-        </S.FormOverlay>
-      )}
+          <BitrixForm
+            isVisible={isFormVisible}
+            onClose={() => setIsFormVisible(false)}
+          />
+        )}
       </S.CustomSectionBackWhite>
     </>
   );

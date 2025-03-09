@@ -5,9 +5,8 @@ import inst from "../../assets/footer/inst.svg";
 import place from "../../assets/footer/place.svg";
 import home from "../../assets/footer/home.svg";
 import { useNavigate } from "react-router";
-import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
+import { BitrixForm } from "../BitrixComponent/Bitrix";
 import { useState } from "react";
-// import LS from "../../assets/LS/LS.svg";
 export const Footer = () => {
   const navigate = useNavigate();
   const [isFormVisible, setIsFormVisible] = useState(false);
@@ -16,15 +15,8 @@ export const Footer = () => {
     setIsFormVisible(true);
   };
 
-  const handleOverlayClick = (event: React.MouseEvent) => {
-    // Проверяем, если клик был по оверлею, а не по форме
-    if (event.target === event.currentTarget) {
-      setIsFormVisible(false);
-    }
-  };
-
   const handleHomeClick = () => {
-    navigate("/"); // Переключение на домашнюю страницу
+    navigate("/");
     window.scrollTo({
       top: 0,
       behavior: "smooth",
@@ -69,7 +61,6 @@ export const Footer = () => {
         <S.FooterContainer>
           <S.ContainerLogo>
             <S.FooterLogo onClick={handleHomeClick} src={logo} />
-            <S.TextToLogo>ELMARDI</S.TextToLogo>
           </S.ContainerLogo>
           <S.FooterBlock>
             <S.FooterTitle>Услуги</S.FooterTitle>
@@ -97,7 +88,6 @@ export const Footer = () => {
             <S.IconTextWrapper>
               <S.IconInstagram src={inst}></S.IconInstagram>
               <S.FooterDescription>
-                
                 <S.LinkToInst
                   href="https://www.instagram.com/elmardi.by"
                   target="_blank"
@@ -129,12 +119,12 @@ export const Footer = () => {
         </S.FooterContainer>
       </S.Container>
       {isFormVisible && (
-        <S.FormOverlay onClick={handleOverlayClick}>
-          <FormOverlay />
-        </S.FormOverlay>
+        <BitrixForm
+          isVisible={isFormVisible}
+          onClose={() => setIsFormVisible(false)}
+        />
       )}
       <S.FooterFlexContainer>
-        {/* <S.ImageLS src={LS}></S.ImageLS> */}
         <S.FooterTextContainer>© made by Lensi Studio</S.FooterTextContainer>
       </S.FooterFlexContainer>
     </S.Footer>

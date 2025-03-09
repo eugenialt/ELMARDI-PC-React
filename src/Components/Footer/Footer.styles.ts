@@ -1,4 +1,3 @@
-
 import styled from "styled-components";
 import logoLitle from "../../assets/headerLogo.svg";
 
@@ -9,7 +8,7 @@ export const StyledFooter = {
     flex-direction: column;
     align-items: center;
     color: #202e42;
-    padding: 45px 163px;
+    padding: 45px 110px;
 
     @media (max-width: 980px) {
       padding: 36px 25px;
@@ -21,22 +20,25 @@ export const StyledFooter = {
     flex-direction: column;
     width: 100%;
   `,
-
   FooterContainer: styled.div`
-    position: relative;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
     width: 100%;
 
     @media (max-width: 980px) {
       align-items: flex-start;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
     }
 
-    @media (min-width: 1000px)  {
+    @media (min-width: 1000px) {
       align-items: center;
-      justify-content: space-around;
-       flex-direction: row;
       justify-content: space-between;
+      flex-direction: row;
     }
 
     @media (min-width: 1999px) {
@@ -58,6 +60,7 @@ export const StyledFooter = {
   `,
 
   ContainerLogo: styled.div`
+    margin-right: 30px;
     @media (max-width: 600px) {
       display: flex;
       justify-content: center;
@@ -81,18 +84,20 @@ export const StyledFooter = {
   FooterBlock: styled.div`
     display: flex;
     flex-direction: column;
+    flex: 1; // Равномерное распределение ширины блоков
+    align-items: flex-start;
 
     @media (max-width: 980px) {
       padding: 18px 65px;
     }
 
-     @media (max-width: 400px) {
-    padding: 18px 40px;
+    @media (max-width: 400px) {
+      padding: 18px 40px;
     }
   `,
 
   IconTextWrapper: styled.div`
-  gap:3px;
+    gap: 3px;
     display: flex;
     align-items: center;
   `,
@@ -108,10 +113,10 @@ export const StyledFooter = {
   `,
 
   ContainerFooterDescription: styled.div`
-      width: 60%;
-  @media (max-width: 980px) {
-    width: 100%;
-  }
+    width: 60%;
+    @media (max-width: 980px) {
+      width: 100%;
+    }
   `,
 
   FooterDescription: styled.div`
@@ -133,7 +138,7 @@ export const StyledFooter = {
   FooterButton: styled.button`
     background-color: #202e42;
     color: white;
-        border: none;
+    border: none;
     cursor: pointer;
     padding: 10px 20px;
     font-size: 18px;
@@ -142,7 +147,7 @@ export const StyledFooter = {
     margin-top: 7px;
 
     @media (max-width: 980px) {
-    display: none;
+      display: none;
       width: 95px;
       height: 19px;
       font-size: 9px;
@@ -176,41 +181,41 @@ export const StyledFooter = {
       right: 0;
     }
   `,
-  
-  FormOverlay: styled.div`
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.5);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 1000;
-`,
 
-ImageLS: styled.img`
+  FormOverlay: styled.div`
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  `,
+
+  ImageLS: styled.img`
     width: 45px;
     height: 36px;
-  object-fit: cover;  
-`,
+    object-fit: cover;
+  `,
 
-FooterFlexContainer: styled.div`
-  display: flex;
-  align-items: center;
-  justify-content: center;
-`,
+  FooterFlexContainer: styled.div`
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  `,
 
-FooterTextContainer: styled.div`
-font-family: "Inria Serif", serif;
-  font-style: normal; 
-  font-size: 13px;
-  font-weight: 400;
-`,
+  FooterTextContainer: styled.div`
+    font-family: "Inria Serif", serif;
+    font-style: normal;
+    font-size: 13px;
+    font-weight: 400;
+  `,
 
-LinkToInst: styled.a`
-  text-decoration: none;
-  color: inherit;
-`
+  LinkToInst: styled.a`
+    text-decoration: none;
+    color: inherit;
+  `,
 };

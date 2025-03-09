@@ -13,12 +13,12 @@ import profBack3 from "../../assets/home/profBack3.svg";
 import menu from "../../assets/menu.svg";
 import { useNavigate } from "react-router-dom";
 import menuBurger from "../../assets/home/menuBurger.svg";
-import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
 import video from "../../assets/video/ELMARDI.mp4";
 import icon1 from "../../assets/home/icon1.svg";
 import icon2 from "../../assets/home/icon2.svg";
 import icon3 from "../../assets/home/icon3.svg";
 import icon4 from "../../assets/home/icon4.svg";
+import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 
 export const Home = () => {
   const navigate = useNavigate();
@@ -27,6 +27,10 @@ export const Home = () => {
     img2: img2,
     img3: img3,
   });
+  const [isFormVisible, setFormVisible] = useState(false);
+  const [menuVisible, setMenuVisible] = useState(false);
+  const menuRef = useRef<HTMLDivElement>(null);
+  const overlayRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const handleResize = () => {
@@ -44,20 +48,11 @@ export const Home = () => {
         });
       }
     };
-
-    // Initial check
     handleResize();
-
-    // Attach event listener
     window.addEventListener("resize", handleResize);
-
-    // Cleanup event listener
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  // const toggleMenu = () => {
-  //   setMenuVisible(!menuVisible);
-  // };
   const handleToCustomer = () => {
     navigate("/customer");
     window.scrollTo({
@@ -106,11 +101,6 @@ export const Home = () => {
     });
   };
 
-  const [menuVisible, setMenuVisible] = useState(false);
-
-  const menuRef = useRef<HTMLDivElement>(null);
-  const overlayRef = useRef<HTMLDivElement>(null);
-
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
       if (
@@ -122,7 +112,6 @@ export const Home = () => {
         setMenuVisible(false);
       }
     };
-
     document.addEventListener("mousedown", handleClickOutside);
 
     return () => {
@@ -130,23 +119,13 @@ export const Home = () => {
     };
   }, []);
 
-  const [isFormVisible, setIsFormVisible] = useState(false);
-
   const handleButtonClick = () => {
-    setIsFormVisible(true);
+    setFormVisible(true);
   };
 
-  const handleOverlayClick = (event: React.MouseEvent) => {
-    // Проверяем, если клик был по оверлею, а не по форме
-    if (event.target === event.currentTarget) {
-      setIsFormVisible(false);
-    }
-  };
-
-  
   return (
     <>
-      <Header/>
+      <Header />
       <S.Section>
         <S.HeaderMenu>
           <S.HeaderMenuButton
@@ -158,12 +137,12 @@ export const Home = () => {
           <S.Overlay isVisible={menuVisible} ref={overlayRef}>
             <S.HeaderDropdown isVisible={menuVisible} ref={menuRef}>
               <S.ContainerMenu>
-              <S.HeaderMenuButtonTwo
-            onClick={() => setMenuVisible(false)}
-            isActive={menuVisible}
-          >
-                <S.MenuBurger src={menuBurger}></S.MenuBurger>
-              </S.HeaderMenuButtonTwo>
+                <S.HeaderMenuButtonTwo
+                  onClick={() => setMenuVisible(false)}
+                  isActive={menuVisible}
+                >
+                  <S.MenuBurger src={menuBurger}></S.MenuBurger>
+                </S.HeaderMenuButtonTwo>
                 <S.MenuTitle>МЕНЮ</S.MenuTitle>
               </S.ContainerMenu>
               <S.HeaderDropdownItem onClick={handleServiceClick}>
@@ -179,21 +158,24 @@ export const Home = () => {
 
               <S.ContainerMenuIcon>
                 <S.FooterDescription onClick={handleToDocumentation}>
-                <S.HeaderIconDoc src={icon2}></S.HeaderIconDoc> {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
+                  <S.HeaderIconDoc src={icon2}></S.HeaderIconDoc>{" "}
+                  {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
                   Документации
                 </S.FooterDescription>
               </S.ContainerMenuIcon>
 
               <S.ContainerMenuIcon>
                 <S.FooterDescription onClick={handleHWarehouseClick}>
-                <S.HeaderIconServ src={icon3}></S.HeaderIconServ>  {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
+                  <S.HeaderIconServ src={icon3}></S.HeaderIconServ>{" "}
+                  {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
                   Складские услуги
                 </S.FooterDescription>
               </S.ContainerMenuIcon>
 
               <S.ContainerMenuIconPast>
                 <S.FooterDescription onClick={handleHTransportClick}>
-                <S.HeaderIconTrans src={icon4}></S.HeaderIconTrans>  {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
+                  <S.HeaderIconTrans src={icon4}></S.HeaderIconTrans>{" "}
+                  {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
                   Транспортные услуги
                 </S.FooterDescription>
               </S.ContainerMenuIconPast>
@@ -202,36 +184,47 @@ export const Home = () => {
                 О компании
               </S.HeaderDropdownItem>
 
-              <S.HeaderLine ></S.HeaderLine>
+              <S.HeaderLine></S.HeaderLine>
               <S.FooterDescriptionNum>+375 44 535-00-52</S.FooterDescriptionNum>
-          <S.FooterButtonMenu onClick={handleButtonClick}>ЗАКАЗАТЬ ЗВОНОК</S.FooterButtonMenu>
-
+              <S.FooterButtonMenu onClick={handleButtonClick}>
+                ЗАКАЗАТЬ ЗВОНОК
+              </S.FooterButtonMenu>
+              {isFormVisible && (
+                <BitrixForm
+                  isVisible={isFormVisible}
+                  onClose={() => setFormVisible(false)}
+                />
+              )}
             </S.HeaderDropdown>
           </S.Overlay>
         </S.HeaderMenu>
 
         <S.HomeContainer>
-        <S.Video autoPlay loop muted playsInline>
-      <source src={video} type="video/mp4" />
-      Your browser does not support the video tag.
-    </S.Video>
+          <S.Video autoPlay loop muted playsInline>
+            <source src={video} type="video/mp4" />
+            Your browser does not support the video tag.
+          </S.Video>
           <S.HomeBlock>
             <S.HomeTitle>ELMARDI</S.HomeTitle>
-            <S.HomeSubtitle>профессиональные таможенные услуги</S.HomeSubtitle>
+            <S.HomeSubtitle>
+              Профессиональная помощь в таможенном оформлении,складских и
+              транспортных услугах.
+            </S.HomeSubtitle>
             <S.HomeDescription>
-              Мы обеспечиваем надежное и эффективное решение всех вопросов,
-              связанных с таможенным оформлением товаров.
+              Работаем оперативно, надежно и с учетом всех требований
+              законодательства.
             </S.HomeDescription>
-            <S.HomeButton onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.HomeButton>
+            <S.HomeButton onClick={handleButtonClick}>
+              КОНСУЛЬТАЦИЯ
+            </S.HomeButton>
+            {isFormVisible && (
+              <BitrixForm
+                isVisible={isFormVisible}
+                onClose={() => setFormVisible(false)}
+              />
+            )}
             <S.HomeLine src={line}></S.HomeLine>
           </S.HomeBlock>
-
-          {isFormVisible && (
-             <S.FormOverlay onClick={handleOverlayClick}>
-        <FormOverlay />
-        </S.FormOverlay>
-      )}
-
         </S.HomeContainer>
       </S.Section>
 
@@ -266,11 +259,11 @@ export const Home = () => {
         <S.FlexContainer>
           <S.FlexItemImageTwo src={images.img2}></S.FlexItemImageTwo>
           <S.FlexItem>
-          <S.FLexLineBox>
-            <S.LineTextContainer>
-              <S.Line3 src={line3}></S.Line3>
-              <S.Title>ЭФФЕКТИВНОСТЬ</S.Title>
-            </S.LineTextContainer>
+            <S.FLexLineBox>
+              <S.LineTextContainer>
+                <S.Line3 src={line3}></S.Line3>
+                <S.Title>ЭФФЕКТИВНОСТЬ</S.Title>
+              </S.LineTextContainer>
             </S.FLexLineBox>
             <S.PunktDescription>
               Снижение нагрузки на бухгалтера и отдел кадров
@@ -296,8 +289,11 @@ export const Home = () => {
               Снижение затрат по выплате заработной платы
             </S.PunktDescription>
             <S.PunktDescription>
-            Оптимизация процессов и эффективности            </S.PunktDescription>
-            <S.PunktDescription>Отсутсвие выплат сторонним организациям и лицензионных сборов</S.PunktDescription>
+              Оптимизация процессов и эффективности{" "}
+            </S.PunktDescription>
+            <S.PunktDescription>
+              Отсутсвие выплат сторонним организациям и лицензионных сборов
+            </S.PunktDescription>
           </S.FlexItem>
           <S.FlexItemImage src={images.img3}></S.FlexItemImage>
         </S.FlexContainer>
@@ -309,7 +305,9 @@ export const Home = () => {
           <S.ChoiseTitle>
             ТАМОЖЕННЫЕ УСЛУГИ С ИННОВАЦИОННЫМ ПОДХОДОМ
           </S.ChoiseTitle>
-          <S.ChoiseButton onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.ChoiseButton>
+          <S.ChoiseButton onClick={handleButtonClick}>
+            КОНСУЛЬТАЦИЯ
+          </S.ChoiseButton>
         </S.ContainerChoice>
       </S.SectionChoise>
     </>

@@ -8,7 +8,7 @@ import foto3 from "../../assets/CustomerSection/foto3.svg";
 import logo from "../../assets/about/logo.svg";
 import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 import { useState } from "react";
-import { FormOverlay } from "../../Components/FormOverlay/FormOverlay";
+import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 
 export const СustomsRepresentative = () => {
   const [isFormVisible, setIsFormVisible] = useState(false);
@@ -17,40 +17,28 @@ export const СustomsRepresentative = () => {
     setIsFormVisible(true);
   };
 
-  const handleOverlayClick = (event: React.MouseEvent) => {
-    // Проверяем, если клик был по оверлею, а не по форме
-    if (event.target === event.currentTarget) {
-      setIsFormVisible(false);
-    }
-  };
-
   return (
     <>
       <S.CustomSection>
         <S.CustomContainer>
           <S.AboutLogo src={logo}></S.AboutLogo>
-          <S.AboutLittleLogo src={litleLogo} ></S.AboutLittleLogo>
+          <S.AboutLittleLogo src={litleLogo}></S.AboutLittleLogo>
           <S.CustomTextContainer>
             <S.CustomerTitle>ТАМОЖЕННЫЙ ПРЕДСТАВИТЕЛЬ</S.CustomerTitle>
             <S.AboutDescription>
-              Наша команда обеспечит профессиональное оформление юридическим лицам и физизическим лицам,
-              таможенное оформление грузов и проведение таможенного досмотра.
-              Доверьте нам заботу о вашем таможенном представительстве, и вы
-              получите надежного партнера с опытом и качественным сервисом.
+              Наша команда обеспечит профессиональное оформление юридическим
+              лицам и физизическим лицам, таможенное оформление грузов и
+              проведение таможенного досмотра. Доверьте нам заботу о вашем
+              таможенном представительстве, и вы получите надежного партнера с
+              опытом и качественным сервисом.
             </S.AboutDescription>
             <S.LineTextContainer>
               <S.Line src={line}></S.Line>
               <S.LineTextDescription>
-              Оформление юридических и физических лиц
+                Оформление юридических и физических лиц
               </S.LineTextDescription>
             </S.LineTextContainer>
 
-            {/* <S.LineTextContainer>
-              <S.Line src={line}></S.Line>
-              <S.LineTextDescriptionOff>
-              Таможенное оформление юридических и физических лиц 
-              </S.LineTextDescriptionOff>
-            </S.LineTextContainer> */}
             <S.LineTextContainer>
               <S.Line src={line}></S.Line>
               <S.LineTextDescription>Таможенный досмтор</S.LineTextDescription>
@@ -71,10 +59,19 @@ export const СustomsRepresentative = () => {
             </S.CustomBackDescription>
             <S.CustomBackDescription>
               Наша компания специализируется на работе с отправлениями
-              физических лиц и гарантирует быстрое прохождение таможенных процедур.
+              физических лиц и гарантирует быстрое прохождение таможенных
+              процедур.
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton onClick={handleButtonClick}>
+                КОНСУЛЬТАЦИЯ
+              </S.CustomerButton>
+              {isFormVisible && (
+                <BitrixForm
+                  isVisible={isFormVisible}
+                  onClose={() => setIsFormVisible(false)}
+                />
+              )}
 
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
@@ -85,7 +82,6 @@ export const СustomsRepresentative = () => {
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
-
             </S.CustomContainerIcon>
           </S.CustomTextContainer>
         </S.CustomContainer>
@@ -94,7 +90,7 @@ export const СustomsRepresentative = () => {
       <S.CustomSectionBackWhite>
         <S.CustomTitle>ТАМОЖЕННОЕ ОФОРМЛЕНИЕ</S.CustomTitle>
         <S.CustomContainer>
-        <S.AboutBlockIconEmailblue></S.AboutBlockIconEmailblue>
+          <S.AboutBlockIconEmailblue></S.AboutBlockIconEmailblue>
           <S.CustomTextContainer>
             <S.CustomBackDescription>
               Таможенное оформление – это процедура по проверке и утверждению
@@ -104,12 +100,20 @@ export const СustomsRepresentative = () => {
               всех вопросов!
             </S.CustomBackDescription>
             <S.CustomContainerIcon>
-              <S.CustomerButtonWhite  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButtonWhite>
+              <S.CustomerButtonWhite onClick={handleButtonClick}>
+                КОНСУЛЬТАЦИЯ
+              </S.CustomerButtonWhite>
+              {isFormVisible && (
+                <BitrixForm
+                  isVisible={isFormVisible}
+                  onClose={() => setIsFormVisible(false)}
+                />
+              )}
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                  taim-plus@tut.by
+                    taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
@@ -129,7 +133,9 @@ export const СustomsRepresentative = () => {
               Таможенный досмотр – основная форма таможенного контроля, при
               которой проверяются товары, пересекающие таможенную границу.
             </S.CustomBackDescription>
-            <S.CustomBackDescriptionPunkt>Мы предлагаем:</S.CustomBackDescriptionPunkt>
+            <S.CustomBackDescriptionPunkt>
+              Мы предлагаем:
+            </S.CustomBackDescriptionPunkt>
             <S.CustomBackDescriptionPunkt>
               • Быстрое реагирование;
             </S.CustomBackDescriptionPunkt>
@@ -140,27 +146,28 @@ export const СustomsRepresentative = () => {
               • Открытый диалог с таможенными органами.
             </S.CustomBackDescriptionPunkt>
             <S.CustomContainerIcon>
-              <S.CustomerButton  onClick={handleButtonClick}>КОНСУЛЬТАЦИЯ</S.CustomerButton>
+              <S.CustomerButton onClick={handleButtonClick}>
+                КОНСУЛЬТАЦИЯ
+              </S.CustomerButton>
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
                   <S.AboutBlockDescription>
-                  taim-plus@tut.by
+                    taim-plus@tut.by
                   </S.AboutBlockDescription>
                   <S.TelefonNumber> +375(44)535-00-52</S.TelefonNumber>
                 </S.WrapperText>
               </S.WrapperIcon>
             </S.CustomContainerIcon>
           </S.CustomTextContainer>
-          
         </S.CustomContainer>
         {isFormVisible && (
-             <S.FormOverlay onClick={handleOverlayClick}>
-        <FormOverlay />
-        </S.FormOverlay>
-      )}
+          <BitrixForm
+            isVisible={isFormVisible}
+            onClose={() => setIsFormVisible(false)}
+          />
+        )}
       </S.CustomSectionBack>
-      
     </>
   );
 };
