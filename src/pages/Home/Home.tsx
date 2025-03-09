@@ -130,16 +130,16 @@ export const Home = () => {
         <S.HeaderMenu>
           <S.HeaderMenuButton
             onClick={() => setMenuVisible(true)}
-            isActive={menuVisible}
+            $isActive={menuVisible}
           >
             <S.IconMenu src={menu}></S.IconMenu>
           </S.HeaderMenuButton>
-          <S.Overlay isVisible={menuVisible} ref={overlayRef}>
-            <S.HeaderDropdown isVisible={menuVisible} ref={menuRef}>
+          <S.Overlay $isVisible={menuVisible} ref={overlayRef}>
+            <S.HeaderDropdown $isVisible={menuVisible} ref={menuRef}>
               <S.ContainerMenu>
                 <S.HeaderMenuButtonTwo
                   onClick={() => setMenuVisible(false)}
-                  isActive={menuVisible}
+                  $isActive={menuVisible}
                 >
                   <S.MenuBurger src={menuBurger}></S.MenuBurger>
                 </S.HeaderMenuButtonTwo>

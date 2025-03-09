@@ -7,7 +7,7 @@ import icon2 from "../../assets/home/icon2.svg";
 import icon3 from "../../assets/home/icon3.svg";
 import icon4 from "../../assets/home/icon4.svg";
 interface HeaderContainerProps {
-  textColor?: string;
+  $textColor?: string;
 }
 
 export const StyledHome = {
@@ -490,7 +490,7 @@ export const StyledHome = {
     display: none;
 
     @media (max-width: 1024px) {
-      color: ${({ textColor }) => textColor || "black"};
+      color: ${({ $textColor }) => $textColor || "black"};
       display: block;
       position: absolute;
       top: 10%;
@@ -539,7 +539,7 @@ export const StyledHome = {
     cursor: pointer;
   `,
 
-  HeaderMenuButton: styled.button<{ isActive: boolean }>`
+  HeaderMenuButton: styled.button<{ $isActive: boolean }>`
     background: none;
     color: #202e42;
     border: none;
@@ -549,7 +549,7 @@ export const StyledHome = {
     z-index: 1001;
   `,
 
-  HeaderMenuButtonTwo: styled.button<{ isActive: boolean }>`
+  HeaderMenuButtonTwo: styled.button<{ $isActive: boolean }>`
     background: none;
     color: #202e42;
     border: none;
@@ -558,8 +558,8 @@ export const StyledHome = {
     z-index: 1001;
   `,
 
-  Overlay: styled.div<{ isVisible: boolean }>`
-    display: ${({ isVisible }) => (isVisible ? "block" : "none")};
+  Overlay: styled.div<{ $isVisible: boolean }>`
+    display: ${({ $isVisible }) => ($isVisible ? "block" : "none")};
     position: fixed;
     top: 0;
     left: 0;
@@ -569,12 +569,12 @@ export const StyledHome = {
     z-index: 1000;
   `,
 
-  HeaderDropdown: styled.div<{ isVisible: boolean }>`
+  HeaderDropdown: styled.div<{ $isVisible: boolean }>`
     @media (max-width: 1024px) {
       position: fixed;
       top: -170%;
-      right: ${({ isVisible }) =>
-        isVisible ? "-40px" : "-300px"}; /* Начальное положение за экраном */
+      right: ${({ $isVisible }) =>
+        $isVisible ? "-40px" : "-300px"}; /* Начальное положение за экраном */
       width: 182px; /* Ширина меню */
       height: 3137px;
       background-color: #fff;
@@ -584,7 +584,7 @@ export const StyledHome = {
     }
 
     @media (max-width: 500px) {
-      right: ${({ isVisible }) => (isVisible ? "-5px" : "-300px")};
+      right: ${({ $isVisible }) => ($isVisible ? "-5px" : "-300px")};
     }
   `,
 

@@ -1,20 +1,20 @@
 import styled from "styled-components";
 
 interface HeaderContainerProps {
-  textColor?: string;
+  $textColor?: string;
 }
 
 interface NavItemProps {
-  isActive?: boolean;
+  $isActive?: boolean;
 }
 
 interface HeaderButtonProps {
-  textColor?: string;
-  bgColor?: string;
+  $textColor?: string;
+  $bgColor?: string;
 }
 
 interface HeaderLineProps {
-  lineColor?: string;
+  $lineColor?: string;
 }
 
 export const StyledHeader = {
@@ -29,10 +29,11 @@ export const StyledHeader = {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;`,
-  
+    gap: 10px;
+  `,
+
   HeaderContainer: styled.div<HeaderContainerProps>`
-    color: ${({ textColor }) => textColor || "black"};
+  color: ${({ $textColor }) => $textColor || "black"};
     position: absolute;
     top: 10%;
     left: 50%;
@@ -101,14 +102,13 @@ export const StyledHeader = {
     }
   `,
 
-   HeaderLine: styled.div<HeaderLineProps>`
+  HeaderLine: styled.div<HeaderLineProps>`
     width: 23rem;
     height: 1px;
-    background-color: ${({ lineColor }) => lineColor || '#fff'};
+    background-color: ${({ $lineColor }) => $lineColor || "#fff"};
 
     @media (max-width: 1440px) {
       display: none;
-      
     }
     @media (max-width: 1024px) {
       display: none;
@@ -128,8 +128,8 @@ export const StyledHeader = {
     cursor: pointer;
     position: relative;
 
-    ${({ isActive }) =>
-      isActive &&
+    ${({ $isActive }) =>
+      $isActive &&
       `
         &::after {
           content: "";
@@ -160,8 +160,8 @@ export const StyledHeader = {
     cursor: pointer;
     position: relative;
 
-    ${({ isActive }) =>
-      isActive &&
+    ${({ $isActive }) =>
+      $isActive &&
       `
         &::after {
           content: "";
@@ -206,25 +206,25 @@ export const StyledHeader = {
   `,
 
   HeaderButton: styled.button<HeaderButtonProps>`
-    background-color: ${({ bgColor }) => bgColor || '#fafafa'};
-    color: ${({ textColor }) => textColor || '#202e42'};
+    background-color: ${({ $bgColor }) => $bgColor || "#fafafa"};
+    color: ${({ $textColor }) => $textColor || "#202e42"};
     border: 1px solid #fff;
     cursor: pointer;
     padding: 10px 20px;
     font-weight: 500;
-     position: relative;
-  overflow: hidden; /* Для обрезки размытого фона */
-  
-  &::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
- 
-    z-index: -1;
-  } 
+    position: relative;
+    overflow: hidden; /* Для обрезки размытого фона */
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+
+      z-index: -1;
+    }
     @media (max-width: 1024px) {
       display: none;
     }
@@ -245,7 +245,7 @@ export const StyledHeader = {
     display: none; /* По умолчанию скрыть меню */
 
     @media (max-width: 1024px) {
-      color: ${({ textColor }) => textColor || "black"};
+      color: ${({ $textColor }) => $textColor || "black"};
       display: block;
       position: absolute;
       top: 10%;
@@ -297,16 +297,15 @@ export const StyledHeader = {
     }
   `,
   FormOverlay: styled.div`
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.5);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 1000;
-`,
-
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  `,
 };

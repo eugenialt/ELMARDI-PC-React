@@ -42,30 +42,30 @@ export const Header: React.FC = () => {
 
   return (
     <>
-      <S.HeaderContainer textColor={textColor}>
+      <S.HeaderContainer $textColor={textColor}>
         <S.ContainerLogo>
           <S.HeaderLogo src={currentLogo} onClick={() => navigate("/")} />
           <S.HeaderLogoText onClick={() => navigate("/")}>
             ELMARDI
           </S.HeaderLogoText>
         </S.ContainerLogo>
-        <S.HeaderLine lineColor={lineColor} />
+        <S.HeaderLine $lineColor={lineColor} />
         <S.HeaderServices
           onClick={handleServiceClick}
-          isActive={activeLink === "/services"}
+          $isActive={activeLink === "/services"}
         >
           Услуги
         </S.HeaderServices>
         <S.HeaderAbout
           onClick={handleAboutClick}
-          isActive={activeLink === "/about"}
+          $isActive={activeLink === "/about"}
         >
           О компании
         </S.HeaderAbout>
         <S.HeaderNumber>+375 44 535-00-52</S.HeaderNumber>
         <S.HeaderButton
-          textColor={buttonTextColor}
-          bgColor={buttonBackgroundColor}
+          $textColor={buttonTextColor}
+          $bgColor={buttonBackgroundColor}
           onClick={handleButtonClick}
         >
           ЗАКАЗАТЬ ЗВОНОК
