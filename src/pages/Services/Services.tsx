@@ -27,7 +27,6 @@ export const Services = () => {
   };
 
   const handleHTransportClick = () => {
-    document.body.style.overflow = "visible";
     window.scrollTo({ top: 0, behavior: 'smooth' });
     navigate("/transportservices");
   };
