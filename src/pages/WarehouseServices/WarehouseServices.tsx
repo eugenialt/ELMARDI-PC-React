@@ -8,8 +8,10 @@ import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 
 export const WarehouseServices = () => {
   useEffect(() => {
-    window.scrollTo(0, 1); // Перемещаем чуть вниз
-    window.scrollTo(0, 0); // Затем обратно вверх
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual"; // Отключаем авто-скролл
+    }
+    window.scrollTo(0, 0);
   }, []);
 
   const [isFormVisible, setIsFormVisible] = useState(false);
