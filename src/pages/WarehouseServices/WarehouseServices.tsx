@@ -11,8 +11,21 @@ export const WarehouseServices = () => {
     if ("scrollRestoration" in history) {
       history.scrollRestoration = "manual"; // Отключаем авто-скролл
     }
-    window.scrollTo(0, 0);
-  }, []);
+  
+    const scrollToTop = () => {
+      window.scrollTo(0, 0);
+    };
+  
+    // Ждем окончания загрузки всей страницы перед скроллом
+    setTimeout(scrollToTop, 200);
+  
+    // Добавляем обработчик при изменении видимости страницы
+    document.addEventListener("visibilitychange", scrollToTop);
+  
+    return () => {
+      document.removeEventListener("visibilitychange", scrollToTop);
+    };
+  }, []);  
 
   const [isFormVisible, setIsFormVisible] = useState(false);
 
