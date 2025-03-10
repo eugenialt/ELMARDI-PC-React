@@ -9,23 +9,32 @@ import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 export const WarehouseServices = () => {
   useEffect(() => {
     if ("scrollRestoration" in history) {
-      history.scrollRestoration = "manual"; // Отключаем авто-скролл
+      history.scrollRestoration = "manual"; // Отключаем авто-скролл браузера
     }
-  
+
     const scrollToTop = () => {
-      window.scrollTo(0, 0);
+      requestAnimationFrame(() => {
+        window.scrollTo(0, 0);
+      });
     };
-  
-    // Ждем окончания загрузки всей страницы перед скроллом
-    setTimeout(scrollToTop, 200);
-  
-    // Добавляем обработчик при изменении видимости страницы
-    document.addEventListener("visibilitychange", scrollToTop);
-  
+
+    // Повторяем прокрутку наверх с задержкой
+    setTimeout(scrollToTop, 100);
+    setTimeout(scrollToTop, 500);
+    setTimeout(scrollToTop, 1000);
+
+    // Принудительно скроллим при возвращении на вкладку
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === "visible") {
+        scrollToTop();
+      }
+    };
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+
     return () => {
-      document.removeEventListener("visibilitychange", scrollToTop);
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
     };
-  }, []);  
+  }, []);
 
   const [isFormVisible, setIsFormVisible] = useState(false);
 
