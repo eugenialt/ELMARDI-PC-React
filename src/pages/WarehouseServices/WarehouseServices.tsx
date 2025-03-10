@@ -3,10 +3,13 @@ import logo from "../../assets/about/logo.svg";
 import foto1 from "../../assets/Warehouse/foto1.svg";
 import email from "../../assets/about/inf-mail.svg";
 import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 
 export const WarehouseServices = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0); 
+  }, []);
   const [isFormVisible, setIsFormVisible] = useState(false);
 
   const handleButtonClick = () => {
