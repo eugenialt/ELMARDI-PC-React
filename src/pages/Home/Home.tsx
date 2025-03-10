@@ -23,7 +23,7 @@ import SEO from "../../SEO";
 import { keywords } from "../../Components/Keyworlds/Keyworlds";
 import { description } from "../../Components/Keyworlds/Keyworlds";
 import { HelmetProvider } from "react-helmet-async";
-import fone from "../../assets/video/photoNoVideo.png";
+import photoNoVideo from "../../assets/video/photoNoVideo.png";
 
 export const Home = () => {
   const navigate = useNavigate();
@@ -131,7 +131,7 @@ export const Home = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    const preloadImages = [line, fone];
+    const preloadImages = [line, photoNoVideo];
     preloadImages.forEach((src) => {
       const img = new Image();
       img.src = src;
@@ -247,7 +247,7 @@ export const Home = () => {
                   loop
                   muted
                   playsInline
-                  poster={fone}
+                  poster={photoNoVideo}                  
                   preload="auto"
                 >
                   <source src={video} type="video/mp4" />

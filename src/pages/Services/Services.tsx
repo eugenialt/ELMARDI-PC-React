@@ -1,6 +1,6 @@
 import { StyledServices as S } from "./Services.styles";
 import { Header } from "../../Components/Header/Header";
-import banner from "../../assets/services/banner1.png";
+import banner from "../../assets/services/banner.svg";
 // import tamozhnya from "../../assets/services/tamozhnya.svg";
 import tamozhnya from "../../assets/services/tam.svg";
 import dock from "../../assets/services/dock.svg";
