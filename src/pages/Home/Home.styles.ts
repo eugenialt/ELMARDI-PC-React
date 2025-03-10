@@ -731,6 +731,12 @@ export const StyledHome = {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    min-height: 100vh; /* Минимальная высота экрана */
+
+    @media (max-width: 768px) {
+      padding: 20px;
+      background-size: contain;
+    }
   `,
 
   SkeletonContainer: styled.div`
@@ -741,16 +747,31 @@ export const StyledHome = {
     height: 100vh;
     color: rgba(255, 255, 255, 0.6); /* Серый текст */
     text-align: center;
+
+    @media (max-width: 768px) {
+      height: auto;
+      padding: 20px;
+    }
   `,
 
   SkeletonTitle: styled(SkeletonBase)`
     font-size: 32px;
     margin-bottom: 16px;
+
+    @media (max-width: 768px) {
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
   `,
 
   SkeletonSubtitle: styled(SkeletonBase)`
     font-size: 20px;
     margin-bottom: 12px;
+
+    @media (max-width: 768px) {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
   `,
 
   SkeletonDescription: styled(SkeletonBase)`
@@ -758,5 +779,11 @@ export const StyledHome = {
     height: 16px;
     border-radius: 8px;
     margin-bottom: 12px;
+
+    @media (max-width: 768px) {
+      width: 250px;
+      height: 14px;
+      margin-bottom: 10px;
+    }
   `,
 };
