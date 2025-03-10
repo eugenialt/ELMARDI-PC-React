@@ -23,6 +23,7 @@ import SEO from "../../SEO";
 import { keywords } from "../../Components/Keyworlds/Keyworlds";
 import { description } from "../../Components/Keyworlds/Keyworlds";
 import { HelmetProvider } from "react-helmet-async";
+import fone from "../../assets/video/photoNoVideo.png";
 
 export const Home = () => {
   const navigate = useNavigate();
@@ -127,6 +128,23 @@ export const Home = () => {
     setFormVisible(true);
   };
 
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    const preloadImages = [line, fone];
+    preloadImages.forEach((src) => {
+      const img = new Image();
+      img.src = src;
+      img.onload = () => setIsLoading(false);
+    });
+  }, []);
+  useEffect(() => {
+    const video = document.querySelector("video");
+    if (video) {
+      video.oncanplaythrough = () => setIsLoading(false);
+    }
+  }, []);
+
   return (
     <>
     <HelmetProvider>
@@ -137,105 +155,126 @@ export const Home = () => {
         keywords={keywords} 
       />
       <S.Section>
-        <S.HeaderMenu>
-          <S.HeaderMenuButton
-            onClick={() => setMenuVisible(true)}
-            $isActive={menuVisible}
-          >
-            <S.IconMenu src={menu}></S.IconMenu>
-          </S.HeaderMenuButton>
-          <S.Overlay $isVisible={menuVisible} ref={overlayRef}>
-            <S.HeaderDropdown $isVisible={menuVisible} ref={menuRef}>
-              <S.ContainerMenu>
-                <S.HeaderMenuButtonTwo
-                  onClick={() => setMenuVisible(false)}
+      {isLoading ? (
+            <S.SectionSceleton>
+            <S.SkeletonContainer>
+              <S.SkeletonTitle>ELMARDI</S.SkeletonTitle>
+              <S.SkeletonSubtitle>Профессиональная помощь в таможенном оформлении, складских и
+              транспортных услугах.</S.SkeletonSubtitle>
+              <S.SkeletonDescription >Работаем оперативно, надежно и с учетом всех требований
+              законодательства.</S.SkeletonDescription>
+            </S.SkeletonContainer>
+            </S.SectionSceleton>
+          ) : (
+            <>
+              <S.HeaderMenu>
+                <S.HeaderMenuButton
+                  onClick={() => setMenuVisible(true)}
                   $isActive={menuVisible}
                 >
-                  <S.MenuBurger src={menuBurger}></S.MenuBurger>
-                </S.HeaderMenuButtonTwo>
-                <S.MenuTitle>МЕНЮ</S.MenuTitle>
-              </S.ContainerMenu>
-              <S.HeaderDropdownItem onClick={handleServiceClick}>
-                Услуги
-              </S.HeaderDropdownItem>
+                  <S.IconMenu src={menu}></S.IconMenu>
+                </S.HeaderMenuButton>
+                <S.Overlay $isVisible={menuVisible} ref={overlayRef}>
+                  <S.HeaderDropdown $isVisible={menuVisible} ref={menuRef}>
+                    <S.ContainerMenu>
+                      <S.HeaderMenuButtonTwo
+                        onClick={() => setMenuVisible(false)}
+                        $isActive={menuVisible}
+                      >
+                        <S.MenuBurger src={menuBurger}></S.MenuBurger>
+                      </S.HeaderMenuButtonTwo>
+                      <S.MenuTitle>МЕНЮ</S.MenuTitle>
+                    </S.ContainerMenu>
+                    <S.HeaderDropdownItem onClick={handleServiceClick}>
+                      Услуги
+                    </S.HeaderDropdownItem>
 
-              <S.ContainerMenuIcon>
-                <S.FooterDescription onClick={handleToCustomer}>
-                  <S.HeaderIcon src={icon1}></S.HeaderIcon>
-                  Таможенный представитель
-                </S.FooterDescription>
-              </S.ContainerMenuIcon>
+                    <S.ContainerMenuIcon>
+                      <S.FooterDescription onClick={handleToCustomer}>
+                        <S.HeaderIcon src={icon1}></S.HeaderIcon>
+                        Таможенный представитель
+                      </S.FooterDescription>
+                    </S.ContainerMenuIcon>
 
-              <S.ContainerMenuIcon>
-                <S.FooterDescription onClick={handleToDocumentation}>
-                  <S.HeaderIconDoc src={icon2}></S.HeaderIconDoc>{" "}
-                  {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
-                  Документации
-                </S.FooterDescription>
-              </S.ContainerMenuIcon>
+                    <S.ContainerMenuIcon>
+                      <S.FooterDescription onClick={handleToDocumentation}>
+                        <S.HeaderIconDoc src={icon2}></S.HeaderIconDoc>{" "}
+                        {/* <S.HeaderIcon src={icon2}> </S.HeaderIcon> */}
+                        Документации
+                      </S.FooterDescription>
+                    </S.ContainerMenuIcon>
 
-              <S.ContainerMenuIcon>
-                <S.FooterDescription onClick={handleHWarehouseClick}>
-                  <S.HeaderIconServ src={icon3}></S.HeaderIconServ>{" "}
-                  {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
-                  Складские услуги
-                </S.FooterDescription>
-              </S.ContainerMenuIcon>
+                    <S.ContainerMenuIcon>
+                      <S.FooterDescription onClick={handleHWarehouseClick}>
+                        <S.HeaderIconServ src={icon3}></S.HeaderIconServ>{" "}
+                        {/* <S.HeaderIcon src={icon3}> </S.HeaderIcon> */}
+                        Складские услуги
+                      </S.FooterDescription>
+                    </S.ContainerMenuIcon>
 
-              <S.ContainerMenuIconPast>
-                <S.FooterDescription onClick={handleHTransportClick}>
-                  <S.HeaderIconTrans src={icon4}></S.HeaderIconTrans>{" "}
-                  {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
-                  Транспортные услуги
-                </S.FooterDescription>
-              </S.ContainerMenuIconPast>
+                    <S.ContainerMenuIconPast>
+                      <S.FooterDescription onClick={handleHTransportClick}>
+                        <S.HeaderIconTrans src={icon4}></S.HeaderIconTrans>{" "}
+                        {/* <S.HeaderIcon src={icon4}> </S.HeaderIcon> */}
+                        Транспортные услуги
+                      </S.FooterDescription>
+                    </S.ContainerMenuIconPast>
 
-              <S.HeaderDropdownItem onClick={handleAboutClick}>
-                О компании
-              </S.HeaderDropdownItem>
+                    <S.HeaderDropdownItem onClick={handleAboutClick}>
+                      О компании
+                    </S.HeaderDropdownItem>
 
-              <S.HeaderLine></S.HeaderLine>
-              <S.FooterDescriptionNum>+375 44 535-00-52</S.FooterDescriptionNum>
-              <S.FooterButtonMenu onClick={handleButtonClick}>
-                ЗАКАЗАТЬ ЗВОНОК
-              </S.FooterButtonMenu>
-              {isFormVisible && (
-                <BitrixForm
-                  isVisible={isFormVisible}
-                  onClose={() => setFormVisible(false)}
-                />
-              )}
-            </S.HeaderDropdown>
-          </S.Overlay>
-        </S.HeaderMenu>
+                    <S.HeaderLine></S.HeaderLine>
+                    <S.FooterDescriptionNum>
+                      +375 44 535-00-52
+                    </S.FooterDescriptionNum>
+                    <S.FooterButtonMenu onClick={handleButtonClick}>
+                      ЗАКАЗАТЬ ЗВОНОК
+                    </S.FooterButtonMenu>
+                    {isFormVisible && (
+                      <BitrixForm
+                        isVisible={isFormVisible}
+                        onClose={() => setFormVisible(false)}
+                      />
+                    )}
+                  </S.HeaderDropdown>
+                </S.Overlay>
+              </S.HeaderMenu>
 
-        <S.HomeContainer>
-          <S.Video autoPlay loop muted playsInline>
-            <source src={video} type="video/mp4" />
-            Your browser does not support the video tag.
-          </S.Video>
-          <S.HomeBlock>
-            <S.HomeTitle>ELMARDI</S.HomeTitle>
-            <S.HomeSubtitle>
-              Профессиональная помощь в таможенном оформлении,складских и
-              транспортных услугах.
-            </S.HomeSubtitle>
-            <S.HomeDescription>
-              Работаем оперативно, надежно и с учетом всех требований
-              законодательства.
-            </S.HomeDescription>
-            <S.HomeButton onClick={handleButtonClick}>
-              КОНСУЛЬТАЦИЯ
-            </S.HomeButton>
-            {isFormVisible && (
-              <BitrixForm
-                isVisible={isFormVisible}
-                onClose={() => setFormVisible(false)}
-              />
-            )}
-            <S.HomeLine src={line}></S.HomeLine>
-          </S.HomeBlock>
-        </S.HomeContainer>
+              <S.HomeContainer>
+                <S.Video
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  poster={fone}
+                  preload="auto"
+                >
+                  <source src={video} type="video/mp4" />
+                  <source src={video} type="video/webm" />
+                  <source src={video} type="video/ogg" />
+                  Your browser does not support the video tag.
+                </S.Video>
+
+                <S.HomeBlock>
+                  <S.HomeTitle>ELMARDI</S.HomeTitle>
+                  <S.HomeSubtitle>
+                    Профессиональная помощь в таможенном оформлении, складских и
+                    транспортных услугах.
+                  </S.HomeSubtitle>
+                  <S.HomeDescription>
+                    Работаем оперативно, надежно и с учетом всех требований
+                    законодательства.
+                  </S.HomeDescription>
+                  <S.HomeButton onClick={handleButtonClick}>
+                    КОНСУЛЬТАЦИЯ
+                  </S.HomeButton>
+
+                  <S.HomeLine src={line}></S.HomeLine>
+                </S.HomeBlock>
+              </S.HomeContainer>
+            </>
+          )}
       </S.Section>
 
       <S.SectionContainer>

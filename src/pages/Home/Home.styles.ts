@@ -1,14 +1,26 @@
-import styled from "styled-components";
-// import homeBackground from "../../assets/HomeBackground.png";
+import styled, { keyframes } from "styled-components";
 import section3 from "../../assets/section3/block.svg";
 import fon from "../../assets/section4/fon.svg";
 import icon1 from "../../assets/home/icon1.svg";
 import icon2 from "../../assets/home/icon2.svg";
 import icon3 from "../../assets/home/icon3.svg";
 import icon4 from "../../assets/home/icon4.svg";
+
 interface HeaderContainerProps {
   $textColor?: string;
 }
+
+const shimmer = keyframes`
+0% { background-position: -200px 0; }
+100% { background-position: 200px 0; }
+`;
+
+const SkeletonBase = styled.div`
+  background: linear-gradient(90deg, #eee 25%, #f5f5f5 50%, #eee 75%);
+  background-size: 200px 100%;
+  animation: ${shimmer} 1.2s infinite linear;
+  border-radius: 8px;
+`;
 
 export const StyledHome = {
   Section: styled.section`
@@ -99,23 +111,22 @@ export const StyledHome = {
     }
   `,
   HomeSubtitle: styled.div`
-  font-size: 33px;
-  padding: 0px 0 15px 0;
-  text-align: center;
-  max-width: 800px;
-  margin: 0 auto; 
+    font-size: 33px;
+    padding: 0px 0 15px 0;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
 
-  @media (max-width: 980px) {
-    font-size: 18px;
-    max-width: 400px;
-  }
+    @media (max-width: 980px) {
+      font-size: 18px;
+      max-width: 400px;
+    }
 
-  @media (max-width: 400px) {
-    font-size: 15px;
-    font-weight: 200;
-  }
-`
-,
+    @media (max-width: 400px) {
+      font-size: 15px;
+      font-weight: 200;
+    }
+  `,
   HomeDescription: styled.div`
     font-size: 24px;
     max-width: 43rem;
@@ -144,7 +155,7 @@ export const StyledHome = {
   `,
 
   HomeButton: styled.button`
-    background-color: rgba(250, 250, 250, 0.0);
+    background-color: rgba(250, 250, 250, 0);
     backdrop-filter: blur(10px);
     border: solid 1px #fafafa;
     color: white;
@@ -152,7 +163,7 @@ export const StyledHome = {
     padding: 13px 51px;
     font-size: 25px;
     font-weight: 900;
-      -webkit-backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
 
     @media (max-width: 1441px) {
       margin-bottom: 93px;
@@ -244,7 +255,7 @@ export const StyledHome = {
     margin: 0 auto;
 
     @media (min-width: 1600px) and (max-width: 1999px) {
-    padding: 51px 307px;
+      padding: 51px 307px;
     }
 
     @media (max-width: 990px) {
@@ -328,7 +339,7 @@ export const StyledHome = {
     }
 
     @media (min-width: 1600px) and (max-width: 1999px) {
-    width: 86%;
+      width: 86%;
     }
 
     @media (max-width: 1100px) {
@@ -708,5 +719,44 @@ export const StyledHome = {
     justify-content: center;
     align-items: center;
     z-index: 1000;
+  `,
+
+  // Sceletons
+  SectionSceleton: styled.section`
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(${fon});
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  `,
+
+  SkeletonContainer: styled.div`
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    color: rgba(255, 255, 255, 0.6); /* Серый текст */
+    text-align: center;
+  `,
+
+  SkeletonTitle: styled(SkeletonBase)`
+    font-size: 32px;
+    margin-bottom: 16px;
+  `,
+
+  SkeletonSubtitle: styled(SkeletonBase)`
+    font-size: 20px;
+    margin-bottom: 12px;
+  `,
+
+  SkeletonDescription: styled(SkeletonBase)`
+    width: 300px;
+    height: 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
   `,
 };
