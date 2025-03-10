@@ -8,9 +8,9 @@ import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 
 export const WarehouseServices = () => {
   useEffect(() => {
-    document.querySelector("#root")?.scrollTo(0, 0); 
+    window.scrollTo(0, 1); // Перемещаем чуть вниз
+    window.scrollTo(0, 0); // Затем обратно вверх
   }, []);
-  
 
   const [isFormVisible, setIsFormVisible] = useState(false);
 
