@@ -4,7 +4,7 @@ import fotoDock from "../../assets/DocumentsPage/oto2-2.svg";
 import fotoTwo from "../../assets/Transport/foto1.svg";
 
 
-export const StyledСustomsRepresentative = {
+export const StyledCustomsRepresentative = {
   CustomSection: styled.section`
     padding: 160px 110px 35px 110px;
 

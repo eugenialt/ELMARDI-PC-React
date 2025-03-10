@@ -1,4 +1,4 @@
-import { StyledСustomsRepresentative as S } from "./СustomsRepresentative.styles";
+import { StyledCustomsRepresentative as S } from "./CustomsRepresentative.styles";
 import line from "../../assets/CustomerSection/line.svg";
 import foto1 from "../../assets/CustomerSection/foto1.svg";
 import email from "../../assets/about/inf-mail.svg";
@@ -10,7 +10,7 @@ import litleLogo from "../../assets/CustomerSection/logoLitle.svg";
 import { useState } from "react";
 import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 
-export const СustomsRepresentative = () => {
+export const CustomsRepresentative = () => {
   const [isFormVisible, setIsFormVisible] = useState(false);
 
   const handleButtonClick = () => {

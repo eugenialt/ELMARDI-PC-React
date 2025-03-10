@@ -1,4 +1,4 @@
-import { StyledСustomsRepresentative as S } from "../СustomsRepresentative/СustomsRepresentative.styles";
+import { StyledCustomsRepresentative as S } from "../CustomsRepresentative/CustomsRepresentative.styles";
 import logo from "../../assets/about/logo.svg";
 import line from "../../assets/CustomerSection/line.svg";
 import foto1 from "../../assets/DocumentsPage/foto1.svg";
