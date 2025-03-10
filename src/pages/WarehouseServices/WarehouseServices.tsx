@@ -9,31 +9,9 @@ import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
 export const WarehouseServices = () => {
   useEffect(() => {
     if ("scrollRestoration" in history) {
-      history.scrollRestoration = "manual"; // Отключаем авто-скролл браузера
+      history.scrollRestoration = "manual"; 
     }
-
-    const scrollToTop = () => {
-      requestAnimationFrame(() => {
-        window.scrollTo(0, 0);
-      });
-    };
-
-    // Повторяем прокрутку наверх с задержкой
-    setTimeout(scrollToTop, 100);
-    setTimeout(scrollToTop, 500);
-    setTimeout(scrollToTop, 1000);
-
-    // Принудительно скроллим при возвращении на вкладку
-    const handleVisibilityChange = () => {
-      if (document.visibilityState === "visible") {
-        scrollToTop();
-      }
-    };
-    document.addEventListener("visibilitychange", handleVisibilityChange);
-
-    return () => {
-      document.removeEventListener("visibilitychange", handleVisibilityChange);
-    };
+    window.scrollTo(0, 0);
   }, []);
 
   const [isFormVisible, setIsFormVisible] = useState(false);
