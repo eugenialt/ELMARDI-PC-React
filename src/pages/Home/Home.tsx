@@ -19,6 +19,10 @@ import icon2 from "../../assets/home/icon2.svg";
 import icon3 from "../../assets/home/icon3.svg";
 import icon4 from "../../assets/home/icon4.svg";
 import { BitrixForm } from "../../Components/BitrixComponent/Bitrix";
+import SEO from "../../SEO";
+import { keywords } from "../../Components/Keyworlds/Keyworlds";
+import { description } from "../../Components/Keyworlds/Keyworlds";
+import { HelmetProvider } from "react-helmet-async";
 
 export const Home = () => {
   const navigate = useNavigate();
@@ -125,7 +129,13 @@ export const Home = () => {
 
   return (
     <>
+    <HelmetProvider>
       <Header />
+      <SEO 
+        title="Таможенные услуги и пошлины – Всё о таможне" 
+        description={description} 
+        keywords={keywords} 
+      />
       <S.Section>
         <S.HeaderMenu>
           <S.HeaderMenuButton
@@ -310,6 +320,7 @@ export const Home = () => {
           </S.ChoiseButton>
         </S.ContainerChoice>
       </S.SectionChoise>
+      </HelmetProvider>
     </>
   );
 };
