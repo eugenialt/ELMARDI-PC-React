@@ -150,7 +150,7 @@ export const Home = () => {
     <HelmetProvider>
       <Header />
       <SEO 
-        title="Таможенные услуги и пошлины – Всё о таможне" 
+        title="ELMARDI - Таможенные услуги " 
         description={description} 
         keywords={keywords} 
       />
@@ -159,10 +159,7 @@ export const Home = () => {
             <S.SectionSceleton>
             <S.SkeletonContainer>
               <S.SkeletonTitle>ELMARDI</S.SkeletonTitle>
-              <S.SkeletonSubtitle>Профессиональная помощь в таможенном оформлении, складских и
-              транспортных услугах.</S.SkeletonSubtitle>
-              <S.SkeletonDescription >Работаем оперативно, надежно и с учетом всех требований
-              законодательства.</S.SkeletonDescription>
+              <S.SkeletonSubtitle></S.SkeletonSubtitle>
             </S.SkeletonContainer>
             </S.SectionSceleton>
           ) : (
@@ -262,10 +259,6 @@ export const Home = () => {
                     Профессиональная помощь в таможенном оформлении, складских и
                     транспортных услугах.
                   </S.HomeSubtitle>
-                  <S.HomeDescription>
-                    Работаем оперативно, надежно и с учетом всех требований
-                    законодательства.
-                  </S.HomeDescription>
                   <S.HomeButton onClick={handleButtonClick}>
                     КОНСУЛЬТАЦИЯ
                   </S.HomeButton>
