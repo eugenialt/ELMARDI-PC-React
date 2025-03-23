@@ -24,8 +24,10 @@
   }
   
   .bitrix-form-container {
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
+    background: transparent;
+  }
+  
+  .b24-chat-button, .b24-footer {
+    display: none !important;
   }
   

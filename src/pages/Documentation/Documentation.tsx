@@ -107,12 +107,7 @@ export const Documentation = () => {
               <S.CustomerButtonWhite onClick={handleButtonClick}>
                 КОНСУЛЬТАЦИЯ
               </S.CustomerButtonWhite>
-              {isFormVisible && (
-                <BitrixForm
-                  isVisible={isFormVisible}
-                  onClose={() => setIsFormVisible(false)}
-                />
-              )}
+              
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
@@ -145,12 +140,7 @@ export const Documentation = () => {
               <S.CustomerButton onClick={handleButtonClick}>
                 КОНСУЛЬТАЦИЯ
               </S.CustomerButton>
-              {isFormVisible && (
-                <BitrixForm
-                  isVisible={isFormVisible}
-                  onClose={() => setIsFormVisible(false)}
-                />
-              )}
+              
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>
@@ -180,12 +170,7 @@ export const Documentation = () => {
               <S.CustomerButtonWhite onClick={handleButtonClick}>
                 КОНСУЛЬТАЦИЯ
               </S.CustomerButtonWhite>
-              {isFormVisible && (
-                <BitrixForm
-                  isVisible={isFormVisible}
-                  onClose={() => setIsFormVisible(false)}
-                />
-              )}
+              
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
@@ -199,12 +184,7 @@ export const Documentation = () => {
           </S.CustomTextContainer>
           <S.CustomImageLast src={foto4}></S.CustomImageLast>
         </S.CustomContainer>
-        {isFormVisible && (
-          <BitrixForm
-            isVisible={isFormVisible}
-            onClose={() => setIsFormVisible(false)}
-          />
-        )}
+        
       </S.CustomSectionBackWhite>
     </>
   );

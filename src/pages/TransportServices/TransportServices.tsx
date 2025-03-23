@@ -53,12 +53,6 @@ export const TransportServices = () => {
               <S.CustomerButton onClick={handleButtonClick}>
                 КОНСУЛЬТАЦИЯ
               </S.CustomerButton>
-              {isFormVisible && (
-                <BitrixForm
-                  isVisible={isFormVisible}
-                  onClose={() => setIsFormVisible(false)}
-                />
-              )}
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
                 <S.WrapperText>

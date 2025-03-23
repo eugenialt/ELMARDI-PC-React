@@ -66,12 +66,7 @@ export const CustomsRepresentative = () => {
               <S.CustomerButton onClick={handleButtonClick}>
                 КОНСУЛЬТАЦИЯ
               </S.CustomerButton>
-              {isFormVisible && (
-                <BitrixForm
-                  isVisible={isFormVisible}
-                  onClose={() => setIsFormVisible(false)}
-                />
-              )}
+              
 
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={email}></S.AboutBlockIcon>
@@ -103,12 +98,7 @@ export const CustomsRepresentative = () => {
               <S.CustomerButtonWhite onClick={handleButtonClick}>
                 КОНСУЛЬТАЦИЯ
               </S.CustomerButtonWhite>
-              {isFormVisible && (
-                <BitrixForm
-                  isVisible={isFormVisible}
-                  onClose={() => setIsFormVisible(false)}
-                />
-              )}
+              
               <S.WrapperIcon>
                 <S.AboutBlockIcon src={emailblue}></S.AboutBlockIcon>
                 <S.WrapperText>
@@ -162,11 +152,11 @@ export const CustomsRepresentative = () => {
           </S.CustomTextContainer>
         </S.CustomContainer>
         {isFormVisible && (
-          <BitrixForm
-            isVisible={isFormVisible}
-            onClose={() => setIsFormVisible(false)}
-          />
-        )}
+                      <BitrixForm
+                        isVisible={isFormVisible}
+                        onClose={() => setIsFormVisible(false)}
+                      />
+                    )}
       </S.CustomSectionBack>
     </>
   );
